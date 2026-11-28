@@ -781,5 +781,22 @@
       "source": "Chefs en ligne (YouTube)",
       "url": "https://www.youtube.com/watch?v=CFNKP5eEyF8"
     }
+  ],
+  "truites-grenobloise": [
+    {
+      "titre": "Habiller une truite (poisson rond)",
+      "source": "WebTV hôtellerie-restauration, académie de Versailles",
+      "url": "https://webtv.hotellerie-restauration.ac-versailles.fr/Habiller-une-truite-Poisson-rond"
+    },
+    {
+      "titre": "Technique de cuisine : habiller une truite",
+      "source": "Atelier Poisson (YouTube)",
+      "url": "https://www.youtube.com/watch?v=0U_PBrtJCMs"
+    },
+    {
+      "titre": "Sole grenobloise : habillage et cuisson meunière",
+      "source": "Eloy Spinnler (YouTube)",
+      "url": "https://www.youtube.com/watch?v=p2CHfpvx1sM"
+    }
   ]
 }

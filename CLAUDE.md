@@ -20,7 +20,10 @@ lui répondre simplement, sans jargon.
   fusionnés par le convertisseur. **Consigne du formateur : toujours lui DEMANDER AVANT d'ajouter des liens vidéo.**
   Lui proposer la liste (titre, chaîne, lien) et n'ajouter que les vidéos qu'il valide. Ne jamais en ajouter de
   sa propre initiative, même lors de la mise à jour hebdomadaire. Sources acceptées : **Afpa**, **Chefs en ligne** et
-  **Eloy Spinnler** (chaînes YouTube « Afpa », « Chefsenligne » et « Eloy Spinnler » @eloyspinnler) uniquement ; vérifier la chaîne de chaque vidéo avant de la proposer.
+  **Eloy Spinnler** (chaînes YouTube « Afpa », « Chefsenligne » et « Eloy Spinnler » @eloyspinnler) en priorité ; vérifier la chaîne de chaque vidéo avant de la proposer.
+  Si ces chaînes n'ont rien, le formateur accepte qu'on cherche ailleurs (28/11/2026) : proposer alors des sources
+  sérieuses (WebTV hôtellerie-restauration des académies, filières professionnelles…) en précisant la chaîne, et
+  n'ajouter que ce qu'il valide.
 - `outils/chiffrer.py` : `publier CODE` chiffre ces fichiers dans `protege/` (dont l'archive `sources.tar.gz.enc`) ;
   `extraire CODE` restaure `sources/` depuis l'archive chiffrée. Chiffrement déterministe : un fichier inchangé
   garde exactement le même `.enc` (pas de gonflement du dépôt).
