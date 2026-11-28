@@ -1,20 +1,24 @@
-"""Remplace la mention de la MFR dans les PDF (schémas, fiches) par « CAP Cuisine · M. Andrès ».
+"""Retire des PDF (schémas, fiches) la mention de la MFR et le nom du formateur : il ne reste que « CAP Cuisine ».
 
 Usage : python3 -I outils/retirer_mfr_pdf.py <dossier contenant les PDF>   (modifie les fichiers sur place)
 À lancer après outils/convertir_fiches.py, avant outils/chiffrer.py.
 """
-import glob, os, sys
+import glob, os, re, sys
 import pymupdf as fitz
 
 # du plus long au plus court : on remplace d'abord les formules complètes
 REMPLACEMENTS = [
-    ("MFR Peyregoux — Frédéric Andrès, formateur cuisine — CAP Cuisine", "CAP Cuisine · M. Andrès"),
-    ("MFR Peyregoux — Frédéric Andrès, formateur cuisine", "M. Andrès, formateur cuisine"),
-    ("MFR de Peyregoux · CAP Cuisine", "CAP Cuisine · M. Andrès"),
-    ("MFR Peyregoux — CAP Cuisine", "CAP Cuisine · M. Andrès"),
-    ("MFR de Peyregoux", "M. Andrès"),
-    ("MFR Peyregoux", "M. Andrès"),
+    ("MFR Peyregoux — Frédéric Andrès, formateur cuisine — CAP Cuisine", "CAP Cuisine"),
+    ("MFR Peyregoux — Frédéric Andrès, formateur cuisine", "CAP Cuisine"),
+    ("MFR de Peyregoux · CAP Cuisine", "CAP Cuisine"),
+    ("MFR Peyregoux — CAP Cuisine", "CAP Cuisine"),
+    ("Frédéric Andrès, formateur cuisine", ""),
+    ("Frédéric Andrès", ""),
+    ("M. Andrès", ""),
+    ("MFR de Peyregoux", "CAP Cuisine"),
+    ("MFR Peyregoux", "CAP Cuisine"),
 ]
+MOTS = ("MFR", "Peyregoux", "Andrès", "Andres")
 
 
 def style_du_texte(page, rect):
@@ -41,7 +45,9 @@ def couleur_fond(page, rect):
 def nouveau_texte(t):
     for ancien, nouveau in REMPLACEMENTS:
         t = t.replace(ancien, nouveau)
-    return t
+    t = re.sub(r"CAP Cuisine\s*[—·•,|-]\s*CAP Cuisine", "CAP Cuisine", t)
+    t = re.sub(r"\s*(?:[—·•,|-]\s*){2,}", " — ", t)          # séparateurs devenus doubles
+    return re.sub(r"^\s*[—·•,|-]\s*|\s*[—·•,|-]\s*$", "", t)  # séparateur resté au début ou à la fin
 
 
 def traiter(chemin):
@@ -54,7 +60,7 @@ def traiter(chemin):
         textes = ["".join(sp["text"] for sp in l["spans"]).strip() for l in toutes]
         a_vider = set()
         for i, ligne in enumerate(toutes):
-            if "MFR" in textes[i] or "Peyregoux" in textes[i]:
+            if any(m in textes[i] for m in MOTS):
                 # mention coupée « MFR de » / « Peyregoux · CAP » / « Cuisine » : effacer le morceau « Cuisine » juste dessous
                 if textes[i] == "Peyregoux · CAP":
                     x0, y1 = ligne["bbox"][0], ligne["bbox"][3]
@@ -68,12 +74,12 @@ def traiter(chemin):
             if i in a_vider:
                 a_faire.append((rect, "", 1, (0, 0, 0), False, fitz.Point(rect.tl), couleur_fond(page, rect)))
                 continue
-            if "MFR" not in texte and "Peyregoux" not in texte:
+            if not any(m in texte for m in MOTS):
                 continue
             if texte.strip() == "MFR de":
-                texte = "CAP Cuisine ·"
+                texte = "CAP Cuisine"
             elif texte.strip() == "Peyregoux · CAP":
-                texte = "M. Andrès"
+                texte = ""
             sp = next(x for x in spans if x["text"].strip())
             c = sp["color"]
             couleur = ((c >> 16) & 255) / 255, ((c >> 8) & 255) / 255, (c & 255) / 255
