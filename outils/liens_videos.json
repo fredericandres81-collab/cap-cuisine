@@ -17,6 +17,11 @@
       "titre": "Cuisson du riz pilaf",
       "source": "Afpa (YouTube)",
       "url": "https://www.youtube.com/watch?v=CwyV5-FwBBk"
+    },
+    {
+      "titre": "Cuisson du riz nature ou créole",
+      "source": "Afpa (YouTube)",
+      "url": "https://www.youtube.com/watch?v=hG07IVoNI7Q"
     }
   ],
   "oeufs-a-la-neige": [
@@ -62,6 +67,719 @@
       "titre": "Fumet de poisson",
       "source": "Afpa (YouTube)",
       "url": "https://www.youtube.com/watch?v=dqDJ5SpNrfQ"
+    }
+  ],
+  "veloute-dubarry": [
+    {
+      "titre": "Crème Dubarry",
+      "source": "Afpa (YouTube)",
+      "url": "https://www.youtube.com/watch?v=Z8LR0aGVvEY"
+    }
+  ],
+  "potage-julienne-darblay": [
+    {
+      "titre": "Tailler en julienne",
+      "source": "Afpa (YouTube)",
+      "url": "https://www.youtube.com/watch?v=O2It3L8b8Tk"
+    }
+  ],
+  "gaspacho-andalou": [
+    {
+      "titre": "Travail de la tomate : monder, épépiner, concasser",
+      "source": "Afpa (YouTube)",
+      "url": "https://www.youtube.com/watch?v=xQigXDv1z7s"
+    },
+    {
+      "titre": "Gaspacho",
+      "source": "Eloy Spinnler (YouTube)",
+      "url": "https://www.youtube.com/watch?v=O7aCTvtaHLY"
+    }
+  ],
+  "crudites-variees": [
+    {
+      "titre": "La sauce vinaigrette",
+      "source": "Afpa (YouTube)",
+      "url": "https://www.youtube.com/watch?v=GFp4F7uOlwg"
+    }
+  ],
+  "macedoine-de-legumes-mayonnaise": [
+    {
+      "titre": "Sauce mayonnaise",
+      "source": "Afpa (YouTube)",
+      "url": "https://www.youtube.com/watch?v=XVXSGW4JMqI"
+    },
+    {
+      "titre": "Tailler en dés",
+      "source": "Afpa (YouTube)",
+      "url": "https://www.youtube.com/watch?v=RoIVz70CQ08"
+    }
+  ],
+  "asperges-sauce-mousseline": [
+    {
+      "titre": "Sauce hollandaise",
+      "source": "Afpa (YouTube)",
+      "url": "https://www.youtube.com/watch?v=ZHwTF3YxXYQ"
+    }
+  ],
+  "quiche-lorraine": [
+    {
+      "titre": "La quiche",
+      "source": "Eloy Spinnler (YouTube)",
+      "url": "https://www.youtube.com/watch?v=QCtp4slBKtU"
+    }
+  ],
+  "gnocchi-a-la-parisienne": [
+    {
+      "titre": "Gnocchis : romains, piémontais ou parisiens ?",
+      "source": "Eloy Spinnler (YouTube)",
+      "url": "https://www.youtube.com/watch?v=Pw_qhCcle9k"
+    }
+  ],
+  "oeufs-mollets-florentine": [
+    {
+      "titre": "Œuf coque, mollet et dur",
+      "source": "Afpa (YouTube)",
+      "url": "https://www.youtube.com/watch?v=nR_q0hLaqIg"
+    }
+  ],
+  "oeufs-poches-toupinel": [
+    {
+      "titre": "Œuf poché",
+      "source": "Afpa (YouTube)",
+      "url": "https://www.youtube.com/watch?v=ICMAF8yu9vg"
+    }
+  ],
+  "oeufs-cocotte-a-la-creme": [
+    {
+      "titre": "Cuire des œufs cocotte",
+      "source": "Afpa (YouTube)",
+      "url": "https://www.youtube.com/watch?v=_CCJ6gPM8Iw"
+    }
+  ],
+  "oeufs-brouilles-portugaise": [
+    {
+      "titre": "Œufs brouillés",
+      "source": "Afpa (YouTube)",
+      "url": "https://www.youtube.com/watch?v=LiT-dGcMwzc"
+    }
+  ],
+  "omelettes-aux-fines-herbes-aux-champignons-au-jambon-et-aux-oignons": [
+    {
+      "titre": "Omelette",
+      "source": "Afpa (YouTube)",
+      "url": "https://www.youtube.com/watch?v=oi3yPj9io_k"
+    }
+  ],
+  "darnes-de-colin-pochees-beurre-fondu": [
+    {
+      "titre": "Détailler des darnes",
+      "source": "Afpa (YouTube)",
+      "url": "https://www.youtube.com/watch?v=qUEPoCJtyVU"
+    }
+  ],
+  "troncons-de-turbot-ou-turbotins-poches-sauce-hollandaise": [
+    {
+      "titre": "Sauce hollandaise",
+      "source": "Afpa (YouTube)",
+      "url": "https://www.youtube.com/watch?v=ZHwTF3YxXYQ"
+    }
+  ],
+  "truites-pochees-au-court-bouillon-beurre-blanc": [
+    {
+      "titre": "Sauce beurre blanc",
+      "source": "Afpa (YouTube)",
+      "url": "https://www.youtube.com/watch?v=vd21sexJy6w"
+    }
+  ],
+  "mousseline-de-merlan-arlequin": [
+    {
+      "titre": "Farce mousseline",
+      "source": "Afpa (YouTube)",
+      "url": "https://www.youtube.com/watch?v=p6oO75OmST4"
+    }
+  ],
+  "filets-de-sole-bonne-femme": [
+    {
+      "titre": "Filet de sole bonne femme",
+      "source": "Afpa (YouTube)",
+      "url": "https://www.youtube.com/watch?v=lKN1-OB8R-Q"
+    },
+    {
+      "titre": "Fileter un poisson plat",
+      "source": "Afpa (YouTube)",
+      "url": "https://www.youtube.com/watch?v=Jo6JkzjXrJk"
+    }
+  ],
+  "filets-de-sole-dieppoise": [
+    {
+      "titre": "Pocher à court mouillement",
+      "source": "Afpa (YouTube)",
+      "url": "https://www.youtube.com/watch?v=PAWiVYIJ774"
+    }
+  ],
+  "filets-de-barbue-duglere": [
+    {
+      "titre": "Pocher à court mouillement",
+      "source": "Afpa (YouTube)",
+      "url": "https://www.youtube.com/watch?v=PAWiVYIJ774"
+    }
+  ],
+  "lotte-a-l-americaine": [
+    {
+      "titre": "Préparer une sauce américaine",
+      "source": "Afpa (YouTube)",
+      "url": "https://www.youtube.com/watch?v=hHP8HjgwUxE"
+    }
+  ],
+  "croustillant-de-tourteau-et-de-calmars-a-l-americaine": [
+    {
+      "titre": "Préparer une sauce américaine",
+      "source": "Afpa (YouTube)",
+      "url": "https://www.youtube.com/watch?v=hHP8HjgwUxE"
+    }
+  ],
+  "soles-grillees-beurre-d-anchois": [
+    {
+      "titre": "Habiller une sole",
+      "source": "Afpa (YouTube)",
+      "url": "https://www.youtube.com/watch?v=S3DzhGBK99g"
+    }
+  ],
+  "soles-colbert": [
+    {
+      "titre": "Habiller une sole",
+      "source": "Afpa (YouTube)",
+      "url": "https://www.youtube.com/watch?v=S3DzhGBK99g"
+    }
+  ],
+  "soles-ou-merlans-frits-au-citron": [
+    {
+      "titre": "Frire un poisson",
+      "source": "Afpa (YouTube)",
+      "url": "https://www.youtube.com/watch?v=JTR2nfM4K28"
+    }
+  ],
+  "merlans-a-l-anglaise": [
+    {
+      "titre": "Frire un poisson",
+      "source": "Afpa (YouTube)",
+      "url": "https://www.youtube.com/watch?v=JTR2nfM4K28"
+    }
+  ],
+  "moules-mariniere": [
+    {
+      "titre": "Moules à la marinière",
+      "source": "Afpa (YouTube)",
+      "url": "https://www.youtube.com/watch?v=fDPmO1WHdVI"
+    }
+  ],
+  "pot-au-feu": [
+    {
+      "titre": "Pocher à froid une viande",
+      "source": "Afpa (YouTube)",
+      "url": "https://www.youtube.com/watch?v=77QjI3wApa8"
+    }
+  ],
+  "blanquette-de-veau-a-l-ancienne": [
+    {
+      "titre": "Blanquette de veau sauce suprême",
+      "source": "Afpa (YouTube)",
+      "url": "https://www.youtube.com/watch?v=S8MXLLHhx4M"
+    },
+    {
+      "titre": "Ragoût à blanc",
+      "source": "Afpa (YouTube)",
+      "url": "https://www.youtube.com/watch?v=_V4zYXQpgEk"
+    },
+    {
+      "titre": "Ma blanquette",
+      "source": "Eloy Spinnler (YouTube)",
+      "url": "https://www.youtube.com/watch?v=FNcz3pRq2Z0"
+    }
+  ],
+  "contre-filets-rotis-jardiniere-de-legumes": [
+    {
+      "titre": "Rôtir une viande rouge",
+      "source": "Afpa (YouTube)",
+      "url": "https://www.youtube.com/watch?v=hEIJk0oCHo0"
+    },
+    {
+      "titre": "Jus de rôti d'une viande rouge",
+      "source": "Afpa (YouTube)",
+      "url": "https://www.youtube.com/watch?v=hX3ZI2l5B50"
+    },
+    {
+      "titre": "Tailler en jardinière",
+      "source": "Afpa (YouTube)",
+      "url": "https://www.youtube.com/watch?v=poI8wZvrXE0"
+    }
+  ],
+  "contre-filets-entrecotes-ou-steaks-sautes-bercy": [
+    {
+      "titre": "Sauter et déglacer une viande",
+      "source": "Afpa (YouTube)",
+      "url": "https://www.youtube.com/watch?v=tXB_HzW_MzM"
+    }
+  ],
+  "steaks-au-poivre": [
+    {
+      "titre": "Sauter et déglacer une viande",
+      "source": "Afpa (YouTube)",
+      "url": "https://www.youtube.com/watch?v=tXB_HzW_MzM"
+    },
+    {
+      "titre": "Sauce au poivre ou sauce béarnaise ?",
+      "source": "Eloy Spinnler (YouTube)",
+      "url": "https://www.youtube.com/watch?v=g3j7EwFT4jE"
+    }
+  ],
+  "steaks-grilles-sauce-bearnaise-pommes-pont-neuf": [
+    {
+      "titre": "Griller une viande",
+      "source": "Afpa (YouTube)",
+      "url": "https://www.youtube.com/watch?v=20w1UROtXqo"
+    },
+    {
+      "titre": "Préparer une sauce béarnaise",
+      "source": "Afpa (YouTube)",
+      "url": "https://www.youtube.com/watch?v=pFPywmpTvao"
+    },
+    {
+      "titre": "Frire des pommes Pont-Neuf",
+      "source": "Afpa (YouTube)",
+      "url": "https://www.youtube.com/watch?v=f6DiUpx63kM"
+    }
+  ],
+  "cotes-de-boeuf-et-entrecotes-grillees-pommes-croquettes-sauce-bordelaise": [
+    {
+      "titre": "Griller une viande",
+      "source": "Afpa (YouTube)",
+      "url": "https://www.youtube.com/watch?v=20w1UROtXqo"
+    }
+  ],
+  "mixed-grill": [
+    {
+      "titre": "Griller une viande",
+      "source": "Afpa (YouTube)",
+      "url": "https://www.youtube.com/watch?v=20w1UROtXqo"
+    }
+  ],
+  "cotes-d-agneau-vert-pre": [
+    {
+      "titre": "Griller une viande",
+      "source": "Afpa (YouTube)",
+      "url": "https://www.youtube.com/watch?v=20w1UROtXqo"
+    }
+  ],
+  "estouffade-de-boeuf-bourguignonne": [
+    {
+      "titre": "Braiser à brun",
+      "source": "Afpa (YouTube)",
+      "url": "https://www.youtube.com/watch?v=viSSGHWLy0U"
+    },
+    {
+      "titre": "Bœuf bourguignon",
+      "source": "Eloy Spinnler (YouTube)",
+      "url": "https://www.youtube.com/watch?v=WThN1y8Xs4Q"
+    }
+  ],
+  "aiguillette-de-boeuf-braisee-bourgeoise": [
+    {
+      "titre": "Braiser à brun",
+      "source": "Afpa (YouTube)",
+      "url": "https://www.youtube.com/watch?v=viSSGHWLy0U"
+    }
+  ],
+  "poularde-pochee-sauce-supreme-riz-pilaf": [
+    {
+      "titre": "Fond blanc de volaille",
+      "source": "Afpa (YouTube)",
+      "url": "https://www.youtube.com/watch?v=5ZPzPMPOYUI"
+    }
+  ],
+  "poulets-sautes-chasseur": [
+    {
+      "titre": "Découper à cru une volaille",
+      "source": "Afpa (YouTube)",
+      "url": "https://www.youtube.com/watch?v=J0QxvtyM8Ho"
+    }
+  ],
+  "poulets-sautes-facon-vallee-d-auge": [
+    {
+      "titre": "Découper à cru une volaille",
+      "source": "Afpa (YouTube)",
+      "url": "https://www.youtube.com/watch?v=J0QxvtyM8Ho"
+    }
+  ],
+  "poulets-rotis": [
+    {
+      "titre": "Rôtir une volaille",
+      "source": "Afpa (YouTube)",
+      "url": "https://www.youtube.com/watch?v=i0B7LyCeU1s"
+    },
+    {
+      "titre": "Le meilleur poulet rôti",
+      "source": "Eloy Spinnler (YouTube)",
+      "url": "https://www.youtube.com/watch?v=urIwhx3uHug"
+    }
+  ],
+  "fricassee-de-volaille-a-l-ancienne": [
+    {
+      "titre": "Fricassée de volaille à l'ancienne",
+      "source": "Afpa (YouTube)",
+      "url": "https://www.youtube.com/watch?v=APXQb0SPGm8"
+    }
+  ],
+  "coq-au-vin": [
+    {
+      "titre": "Blanchir des lardons",
+      "source": "Afpa (YouTube)",
+      "url": "https://www.youtube.com/watch?v=I5AxTmJbWLQ"
+    }
+  ],
+  "asperges-choux-fleurs-choux-de-bruxelles-marins-ou-crambes-maritimes-brocolis-romanesco-epinards-haricots-verts-petits-pois-graines-de-legumineuses-fraiches-etc-sauf-pommes-de-terre": [
+    {
+      "titre": "Cuire à l'anglaise des légumes verts",
+      "source": "Afpa (YouTube)",
+      "url": "https://www.youtube.com/watch?v=fCI4-8BhPLI"
+    }
+  ],
+  "pommes-puree-ou-puree-parmentier": [
+    {
+      "titre": "Purée",
+      "source": "Afpa (YouTube)",
+      "url": "https://www.youtube.com/watch?v=0vpKU29WuOU"
+    }
+  ],
+  "champignons-fonds-d-artichauts-cardons-cotes-de-blettes-fenouil-tubereux-salsifis-crosnes-celeri-rave-moelle-de-vegetaux-divers": [
+    {
+      "titre": "Tourner des artichauts et cuire dans un blanc",
+      "source": "Afpa (YouTube)",
+      "url": "https://www.youtube.com/watch?v=f5-VNyd-UJA"
+    },
+    {
+      "titre": "Cuire à blanc les champignons",
+      "source": "Afpa (YouTube)",
+      "url": "https://www.youtube.com/watch?v=ar5jbwB5iaw"
+    }
+  ],
+  "carottes-navets-petits-oignons-courgettes-concombres-celeri-rave-etc": [
+    {
+      "titre": "Glacer à blanc un légume",
+      "source": "Afpa (YouTube)",
+      "url": "https://www.youtube.com/watch?v=A2MHjGB-2Ko"
+    },
+    {
+      "titre": "Tourner des légumes",
+      "source": "Afpa (YouTube)",
+      "url": "https://www.youtube.com/watch?v=wrFXPGUVhZo"
+    }
+  ],
+  "haricots-secs-au-beurre-cocos-lingots-flageolets": [
+    {
+      "titre": "Cuisson à l'anglaise d'un légume sec",
+      "source": "Afpa (YouTube)",
+      "url": "https://www.youtube.com/watch?v=-etUclVtHcU"
+    }
+  ],
+  "pommes-sautees-a-cru": [
+    {
+      "titre": "Pommes de terre sautées",
+      "source": "Afpa (YouTube)",
+      "url": "https://www.youtube.com/watch?v=yBKrhoQG_r8"
+    }
+  ],
+  "pommes-de-terre-rissolees-noisettes-parisienne-cocotte-chateau-parmentier": [
+    {
+      "titre": "Tourner des pommes de terre",
+      "source": "Afpa (YouTube)",
+      "url": "https://www.youtube.com/watch?v=PXAg5VvBWAg"
+    }
+  ],
+  "pommes-paille-chips-gaufrettes-en-une-seule-cuisson-pommes-allumettes-et-pont-neuf-en-deux-cuissons": [
+    {
+      "titre": "Frire en un bain des pommes paille",
+      "source": "Afpa (YouTube)",
+      "url": "https://www.youtube.com/watch?v=-_TuQL7bvpY"
+    },
+    {
+      "titre": "Frire des pommes Pont-Neuf",
+      "source": "Afpa (YouTube)",
+      "url": "https://www.youtube.com/watch?v=f6DiUpx63kM"
+    }
+  ],
+  "pommes-croquettes": [
+    {
+      "titre": "Pommes croquettes",
+      "source": "Afpa (YouTube)",
+      "url": "https://www.youtube.com/watch?v=G2K9aXJiJBg"
+    },
+    {
+      "titre": "Appareil à pommes duchesse",
+      "source": "Afpa (YouTube)",
+      "url": "https://www.youtube.com/watch?v=j1wGGt5EbMI"
+    }
+  ],
+  "flans-de-legumes": [
+    {
+      "titre": "Flan de légumes",
+      "source": "Afpa (YouTube)",
+      "url": "https://www.youtube.com/watch?v=C84BZsXdCvY"
+    }
+  ],
+  "creme-renversee-au-caramel": [
+    {
+      "titre": "Cuisson du caramel",
+      "source": "Afpa (YouTube)",
+      "url": "https://www.youtube.com/watch?v=j_H748fLU0w"
+    },
+    {
+      "titre": "Appareil à crème prise sucrée",
+      "source": "Afpa (YouTube)",
+      "url": "https://www.youtube.com/watch?v=P9JH0Xpm-9I"
+    },
+    {
+      "titre": "Cuire des crèmes caramel",
+      "source": "Afpa (YouTube)",
+      "url": "https://www.youtube.com/watch?v=PzTZ3H27ZF8"
+    },
+    {
+      "titre": "Véritable crème caramel",
+      "source": "Chefs en ligne (YouTube)",
+      "url": "https://www.youtube.com/watch?v=OUpJl2Tsfiw"
+    }
+  ],
+  "mousse-au-chocolat-recette-traditionnelle": [
+    {
+      "titre": "Mousse au chocolat traditionnelle",
+      "source": "Chefs en ligne (YouTube)",
+      "url": "https://www.youtube.com/watch?v=1-LWuuHmLpU"
+    }
+  ],
+  "charlotte-aux-poires": [
+    {
+      "titre": "Appareil à bavarois aux fruits",
+      "source": "Afpa (YouTube)",
+      "url": "https://www.youtube.com/watch?v=bJQIp4s6QLs"
+    }
+  ],
+  "bavarois-rubanne": [
+    {
+      "titre": "Bavarois rubané",
+      "source": "Chefs en ligne (YouTube)",
+      "url": "https://www.youtube.com/watch?v=DPOLqQf-p1o"
+    },
+    {
+      "titre": "Crème anglaise",
+      "source": "Afpa (YouTube)",
+      "url": "https://www.youtube.com/watch?v=NKHe8Vzs9zY"
+    }
+  ],
+  "riz-a-l-imperatrice": [
+    {
+      "titre": "Crème anglaise",
+      "source": "Afpa (YouTube)",
+      "url": "https://www.youtube.com/watch?v=NKHe8Vzs9zY"
+    }
+  ],
+  "souffles-a-la-liqueur": [
+    {
+      "titre": "Soufflé à la liqueur",
+      "source": "Chefs en ligne (YouTube)",
+      "url": "https://www.youtube.com/watch?v=sxFTdOhIorg"
+    }
+  ],
+  "crepes-au-sucre": [
+    {
+      "titre": "Crêpe traditionnelle",
+      "source": "Chefs en ligne (YouTube)",
+      "url": "https://www.youtube.com/watch?v=W5k0tBhr5jo"
+    }
+  ],
+  "moka": [
+    {
+      "titre": "Pâte à génoise",
+      "source": "Chefs en ligne (YouTube)",
+      "url": "https://www.youtube.com/watch?v=9VZXWSeJ_t4"
+    }
+  ],
+  "choux-chantilly": [
+    {
+      "titre": "Réaliser une pâte à choux",
+      "source": "Afpa (YouTube)",
+      "url": "https://www.youtube.com/watch?v=BCYGimzoSoc"
+    },
+    {
+      "titre": "Coucher et cuire une pâte à choux",
+      "source": "Afpa (YouTube)",
+      "url": "https://www.youtube.com/watch?v=Bmn_3snkXTY"
+    },
+    {
+      "titre": "Garnir des choux chantilly",
+      "source": "Afpa (YouTube)",
+      "url": "https://www.youtube.com/watch?v=heELxfBvpDU"
+    }
+  ],
+  "choux-a-la-creme-eclairs-cafe-chocolat": [
+    {
+      "titre": "Réaliser une pâte à choux",
+      "source": "Afpa (YouTube)",
+      "url": "https://www.youtube.com/watch?v=BCYGimzoSoc"
+    },
+    {
+      "titre": "Crème pâtissière",
+      "source": "Afpa (YouTube)",
+      "url": "https://www.youtube.com/watch?v=MhL8Cno6a7I"
+    },
+    {
+      "titre": "Réaliser un glaçage",
+      "source": "Afpa (YouTube)",
+      "url": "https://www.youtube.com/watch?v=ZzIj7oTz3Sc"
+    },
+    {
+      "titre": "Éclair et chou à la crème",
+      "source": "Chefs en ligne (YouTube)",
+      "url": "https://www.youtube.com/watch?v=zeGRmdJyoH0"
+    }
+  ],
+  "paris-brest": [
+    {
+      "titre": "Réaliser une pâte à choux",
+      "source": "Afpa (YouTube)",
+      "url": "https://www.youtube.com/watch?v=BCYGimzoSoc"
+    }
+  ],
+  "tarte-aux-pommes": [
+    {
+      "titre": "Pâte à foncer",
+      "source": "Afpa (YouTube)",
+      "url": "https://www.youtube.com/watch?v=431vYT67uJE"
+    },
+    {
+      "titre": "Foncer une tarte (pâte à foncer)",
+      "source": "Afpa (YouTube)",
+      "url": "https://www.youtube.com/watch?v=GB-42N9dCMY"
+    }
+  ],
+  "tartes-feuilletees-aux-fruits": [
+    {
+      "titre": "Pâte feuilletée",
+      "source": "Afpa (YouTube)",
+      "url": "https://www.youtube.com/watch?v=T4ljZPmE7e0"
+    }
+  ],
+  "tarte-aux-poires-et-a-la-creme-d-amandes-appelee-a-tort-tarte-bourdaloue": [
+    {
+      "titre": "Tarte Bourdaloue",
+      "source": "Afpa (YouTube)",
+      "url": "https://www.youtube.com/watch?v=Eb63OazA884"
+    },
+    {
+      "titre": "Crème d'amandes",
+      "source": "Afpa (YouTube)",
+      "url": "https://www.youtube.com/watch?v=3yZh1Z0_e9k"
+    },
+    {
+      "titre": "Tarte Bourdaloue",
+      "source": "Chefs en ligne (YouTube)",
+      "url": "https://www.youtube.com/watch?v=gIJfC-1BgGk"
+    }
+  ],
+  "tarte-au-citron": [
+    {
+      "titre": "Tarte au citron",
+      "source": "Chefs en ligne (YouTube)",
+      "url": "https://www.youtube.com/watch?v=CbgkhfO2_p4"
+    },
+    {
+      "titre": "Foncer une tarte (pâte sucrée)",
+      "source": "Afpa (YouTube)",
+      "url": "https://www.youtube.com/watch?v=SfhOox9_TaY"
+    }
+  ],
+  "pithiviers": [
+    {
+      "titre": "Pâte feuilletée",
+      "source": "Afpa (YouTube)",
+      "url": "https://www.youtube.com/watch?v=T4ljZPmE7e0"
+    },
+    {
+      "titre": "Crème d'amandes",
+      "source": "Afpa (YouTube)",
+      "url": "https://www.youtube.com/watch?v=3yZh1Z0_e9k"
+    }
+  ],
+  "mille-feuille": [
+    {
+      "titre": "Mille-feuille",
+      "source": "Chefs en ligne (YouTube)",
+      "url": "https://www.youtube.com/watch?v=LgmbbbkyBtw"
+    },
+    {
+      "titre": "Pâte feuilletée",
+      "source": "Afpa (YouTube)",
+      "url": "https://www.youtube.com/watch?v=T4ljZPmE7e0"
+    }
+  ],
+  "savarin-chantilly": [
+    {
+      "titre": "Pâte levée type savarin",
+      "source": "Chefs en ligne (YouTube)",
+      "url": "https://www.youtube.com/watch?v=07j2-UsjueQ"
+    },
+    {
+      "titre": "Tremper un savarin ou un baba",
+      "source": "Chefs en ligne (YouTube)",
+      "url": "https://www.youtube.com/watch?v=UWg0rhkqQ_4"
+    }
+  ],
+  "entremets-facon-foret-noire": [
+    {
+      "titre": "Forêt-noire originale",
+      "source": "Chefs en ligne (YouTube)",
+      "url": "https://www.youtube.com/watch?v=8JHAo2tiQqo"
+    }
+  ],
+  "sorbets-aux-fruits": [
+    {
+      "titre": "Sorbet",
+      "source": "Chefs en ligne (YouTube)",
+      "url": "https://www.youtube.com/watch?v=OlaSrj_rIS8"
+    }
+  ],
+  "nougat-glace-coulis-de-framboises": [
+    {
+      "titre": "Nougat glacé",
+      "source": "Chefs en ligne (YouTube)",
+      "url": "https://www.youtube.com/watch?v=3AZvOdxK4zo"
+    }
+  ],
+  "macarons-cafe-chocolat": [
+    {
+      "titre": "Macaron chocolat",
+      "source": "Chefs en ligne (YouTube)",
+      "url": "https://www.youtube.com/watch?v=VQLCr-CnzHQ"
+    }
+  ],
+  "tuiles-aux-amandes": [
+    {
+      "titre": "Tuiles aux amandes maison",
+      "source": "Chefs en ligne (YouTube)",
+      "url": "https://www.youtube.com/watch?v=80i_v-Igw_I"
+    }
+  ],
+  "palets-de-dame-palets-aux-raisins-langues-de-chat": [
+    {
+      "titre": "Langue de chat",
+      "source": "Chefs en ligne (YouTube)",
+      "url": "https://www.youtube.com/watch?v=Y7NKLzir2SE"
+    }
+  ],
+  "cigarettes": [
+    {
+      "titre": "Cigarette (petit four sec)",
+      "source": "Chefs en ligne (YouTube)",
+      "url": "https://www.youtube.com/watch?v=CFNKP5eEyF8"
     }
   ]
 }
