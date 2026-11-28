@@ -76,8 +76,8 @@ Il dépose une copie du dossier de la semaine sur son Google Drive, dans le doss
 
 ## À faire (demandé par le formateur)
 
-- **Vidéos Afpa / Chefs en ligne / Eloy Spinnler pour les 197 fiches** : consulter les catalogues plutôt que chercher
-  fiche par fiche (série Afpa « 101 techniques de base de cuisine » sur YouTube ; programmes classés par thème sur
-  chefsenligne.com ; vidéos de la chaîne youtube.com/@eloyspinnler),
-  les comparer aux fiches, puis **proposer la liste des correspondances au formateur** et n'ajouter que ce qu'il
-  valide dans `outils/liens_videos.json`. Le quota quotidien de recherche web (Firecrawl) est limité : économiser.
+- **Vidéos pour les fiches : FAIT (28/11/2026)**. 86 fiches ont des liens (playlists consultées : MOOC Afpa
+  « 101 techniques » 01 à 05 et « Comment réaliser vos garnitures », Chefs en ligne « La pâtisserie »,
+  Eloy Spinnler « Apprendre à cuisiner » et « Recettes »). Les autres fiches n'avaient pas de vidéo correspondante.
+  Pour une nouvelle fiche : proposer d'abord, n'ajouter qu'après validation. Vérification de la chaîne d'une vidéo :
+  scraper `https://www.youtube.com/oembed?url=<lien>&format=json` (champ author_name, 1 crédit Firecrawl).
