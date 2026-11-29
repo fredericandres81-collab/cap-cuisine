@@ -594,6 +594,11 @@
       "titre": "Crêpe traditionnelle",
       "source": "Chefs en ligne (YouTube)",
       "url": "https://www.youtube.com/watch?v=W5k0tBhr5jo"
+    },
+    {
+      "titre": "Des crêpes légères et régulières",
+      "source": "La Pâte de Dom (YouTube)",
+      "url": "https://www.youtube.com/watch?v=5w-fcz_pQfE"
     }
   ],
   "moka": [
@@ -618,6 +623,11 @@
       "titre": "Garnir des choux chantilly",
       "source": "Afpa (YouTube)",
       "url": "https://www.youtube.com/watch?v=heELxfBvpDU"
+    },
+    {
+      "titre": "La pâte à choux",
+      "source": "La Pâte de Dom (YouTube)",
+      "url": "https://www.youtube.com/watch?v=6u22KY_dPYc"
     }
   ],
   "choux-a-la-creme-eclairs-cafe-chocolat": [
@@ -640,6 +650,16 @@
       "titre": "Éclair et chou à la crème",
       "source": "Chefs en ligne (YouTube)",
       "url": "https://www.youtube.com/watch?v=zeGRmdJyoH0"
+    },
+    {
+      "titre": "L'éclair au chocolat, forme parfaite et 3 glaçages",
+      "source": "La Pâte de Dom (YouTube)",
+      "url": "https://www.youtube.com/watch?v=BuqperGBL88"
+    },
+    {
+      "titre": "La pâte à choux",
+      "source": "La Pâte de Dom (YouTube)",
+      "url": "https://www.youtube.com/watch?v=6u22KY_dPYc"
     }
   ],
   "paris-brest": [
@@ -647,6 +667,11 @@
       "titre": "Réaliser une pâte à choux",
       "source": "Afpa (YouTube)",
       "url": "https://www.youtube.com/watch?v=BCYGimzoSoc"
+    },
+    {
+      "titre": "Le Paris-Brest",
+      "source": "La Pâte de Dom (YouTube)",
+      "url": "https://www.youtube.com/watch?v=EQM7MlqtuUg"
     }
   ],
   "tarte-aux-pommes": [
@@ -659,6 +684,11 @@
       "titre": "Foncer une tarte (pâte à foncer)",
       "source": "Afpa (YouTube)",
       "url": "https://www.youtube.com/watch?v=GB-42N9dCMY"
+    },
+    {
+      "titre": "La tarte fine aux pommes",
+      "source": "La Pâte de Dom (YouTube)",
+      "url": "https://www.youtube.com/watch?v=ClDvzqZ5VbM"
     }
   ],
   "tartes-feuilletees-aux-fruits": [
@@ -666,6 +696,11 @@
       "titre": "Pâte feuilletée",
       "source": "Afpa (YouTube)",
       "url": "https://www.youtube.com/watch?v=T4ljZPmE7e0"
+    },
+    {
+      "titre": "La pâte feuilletée, tout savoir",
+      "source": "La Pâte de Dom (YouTube)",
+      "url": "https://www.youtube.com/watch?v=rcSOGffhU0Y"
     }
   ],
   "tarte-aux-poires-et-a-la-creme-d-amandes-appelee-a-tort-tarte-bourdaloue": [
@@ -683,6 +718,11 @@
       "titre": "Tarte Bourdaloue",
       "source": "Chefs en ligne (YouTube)",
       "url": "https://www.youtube.com/watch?v=gIJfC-1BgGk"
+    },
+    {
+      "titre": "La Bourdaloue",
+      "source": "La Pâte de Dom (YouTube)",
+      "url": "https://www.youtube.com/watch?v=C-jpGfcZOOE"
     }
   ],
   "tarte-au-citron": [
@@ -695,6 +735,16 @@
       "titre": "Foncer une tarte (pâte sucrée)",
       "source": "Afpa (YouTube)",
       "url": "https://www.youtube.com/watch?v=SfhOox9_TaY"
+    },
+    {
+      "titre": "La tarte au citron",
+      "source": "La Pâte de Dom (YouTube)",
+      "url": "https://www.youtube.com/watch?v=ZU_oIE1XdWk"
+    },
+    {
+      "titre": "La pâte sucrée : recette, fonçage, cuisson",
+      "source": "La Pâte de Dom (YouTube)",
+      "url": "https://www.youtube.com/watch?v=jvsdM7D7IIs"
     }
   ],
   "pithiviers": [
@@ -707,6 +757,11 @@
       "titre": "Crème d'amandes",
       "source": "Afpa (YouTube)",
       "url": "https://www.youtube.com/watch?v=3yZh1Z0_e9k"
+    },
+    {
+      "titre": "La pâte feuilletée, tout savoir",
+      "source": "La Pâte de Dom (YouTube)",
+      "url": "https://www.youtube.com/watch?v=rcSOGffhU0Y"
     }
   ],
   "mille-feuille": [
@@ -719,6 +774,11 @@
       "titre": "Pâte feuilletée",
       "source": "Afpa (YouTube)",
       "url": "https://www.youtube.com/watch?v=T4ljZPmE7e0"
+    },
+    {
+      "titre": "Le mille-feuille au fondant",
+      "source": "La Pâte de Dom (YouTube)",
+      "url": "https://www.youtube.com/watch?v=QpC0-1T60Ow"
     }
   ],
   "savarin-chantilly": [
@@ -738,6 +798,11 @@
       "titre": "Forêt-noire originale",
       "source": "Chefs en ligne (YouTube)",
       "url": "https://www.youtube.com/watch?v=8JHAo2tiQqo"
+    },
+    {
+      "titre": "La forêt-noire",
+      "source": "La Pâte de Dom (YouTube)",
+      "url": "https://www.youtube.com/watch?v=xqJJFh2C6-E"
     }
   ],
   "sorbets-aux-fruits": [
@@ -759,6 +824,11 @@
       "titre": "Macaron chocolat",
       "source": "Chefs en ligne (YouTube)",
       "url": "https://www.youtube.com/watch?v=VQLCr-CnzHQ"
+    },
+    {
+      "titre": "Le macaron au chocolat, meringue française",
+      "source": "La Pâte de Dom (YouTube)",
+      "url": "https://www.youtube.com/watch?v=QYPrAnpyEMY"
     }
   ],
   "tuiles-aux-amandes": [
@@ -804,6 +874,34 @@
       "titre": "Tourner des pommes de terre",
       "source": "Afpa (YouTube)",
       "url": "https://www.youtube.com/watch?v=PXAg5VvBWAg"
+    }
+  ],
+  "opera": [
+    {
+      "titre": "L'opéra",
+      "source": "La Pâte de Dom (YouTube)",
+      "url": "https://www.youtube.com/watch?v=FAjkUVLuMP0"
+    }
+  ],
+  "tarte-au-chocolat": [
+    {
+      "titre": "Tarte au chocolat, 2 recettes faciles",
+      "source": "La Pâte de Dom (YouTube)",
+      "url": "https://www.youtube.com/watch?v=6mn_GKZR1T4"
+    }
+  ],
+  "entremets-facon-tiramisu": [
+    {
+      "titre": "Tiramisu et biscuits cuillère maison",
+      "source": "La Pâte de Dom (YouTube)",
+      "url": "https://www.youtube.com/watch?v=n1AIdNFscBU"
+    }
+  ],
+  "miroir-passion-framboise": [
+    {
+      "titre": "Réussir un glaçage miroir",
+      "source": "La Pâte de Dom (YouTube)",
+      "url": "https://www.youtube.com/watch?v=yoV18RmGPp8"
     }
   ]
 }
