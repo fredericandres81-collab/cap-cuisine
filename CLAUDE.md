@@ -19,8 +19,9 @@ lui répondre simplement, sans jargon.
 - `outils/liens_videos.json` : liens vers des vidéos sur Internet, par fiche (id → liste {titre, source, url}),
   fusionnés par le convertisseur. **Consigne du formateur : toujours lui DEMANDER AVANT d'ajouter des liens vidéo.**
   Lui proposer la liste (titre, chaîne, lien) et n'ajouter que les vidéos qu'il valide. Ne jamais en ajouter de
-  sa propre initiative, même lors de la mise à jour hebdomadaire. Sources acceptées : **Afpa**, **Chefs en ligne** et
-  **Eloy Spinnler** (chaînes YouTube « Afpa », « Chefsenligne » et « Eloy Spinnler » @eloyspinnler) en priorité ; vérifier la chaîne de chaque vidéo avant de la proposer.
+  sa propre initiative, même lors de la mise à jour hebdomadaire. Sources acceptées : **Afpa**, **Chefs en ligne**,
+  **Eloy Spinnler** et **La Pâte de Dom** (chaînes YouTube « Afpa », « Chefsenligne », « Eloy Spinnler » @eloyspinnler et
+  « La Pâte de Dom » @lapatededom, pâtisserie, ajoutée le 29/11/2026) en priorité ; vérifier la chaîne de chaque vidéo avant de la proposer.
   Si ces chaînes n'ont rien, le formateur accepte qu'on cherche ailleurs (28/11/2026) : proposer alors des sources
   sérieuses (WebTV hôtellerie-restauration des académies, filières professionnelles…) en précisant la chaîne, et
   n'ajouter que ce qu'il valide.
