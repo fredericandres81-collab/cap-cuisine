@@ -347,6 +347,7 @@ body.vue-fiche .site-header .lead { display: none; }
   /* Denrées en colonne de gauche, matériel + technique + remarques à droite */
   body.vue-fiche .fiche-section:has(table.denrees) { float: left; width: 39%; margin-right: 0; }
   body.vue-fiche .fiche-section:not(:has(table.denrees)) { margin-left: 42%; }
+  body.vue-fiche .fiche-section:has(.materiel) { clear: both; }
   body.vue-fiche .source { clear: both; }
   body.vue-fiche table.denrees tr.sous-titre td { font-size: 8.5pt; padding-top: .8mm; }
   body.vue-fiche table.denrees thead th { font-size: 7.5pt; }

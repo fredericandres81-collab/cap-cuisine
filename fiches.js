@@ -272,16 +272,6 @@
     vue.append(section("Denrées", reglage, el("div", { class: "table-scroll" }, table), ...notes,
       el("p", { class: "note", text: "PM : pour mémoire (quantité à doser selon le besoin)." })));
 
-    if (f.materiel.length) {
-      const g = el("div", { class: "materiel" });
-      f.materiel.forEach(m => {
-        const ul = el("ul");
-        m.items.forEach(x => ul.append(el("li", { text: x })));
-        g.append(el("div", { class: "card mat" }, m.titre ? el("h3", { text: m.titre }) : null, ul));
-      });
-      vue.append(section("Matériel", g));
-    }
-
     if (f.etapes.length) {
       const ol = el("ol", { class: "etapes" });
       f.etapes.forEach(e => {
@@ -298,6 +288,16 @@
 
     if (f.remarques.length) {
       vue.append(section("Remarques", ...f.remarques.map(r => el("p", { class: "card remarque", text: r }))));
+    }
+
+    if (f.materiel.length) {
+      const g = el("div", { class: "materiel" });
+      f.materiel.forEach(m => {
+        const ul = el("ul");
+        m.items.forEach(x => ul.append(el("li", { text: x })));
+        g.append(el("div", { class: "card mat" }, m.titre ? el("h3", { text: m.titre }) : null, ul));
+      });
+      vue.append(section("Matériel", g));
     }
 
     vue.append(el("p", { class: "muted small source", text: "Fiche n° " + (f.numero < 100 ? f.numero : "—") + " · " + f.theme }));
