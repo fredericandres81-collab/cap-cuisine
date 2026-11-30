@@ -32,6 +32,9 @@ lui répondre simplement, sans jargon.
   lue dans le schéma d'origine avec `python3 -I outils/types_schema.py schemas/<id>.pdf`). Le convertisseur les applique.
   Garder titres d'étapes, termes culinaires, quantités, températures, durées et matériel. Puis redessiner les schémas :
   `node outils/generer_schemas.js <fiches-data.js> sources/reecritures schemas` (police `outils/polices/`, Excalifont, OFL).
+- `outils/reecrire_docx.py <sources> <fiches-data.js> <schemas> <sortie>` : applique les réécritures et le code couleur MFR
+  aux fiches Word du livre (copies dans <sortie>, avec les nouveaux schémas) pour le PC du formateur. Version du 30/11/2026
+  donnée en .zip (la session cloud n'avait pas accès au dossier du PC).
 - `outils/chiffrer.py` : `publier CODE` chiffre ces fichiers dans `protege/` (dont l'archive `sources.tar.gz.enc`) ;
   `extraire CODE` restaure `sources/` depuis l'archive chiffrée. Chiffrement déterministe : un fichier inchangé
   garde exactement le même `.enc` (pas de gonflement du dépôt).

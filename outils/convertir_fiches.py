@@ -177,7 +177,7 @@ def parse(path):
                     if c:
                         t = " ".join(c)
                         if t.startswith("Remarque"):
-                            t = norm(t[len("Remarque"):].lstrip(" :"))
+                            t = norm(re.sub(r"^Remarques?\s*:?", "", t))
                         f["remarques"].append(t)
     return f
 
