@@ -1,6 +1,13 @@
 // Fonctionnement des quiz (les questions sont dans quizzes-data.js)
 (function () {
-  const QUIZZES = window.QUIZZES;
+  // Quiz par séance (quizzes-seq-*.js) : format court q / c / b / e / r, affichés avant les quiz de révision.
+  const SEQ = (window.QUIZZES_SEQ || []).map(z => ({
+    id: z.id, titre: z.titre, matiere: z.matiere,
+    questions: z.questions.map(x => ({ q: x.q, choix: x.c, bonne: x.b, explication: x.e }))
+  }));
+  window.QUIZ_RAPPELS = window.QUIZ_RAPPELS || {};
+  (window.QUIZZES_SEQ || []).forEach(z => { window.QUIZ_RAPPELS[z.id] = z.questions.map(x => x.r); });
+  const QUIZZES = SEQ.concat(window.QUIZZES || []);
   const liste = document.getElementById("liste-quiz");
   const jeu = document.getElementById("jeu");
 
