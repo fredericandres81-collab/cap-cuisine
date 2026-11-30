@@ -1,15 +1,35 @@
+/* Code couleur MFR (Pantone → couleur écran) :
+   129 C jaune #F3D03E · 7407 C ocre doré #CBA052 · 7516 C ocre brun #9C5221
+   4695 C brun foncé #5B2B21 · 4625 C brun terre #4F2C1D
+   7746 C vert clair #737B2C · 574 C vert forêt #4A5A1C
+   428 C gris bleuté #C1C6C8 · 549 C bleu ardoise #6A9FB5 · 533 C bleu nuit #1F2A44
+   1815 C rouge brique #7C2529 · Black 6 C #101820 · blanc #FFFFFF */
 :root {
-  --bg: #faf7f2;
+  --mfr-jaune: #F3D03E;
+  --mfr-ocre-dore: #CBA052;
+  --mfr-ocre-brun: #9C5221;
+  --mfr-brun-fonce: #5B2B21;
+  --mfr-brun-terre: #4F2C1D;
+  --mfr-vert-clair: #737B2C;
+  --mfr-vert-foret: #4A5A1C;
+  --mfr-gris-bleu: #C1C6C8;
+  --mfr-bleu-ardoise: #6A9FB5;
+  --mfr-bleu-nuit: #1F2A44;
+  --mfr-brique: #7C2529;
+  --mfr-noir: #101820;
+
+  --bg: #faf7f0;
   --card: #ffffff;
-  --ink: #1f2328;
-  --muted: #5f6670;
-  --accent: #b5482a;
-  --accent-soft: #f6e3dc;
-  --line: #e6e0d6;
-  --ok: #1f7a4a;
-  --ok-soft: #dff1e6;
-  --ko: #b42318;
-  --ko-soft: #fbe4e2;
+  --ink: #1c1f26;
+  --muted: #5e5a55;
+  --header: var(--mfr-bleu-nuit);
+  --accent: var(--mfr-ocre-brun);
+  --accent-soft: #f5e6cf;
+  --line: #e5ddcc;
+  --ok: var(--mfr-vert-foret);
+  --ok-soft: #e8edd5;
+  --ko: var(--mfr-brique);
+  --ko-soft: #f3dedd;
   --radius: 14px;
 }
 
@@ -28,7 +48,8 @@ body {
 .wrap { max-width: 860px; margin: 0 auto; padding: 0 16px; }
 
 /* ---------- En-tête ---------- */
-.site-header { background: var(--accent); color: #fff; padding-top: 32px; }
+.site-header { background: var(--header); color: #fff; padding-top: 32px; }
+.site-header .eyebrow { color: var(--mfr-jaune); opacity: 1; }
 .eyebrow { margin: 0; text-transform: uppercase; letter-spacing: .08em; font-size: .8rem; opacity: .85; }
 h1 { margin: 4px 0 8px; font-size: clamp(2rem, 6vw, 2.8rem); }
 .lead { margin: 0 0 20px; max-width: 34em; opacity: .95; }
@@ -36,7 +57,8 @@ h1 { margin: 4px 0 8px; font-size: clamp(2rem, 6vw, 2.8rem); }
 .site-header { padding-bottom: 4px; }
 .tabs {
   position: sticky; top: 0; z-index: 10;
-  background: var(--accent);
+  background: var(--header);
+  border-bottom: 4px solid var(--mfr-jaune);
   box-shadow: 0 2px 6px rgba(0,0,0,.12);
 }
 .tabs-inner { display: flex; gap: 4px; overflow-x: auto; padding-top: 4px; padding-bottom: 4px; }
@@ -198,7 +220,7 @@ table.denrees td:first-child { font-weight: 400; }
 table.denrees th, table.denrees td { padding: 8px 10px; }
 table.denrees .num { text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
 table.denrees td.change { color: var(--accent); font-weight: 700; }
-table.denrees tr.sous-titre td { background: #f4efe7; font-weight: 700; font-size: .9rem; }
+table.denrees tr.sous-titre td { background: #f1e9da; font-weight: 700; font-size: .9rem; }
 .note { font-size: .88rem; color: var(--muted); margin: 8px 0 0; }
 
 .materiel { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 10px; }
@@ -218,7 +240,7 @@ table.denrees tr.sous-titre td { background: #f4efe7; font-weight: 700; font-siz
 .duree { font-size: .85rem; color: var(--muted); white-space: nowrap; }
 .etape ul { margin: 6px 0 0; padding-left: 18px; }
 .etape li { margin-bottom: 3px; }
-.vigilance { margin: 8px 0 0; background: #fff6e0; border-radius: 8px; padding: 8px 10px; font-size: .92rem; }
+.vigilance { margin: 8px 0 0; background: #fbf0c9; border-left: 4px solid var(--mfr-ocre-dore); border-radius: 8px; padding: 8px 10px; font-size: .92rem; }
 .remarque { border-left: 4px solid var(--accent); }
 .video { width: 100%; max-width: 480px; border-radius: 12px; background: #000; }
 .source { margin-top: 20px; }
@@ -277,6 +299,6 @@ body.vue-fiche .site-header .lead { display: none; }
 .lien-video-source { display: block; margin-top: 3px; line-height: 1.3; }
 
 /* Rappel de cours sous la réponse d'un quiz */
-.rappel { margin-top: 12px; background: #eef4fb; border-left: 4px solid #3a6ea5; border-radius: 8px; padding: 10px 12px; }
+.rappel { margin-top: 12px; background: #e9eef0; border-left: 4px solid var(--mfr-bleu-ardoise); border-radius: 8px; padding: 10px 12px; }
 .question .rappel p, .rappel p { margin: 0; font-size: .95rem; line-height: 1.5; font-weight: 400; }
-.question .rappel .rappel-titre, .rappel .rappel-titre { font-weight: 700; color: #2c5a8a; margin-bottom: 4px; }
+.question .rappel .rappel-titre, .rappel .rappel-titre { font-weight: 700; color: var(--mfr-bleu-nuit); margin-bottom: 4px; }

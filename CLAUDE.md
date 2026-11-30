@@ -80,6 +80,13 @@ Il dépose une copie du dossier de la semaine sur son Google Drive, dans le doss
 - Signature du site : « CAP Cuisine » (ou « CAP Cuisine · CSHCR · PSR »). **Ne mentionner ni la MFR, ni le nom du
   formateur** (demande du 28/11/2026) : pas de « M. Andrès » ni de « Frédéric Andrès » sur les pages, les fiches, les PDF
   ou les vidéos (texte à l'image et métadonnées).
+- **Code couleur MFR** (demandé le 30/11/2026), à utiliser pour tout le site et tout nouveau document : variables `--mfr-*`
+  en tête de `style.css`. Pantone → CMJN → écran : 129 C jaune (0/18/80/0) #F3D03E · 7407 C ocre doré (15/40/85/0) #CBA052 ·
+  7516 C ocre brun (30/65/90/10) #9C5221 · 4695 C brun foncé (40/75/80/35) #5B2B21 · 4625 C brun terre (45/70/80/45) #4F2C1D ·
+  7746 C vert clair (50/35/100/15) #737B2C · 574 C vert forêt (65/45/95/30) #4A5A1C · 428 C gris bleuté (20/10/10/0) #C1C6C8 ·
+  549 C bleu ardoise (65/30/25/5) #6A9FB5 · 533 C bleu nuit (90/75/40/30) #1F2A44 · 1815 C rouge brique (35/90/80/35) #7C2529 ·
+  Black 6 C #101820 · blanc. Usage sur le site : en-tête bleu nuit avec liseré jaune, boutons et titres ocre brun,
+  bonne réponse vert forêt, erreur rouge brique, points de vigilance ocre doré, rappels de cours bleu ardoise.
 - Le site est masqué des moteurs de recherche (`<meta name="robots" content="noindex, nofollow">` sur chaque page) : le garder sur toute nouvelle page.
 
 - Les fiches sont adaptées d'un livre : elles ne doivent jamais être publiées en clair (seulement dans `protege/`).
