@@ -310,3 +310,55 @@ body.vue-fiche .site-header .lead { display: none; }
 .rappel { margin-top: 12px; background: #e9eef0; border-left: 4px solid var(--mfr-bleu-ardoise); border-radius: 8px; padding: 10px 12px; }
 .question .rappel p, .rappel p { margin: 0; font-size: .95rem; line-height: 1.5; font-weight: 400; }
 .question .rappel .rappel-titre, .rappel .rappel-titre { font-weight: 700; color: var(--mfr-bleu-nuit); margin-bottom: 4px; }
+
+/* ---------- Impression compacte des fiches techniques (moins de pages) ---------- */
+@media print {
+  /* Une marge de page remplie remplace l'en-tête et le pied ajoutés par le navigateur (date, heure, titre, adresse). */
+  @page { size: A4; margin: 9mm 10mm 10mm;
+    @top-left { content: ""; } @top-center { content: ""; } @top-right { content: ""; }
+    @bottom-left { content: ""; } @bottom-center { content: ""; }
+    @bottom-right { content: counter(page) " / " counter(pages); font: 7pt sans-serif; color: #777; } }
+  body.vue-fiche { font-size: 9.5pt; line-height: 1.3; }
+  body.vue-fiche main, body.vue-fiche .wrap { max-width: none; padding: 0; margin: 0; }
+  body.vue-fiche .fiche-section:has(video), body.vue-fiche .fiche-section:has(.liens-videos) { display: none !important; }
+  body.vue-fiche .fiche-section { margin-top: 3mm; }
+  body.vue-fiche .h-section { font-size: 11pt; margin: 0 0 1.5mm; padding-bottom: .5mm; border-bottom: 1px solid #999; }
+  body.vue-fiche h1.fiche-titre { font-size: 15pt; margin: 0; }
+  body.vue-fiche .eyebrow-dark { font-size: 7.5pt; }
+  body.vue-fiche .poste, body.vue-fiche .description { margin: .5mm 0; font-size: 9pt; }
+  body.vue-fiche .infos { display: flex; flex-wrap: wrap; gap: 1mm 4mm; margin: 1.5mm 0 0; }
+  body.vue-fiche .info { background: none !important; border: 0; padding: 0; border-radius: 0; display: block; }
+  body.vue-fiche .info-label { font-size: 7pt; margin-right: 1mm; }
+  body.vue-fiche .info-val { font-size: 8.5pt; font-weight: 600; }
+  body.vue-fiche .couverts { margin: 0 0 1mm; font-size: 8.5pt; }
+  body.vue-fiche .couverts input { border: 0; padding: 0; width: 3em; font: inherit; font-weight: 700; background: none; }
+  body.vue-fiche .table-scroll { border: 0; border-radius: 0; overflow: visible; break-inside: auto; }
+  body.vue-fiche table.denrees { font-size: 8.5pt; }
+  body.vue-fiche table.denrees th, body.vue-fiche table.denrees td { padding: .3mm 1.5mm; }
+  body.vue-fiche table.denrees tr { break-inside: avoid; }
+  body.vue-fiche .note { font-size: 7.5pt; margin: .5mm 0; }
+  body.vue-fiche .materiel { display: block; }
+  body.vue-fiche .card.mat { border: 0; padding: 0; margin: 0 0 .5mm; break-inside: auto; }
+  body.vue-fiche .card.mat h3 { display: inline; font-size: 8.5pt; margin: 0 1mm 0 0; }
+  body.vue-fiche .card.mat h3::after { content: " :"; }
+  body.vue-fiche .card.mat ul { display: inline; margin: 0; padding: 0; font-size: 8.5pt; }
+  body.vue-fiche .card.mat li { display: inline; }
+  body.vue-fiche .card.mat li + li::before { content: " · "; }
+  /* Denrées en colonne de gauche, matériel + technique + remarques à droite */
+  body.vue-fiche .fiche-section:has(table.denrees) { float: left; width: 39%; margin-right: 0; }
+  body.vue-fiche .fiche-section:not(:has(table.denrees)) { margin-left: 42%; }
+  body.vue-fiche .source { clear: both; }
+  body.vue-fiche table.denrees tr.sous-titre td { font-size: 8.5pt; padding-top: .8mm; }
+  body.vue-fiche table.denrees thead th { font-size: 7.5pt; }
+  body.vue-fiche ol.etapes { margin: 0; padding: 0; }
+  body.vue-fiche .etape { border: 0; border-left: 2px solid #999; border-radius: 0; padding: 0 0 0 2mm; margin: 0 0 1.2mm;
+    gap: 2mm; break-inside: avoid; background: none; }
+  body.vue-fiche .etape-n { width: 5mm; height: 5mm; font-size: 8pt; flex: none; }
+  body.vue-fiche .etape-tete h3 { font-size: 9pt; margin: 0; }
+  body.vue-fiche .duree { font-size: 7.5pt; padding: 0; }
+  body.vue-fiche .etape ul { margin: .5mm 0 0; padding-left: 4mm; font-size: 8.5pt; }
+  body.vue-fiche .etape li { margin: 0; }
+  body.vue-fiche .vigilance { font-size: 8pt; padding: .5mm 1.5mm; margin-top: .5mm; }
+  body.vue-fiche .card.remarque { border: 0; padding: 0; margin: 0 0 1mm; font-size: 8.5pt; break-inside: auto; }
+  body.vue-fiche .source { margin-top: 2mm; font-size: 7pt; }
+}
