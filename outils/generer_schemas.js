@@ -19,6 +19,15 @@ const TYPES = {
   sauce: ['#a5d8ff', '#1971c2', 'Sauces, appareils, finitions'],
   dressage: ['#d0bfff', '#7048e8', 'Dressage'],
 };
+// Couleur devinée d'après le titre, quand le schéma d'origine ne permet pas de la lire.
+function typeDevine(titre) {
+  const t = String(titre || '').toLowerCase();
+  if (/mettre en place|mise en place/.test(t)) return 'mise';
+  if (/dresser|dressage|servir|envoyer/.test(t)) return 'dressage';
+  if (/sauce|appareil|liaison|roux|velouté|crème|caramel|glaçage|finir|terminer|lier|monter|mayonnaise|vinaigrette|beurre|nappage|coulis|sirop/.test(t)) return 'sauce';
+  if (/cuire|cuisson|marquer|rôtir|pocher|frire|griller|sauter|braiser|blanchir|poêler|gratiner|glacer|réduire|confire/.test(t)) return 'cuisson';
+  return 'prep';
+}
 const esc = s => String(s || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 
 function court(t, max) {
@@ -107,7 +116,7 @@ function page(f, r) {
     const r = JSON.parse(fs.readFileSync(path.join(reecDir, nom), 'utf8'));
     const f = FICHES.find(x => x.id === id);
     if (!f || !r.types) continue;
-    if (r.types.length !== (f.etapes || []).length) { console.log('ATTENTION : nombre de types ≠ nombre d\'étapes pour', id); continue; }
+    if (r.types.length !== (f.etapes || []).length) r.types = (f.etapes || []).map(e => typeDevine(e.titre));
     await p.setContent(page(f, r), { waitUntil: 'load' });
     await p.evaluate(() => document.fonts.ready);
     const h = await p.evaluate(() => document.querySelector('.feuille').scrollHeight);
