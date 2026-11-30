@@ -11,6 +11,11 @@ lui répondre simplement, sans jargon.
 - `quiz.html` + `quiz-app.js` : quiz. Questions dans `quizzes-data.js` (un bloc par quiz, `bonne` = index de la bonne réponse).
   Rappels de cours (2-4 lignes, affichés sous chaque réponse) dans `quizzes-rappels.js` : une liste par quiz, dans le
   même ordre que les questions. Tout nouveau quiz ou nouvelle question doit avoir son rappel.
+- Quiz par séance du séquençage (30/11/2026) : `quizzes-seq-techno.js`, `quizzes-seq-gestion.js`, `quizzes-seq-sciences.js`
+  (49 quiz : Technologie cuisine, Gestion appliquée, Sciences appliquées, CAP 1 et CAP 2, titre « Séance N · Fiche N — … »).
+  Format court par question : q, c (choix), b (bonne), e (explication), r (rappel de cours, dans le même fichier).
+  `quiz-app.js` les fusionne et les affiche avant les quiz de révision. Séquençages fournis par le formateur (Word).
+  Vérifier que la bonne réponse n'est pas trop souvent la plus longue (objectif < 20 %).
 - `fiches.html` + `fiches.js` : fiches techniques, **protégées par un code d'accès** (code de classe donné par le formateur).
   Tout le contenu des fiches est chiffré dans `protege/` (AES-GCM, clé dérivée du code, voir `outils/chiffrer.py`) ;
   le navigateur déchiffre après saisie du code.
