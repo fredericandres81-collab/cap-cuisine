@@ -1,9 +1,11 @@
 // Redessine les schémas PDF (déroulé en étapes) des fiches réécrites.
-// Usage : node outils/generer_schemas.js <fiches-data.js> <dossier reecritures> <dossier schemas>
+// Usage : node outils/generer_schemas.js <fiches-data.js> <dossier reecritures> <dossier schemas> [--marquer]
+// --marquer : enregistre seulement les empreintes (quand les PDF présents sont déjà ceux publiés).
 // Une fiche est traitée si sources/reecritures/<id>.json existe et contient "types" (une couleur par étape).
 // Le texte de chaque étape vient de la fiche réécrite (champ "schema" de l'étape, sinon le premier geste).
 const fs = require('fs');
 const path = require('path');
+const crypto = require('crypto');
 const { chromium } = require('playwright');
 
 const [, , dataFile, reecDir, outDir] = process.argv;
@@ -111,19 +113,30 @@ function page(f, r) {
   const navigateur = await chromium.launch();
   const p = await navigateur.newPage();
   let n = 0;
-  for (const nom of fs.readdirSync(reecDir).filter(x => x.endsWith('.json')).sort()) {
+  // Empreinte de chaque schéma déjà dessiné : on ne redessine que si la fiche, sa réécriture ou cet outil ont changé
+  // (un PDF redessiné n'est jamais identique octet par octet, ce qui gonflerait le dépôt).
+  const fEmp = path.join(reecDir, '.empreintes-schemas.json');
+  const emp = fs.existsSync(fEmp) ? JSON.parse(fs.readFileSync(fEmp, 'utf8')) : {};
+  const outil = fs.readFileSync(__filename, 'utf8');
+  for (const nom of fs.readdirSync(reecDir).filter(x => x.endsWith('.json') && !x.startsWith('.')).sort()) {
     const id = nom.slice(0, -5);
     const r = JSON.parse(fs.readFileSync(path.join(reecDir, nom), 'utf8'));
     const f = FICHES.find(x => x.id === id);
     if (!f || !r.types) continue;
+    const emp1 = crypto.createHash('sha256').update(outil + JSON.stringify(f) + JSON.stringify(r)).digest('hex');
+    const sortie = path.join(outDir, id + '.pdf');
+    if (emp[id] === emp1 && fs.existsSync(sortie)) continue;
+    if (process.argv[5] === '--marquer') { emp[id] = emp1; continue; }
     if (r.types.length !== (f.etapes || []).length) r.types = (f.etapes || []).map(e => typeDevine(e.titre));
     await p.setContent(page(f, r), { waitUntil: 'load' });
     await p.evaluate(() => document.fonts.ready);
     const h = await p.evaluate(() => document.querySelector('.feuille').scrollHeight);
     if (h > 1125) console.log('ATTENTION : le schéma de', id, 'déborde de la page');
-    await p.pdf({ path: path.join(outDir, id + '.pdf'), format: 'A4', printBackground: true, pageRanges: '1' });
+    emp[id] = emp1;
+    await p.pdf({ path: sortie, format: 'A4', printBackground: true, pageRanges: '1' });
     n++;
   }
+  fs.writeFileSync(fEmp, JSON.stringify(emp, null, 1));
   await navigateur.close();
   console.log(n, 'schémas redessinés');
 })();

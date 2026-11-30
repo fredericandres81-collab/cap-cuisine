@@ -318,7 +318,7 @@ def main():
         par_id = {f["id"]: f for f in fiches}
         n = 0
         for name in sorted(os.listdir(reec)):
-            if not name.endswith(".json"):
+            if not name.endswith(".json") or name.startswith("."):
                 continue
             fid = name[:-5]
             if fid not in par_id:
