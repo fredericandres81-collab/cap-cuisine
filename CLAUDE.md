@@ -80,9 +80,12 @@ Il dépose une copie du dossier de la semaine sur son Google Drive, dans le doss
 
 - Après toute modification du site : `python3 -I outils/maj_version.py` avant le commit (cache des téléphones).
 - Commits : utiliser la configuration git du dépôt (adresse anonyme GitHub `users.noreply.github.com`), **jamais** l'adresse Gmail du formateur.
-- Signature du site : « CAP Cuisine » (ou « CAP Cuisine · CSHCR · PSR »). **Ne mentionner ni la MFR, ni le nom du
-  formateur** (demande du 28/11/2026) : pas de « M. Andrès » ni de « Frédéric Andrès » sur les pages, les fiches, les PDF
-  ou les vidéos (texte à l'image et métadonnées).
+- Signature du site : « CAP Cuisine » (ou « CAP Cuisine · CSHCR · PSR ») suivie, dans le pied de page, de
+  « Frédéric Andrès, formateur cuisine » (nom remis sur le site le 30/11/2026 à sa demande, une fois les fiches réécrites).
+  **Toujours ne pas mentionner la MFR** sur les pages, les fiches, les PDF ou les vidéos. Les PDF des semaines restent
+  nettoyés par `outils/retirer_mfr_pdf.py` (logo et bandeau MFR).
+- Photos d'en-tête (`images/accueil.jpg`, `quiz.jpg`, `fiches.jpg`) : Unsplash, licence libre, auteur crédité dans le pied
+  de page de chaque page. Pour en changer : outil Unsplash (search_photos puis download_asset), image ~1400 px, < 200 Ko.
 - **Code couleur MFR** (demandé le 30/11/2026), à utiliser pour tout le site et tout nouveau document : variables `--mfr-*`
   en tête de `style.css`. Pantone → CMJN → écran : 129 C jaune (0/18/80/0) #F3D03E · 7407 C ocre doré (15/40/85/0) #CBA052 ·
   7516 C ocre brun (30/65/90/10) #9C5221 · 4695 C brun foncé (40/75/80/35) #5B2B21 · 4625 C brun terre (45/70/80/45) #4F2C1D ·

@@ -48,7 +48,11 @@ body {
 .wrap { max-width: 860px; margin: 0 auto; padding: 0 16px; }
 
 /* ---------- En-tête ---------- */
-.site-header { background: var(--header); color: #fff; padding-top: 32px; }
+.site-header { background: var(--header); color: #fff; padding-top: 32px; background-size: cover; background-position: center; }
+.photo-accueil { background-image: linear-gradient(rgba(31,42,68,.45), rgba(31,42,68,.78)), url("images/accueil.jpg"); }
+.photo-quiz    { background-image: linear-gradient(rgba(31,42,68,.45), rgba(31,42,68,.78)), url("images/quiz.jpg"); }
+.photo-fiches  { background-image: linear-gradient(rgba(31,42,68,.45), rgba(31,42,68,.78)), url("images/fiches.jpg"); }
+.site-header h1, .site-header .lead, .site-header .eyebrow { text-shadow: 0 1px 3px rgba(0,0,0,.35); }
 .site-header .eyebrow { color: var(--mfr-jaune); opacity: 1; }
 .eyebrow { margin: 0; text-transform: uppercase; letter-spacing: .08em; font-size: .8rem; opacity: .85; }
 h1 { margin: 4px 0 8px; font-size: clamp(2rem, 6vw, 2.8rem); }
@@ -136,6 +140,10 @@ button#restart, button.print {
 }
 
 .site-footer { padding: 32px 0; color: var(--muted); font-size: .9rem; text-align: center; }
+.site-footer p { margin: 0 0 4px; }
+.site-footer .signature { color: var(--ink); font-weight: 600; }
+.site-footer .credit { font-size: .78rem; }
+.site-footer .credit a { color: var(--muted); }
 
 /* ---------- Impression : seulement la fiche choisie ---------- */
 @media print {
