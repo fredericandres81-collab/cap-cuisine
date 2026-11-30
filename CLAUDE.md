@@ -25,6 +25,13 @@ lui répondre simplement, sans jargon.
   Si ces chaînes n'ont rien, le formateur accepte qu'on cherche ailleurs (28/11/2026) : proposer alors des sources
   sérieuses (WebTV hôtellerie-restauration des académies, filières professionnelles…) en précisant la chaîne, et
   n'ajouter que ce qu'il valide.
+- Réécriture des fiches du livre (demandée le 30/11/2026, en cours : 3 fiches d'essai faites, attente de validation du
+  style avant de faire les ~190 autres par lots, thème par thème ; ne pas toucher aux fiches personnelles du formateur).
+  Textes réécrits dans `sources/reecritures/<id>.json` (donc chiffrés avec les sources, jamais en clair dans git) :
+  `description`, `remarques`, `notes`, `etapes` [{n, gestes, schema?}], `vigilance`, `types` (couleur de chaque étape,
+  lue dans le schéma d'origine avec `python3 -I outils/types_schema.py schemas/<id>.pdf`). Le convertisseur les applique.
+  Garder titres d'étapes, termes culinaires, quantités, températures, durées et matériel. Puis redessiner les schémas :
+  `node outils/generer_schemas.js <fiches-data.js> sources/reecritures schemas` (police `outils/polices/`, Excalifont, OFL).
 - `outils/chiffrer.py` : `publier CODE` chiffre ces fichiers dans `protege/` (dont l'archive `sources.tar.gz.enc`) ;
   `extraire CODE` restaure `sources/` depuis l'archive chiffrée. Chiffrement déterministe : un fichier inchangé
   garde exactement le même `.enc` (pas de gonflement du dépôt).

@@ -311,6 +311,32 @@ def main():
     for f in fiches:
         f.pop("_bandeau", None)
 
+    # Textes réécrits (sources/reecritures/<id>.json, chiffrés avec les sources) : remplacent la description,
+    # les remarques, les notes et les gestes des étapes ; titres, quantités et matériel ne changent pas.
+    reec = os.path.join(SRC, "reecritures")
+    if os.path.isdir(reec):
+        par_id = {f["id"]: f for f in fiches}
+        n = 0
+        for name in sorted(os.listdir(reec)):
+            if not name.endswith(".json"):
+                continue
+            fid = name[:-5]
+            if fid not in par_id:
+                print("ATTENTION : fiche inconnue dans reecritures :", fid)
+                continue
+            f, r = par_id[fid], json.load(open(os.path.join(reec, name), encoding="utf-8"))
+            for cle in ("description", "remarques", "notes"):
+                if cle in r:
+                    f[cle] = r[cle]
+            etapes = {str(e["n"]): e for e in f.get("etapes", [])}
+            for e in r.get("etapes", []):
+                if str(e["n"]) in etapes:
+                    etapes[str(e["n"])]["gestes"] = e["gestes"]
+                else:
+                    print("ATTENTION : étape", e["n"], "inconnue dans", fid)
+            n += 1
+        print(n, "fiches réécrites")
+
     # Liens vers des vidéos sur Internet (outils/liens_videos.json)
     liens = os.path.join(os.path.dirname(os.path.abspath(__file__)), "liens_videos.json")
     if os.path.exists(liens):
