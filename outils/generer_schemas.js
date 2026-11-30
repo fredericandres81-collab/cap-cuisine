@@ -15,11 +15,12 @@ const FICHES = window.FICHES_DATA.fiches;
 const police = fs.readFileSync(path.join(__dirname, 'polices', 'Excalifont-Regular.woff2')).toString('base64');
 
 const TYPES = {
-  mise: ['#b3f2bb', '#2f9e44', 'Mise en place'],
-  prep: ['#fff3bf', '#f08c00', 'Préparations'],
-  cuisson: ['#ffd8a8', '#e8590c', 'Cuissons'],
-  sauce: ['#a5d8ff', '#1971c2', 'Sauces, appareils, finitions'],
-  dressage: ['#d0bfff', '#7048e8', 'Dressage'],
+  // Code couleur MFR : vert clair 7746 C, ocre doré 7407 C, ocre brun 7516 C, bleu ardoise 549 C, bleu nuit 533 C
+  mise: ['#e6ebc8', '#737B2C', 'Mise en place'],
+  prep: ['#fbf0c2', '#CBA052', 'Préparations'],
+  cuisson: ['#f3dcc4', '#9C5221', 'Cuissons'],
+  sauce: ['#d9e8ee', '#6A9FB5', 'Sauces, appareils, finitions'],
+  dressage: ['#d6dae4', '#1F2A44', 'Dressage'],
 };
 // Couleur devinée d'après le titre, quand le schéma d'origine ne permet pas de la lire.
 function typeDevine(titre) {
@@ -72,10 +73,10 @@ function page(f, r) {
   @font-face{font-family:Excalifont;src:url(data:font/woff2;base64,${police}) format('woff2')}
   @page{size:A4;margin:0}
   *{box-sizing:border-box}
-  body{margin:0;font-family:Excalifont,'Comic Sans MS',sans-serif;color:#1e1e1e}
+  body{margin:0;font-family:Excalifont,'Comic Sans MS',sans-serif;color:#101820}
   .feuille{width:210mm;height:297mm;padding:9mm 10mm 7mm;display:flex;flex-direction:column}
   .sur{font-size:10pt;color:#555}
-  h1{font-size:22pt;margin:1mm 0 0;font-weight:normal;display:inline-block;border-bottom:2.5px solid #e8590c;padding-bottom:1mm}
+  h1{font-size:22pt;margin:1mm 0 0;font-weight:normal;display:inline-block;border-bottom:2.5px solid #F3D03E;padding-bottom:1mm}
   .sous{font-size:10.5pt;margin:1.5mm 0 2.5mm}
   .chips{display:flex;gap:3mm;margin-bottom:4mm}
   .chip{border:1.5px solid #999;background:#f1f3f5;border-radius:3px;padding:1.2mm 3mm;font-size:9.5pt;box-shadow:1.5px 1.5px 0 #ccc}
@@ -89,9 +90,9 @@ function page(f, r) {
   .g{font-size:${deuxCol ? '8.6' : '9.6'}pt;line-height:1.25;margin-top:.8mm;color:#333}
   .duree{flex:none;border:1.5px solid #555;background:#fff;padding:.6mm 2mm;font-size:8.5pt;box-shadow:1px 1px 0 #999}
   .fleche{text-align:center;font-size:14pt;line-height:1;margin:.6mm 0;color:#333}
-  .vig{margin-top:5mm;border:2px solid #e03131;border-radius:3px;padding:2.5mm 4mm;
-    background:repeating-linear-gradient(135deg,#fff 0 6px,#ffe3e3 6px 7px)}
-  .vig h2{margin:0 0 1mm;font-size:12pt;font-weight:normal;color:#c92a2a}
+  .vig{margin-top:5mm;border:2px solid #7C2529;border-radius:3px;padding:2.5mm 4mm;
+    background:repeating-linear-gradient(135deg,#fff 0 6px,#f3dedd 6px 7px)}
+  .vig h2{margin:0 0 1mm;font-size:12pt;font-weight:normal;color:#7C2529}
   .vig ul{margin:0;padding-left:5mm;font-size:10pt;line-height:1.3}
   .bas{margin-top:auto}
   .legende{display:flex;justify-content:center;gap:5mm;font-size:8.5pt;margin-bottom:2mm}
