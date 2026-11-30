@@ -25,8 +25,8 @@ lui répondre simplement, sans jargon.
   Si ces chaînes n'ont rien, le formateur accepte qu'on cherche ailleurs (28/11/2026) : proposer alors des sources
   sérieuses (WebTV hôtellerie-restauration des académies, filières professionnelles…) en précisant la chaîne, et
   n'ajouter que ce qu'il valide.
-- Réécriture des fiches du livre (demandée le 30/11/2026, en cours : 3 fiches d'essai faites, attente de validation du
-  style avant de faire les ~190 autres par lots, thème par thème ; ne pas toucher aux fiches personnelles du formateur).
+- Réécriture des fiches du livre : **FAITE (30/11/2026)**, les 191 fiches du livre sont réécrites et leurs schémas redessinés
+  (fiches personnelles du formateur non touchées). Pour une nouvelle fiche du livre, faire de même.
   Textes réécrits dans `sources/reecritures/<id>.json` (donc chiffrés avec les sources, jamais en clair dans git) :
   `description`, `remarques`, `notes`, `etapes` [{n, gestes, schema?}], `vigilance`, `types` (couleur de chaque étape,
   lue dans le schéma d'origine avec `python3 -I outils/types_schema.py schemas/<id>.pdf`). Le convertisseur les applique.
