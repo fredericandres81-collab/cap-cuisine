@@ -35,6 +35,9 @@ lui répondre simplement, sans jargon.
 - `outils/reecrire_docx.py <sources> <fiches-data.js> <schemas> <sortie>` : applique les réécritures et le code couleur MFR
   aux fiches Word du livre (copies dans <sortie>, avec les nouveaux schémas) pour le PC du formateur. Version du 30/11/2026
   donnée en .zip (la session cloud n'avait pas accès au dossier du PC).
+- `outils/compacter_docx.py <dossier>` : met en page les fiches Word comme l'impression du site (colonnes Word : denrées |
+  technique, matériel à la fin, texte plus petit, ~2 pages). À lancer sur la sortie de `reecrire_docx.py`. Sur le PC du
+  formateur, les fiches sont dans `OneDrive - MFR\Bureau\cours\FT cuisine` (dossier à remplacer).
 - `outils/chiffrer.py` : `publier CODE` chiffre ces fichiers dans `protege/` (dont l'archive `sources.tar.gz.enc`) ;
   `extraire CODE` restaure `sources/` depuis l'archive chiffrée. Chiffrement déterministe : un fichier inchangé
   garde exactement le même `.enc` (pas de gonflement du dépôt).
