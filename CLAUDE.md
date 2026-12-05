@@ -82,7 +82,7 @@ Il dépose une copie du dossier de la semaine sur son Google Drive, dans le doss
    s'affiche, chaque nouvelle fiche s'ouvre sans erreur JS.
 6. Lancer `python3 -I outils/maj_version.py` (numéro de version sur les .css/.js, sinon les téléphones gardent
    l'ancienne version en cache), puis commit et push sur `main` ; GitHub Pages republie en 1 à 2 minutes. Mettre à jour le nombre de fiches dans
-   `index.html` si besoin (« 197 fiches »).
+   `index.html` si besoin (bon « Fiches techniques » de l'accueil, « 206 fiches »).
 
 ## Points d'attention
 
@@ -92,6 +92,10 @@ Il dépose une copie du dossier de la semaine sur son Google Drive, dans le doss
   « Frédéric Andrès, formateur cuisine » (nom remis sur le site le 30/11/2026 à sa demande, une fois les fiches réécrites).
   **Toujours ne pas mentionner la MFR** sur les pages, les fiches, les PDF ou les vidéos. Les PDF des semaines restent
   nettoyés par `outils/retirer_mfr_pdf.py` (logo et bandeau MFR).
+- **Design (05/12/2026)** : titres en *Barlow Condensed*, texte en *Atkinson Hyperlegible* (polices libres OFL, hébergées
+  dans `polices/`, rien chargé de l'extérieur). Fond gris inox clair. Sur l'accueil, les trois entrées (Réviser, Quiz,
+  Fiches techniques) sont des « bons » accrochés à la barre du passe (`.passe`, `.bon`) : les nombres de quiz et de fiches
+  y sont écrits à la main (« 89 quiz », « 206 fiches »), à mettre à jour.
 - Photos d'en-tête (`images/accueil.jpg`, `quiz.jpg`, `fiches.jpg`) : Unsplash, licence libre, auteur crédité dans le pied
   de page de chaque page. Pour en changer : outil Unsplash (search_photos puis download_asset), image ~1400 px, < 200 Ko.
 - **Code couleur MFR** (demandé le 30/11/2026), à utiliser pour tout le site et tout nouveau document : variables `--mfr-*`

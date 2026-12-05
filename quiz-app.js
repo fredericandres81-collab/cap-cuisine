@@ -70,7 +70,7 @@
         el("span", { class: "muted", text: "Question " + (i + 1) + " / " + questions.length + " · Score : " + score }));
       const carte = el("div", { class: "card question" }, el("p", { class: "eyebrow-dark", text: quiz.titre }), el("p", { class: "q-texte", text: q.q }));
       const choix = el("div", { class: "choices" });
-      const suivant = el("button", { type: "button", class: "btn suivant", hidden: "" }, i + 1 < questions.length ? "Question suivante →" : "Voir mon résultat");
+      const suivant = el("button", { type: "button", class: "btn suivant", hidden: "" }, i + 1 < questions.length ? "Question suivante" : "Voir mon résultat");
       q.ordre.forEach(idx => {
         const b = el("button", { type: "button", text: q.choix[idx] });
         b.addEventListener("click", () => {
