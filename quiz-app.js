@@ -22,27 +22,63 @@
     return e;
   };
 
-  // Meilleurs scores, gardés sur l'appareil de l'élève (facultatif)
-  const lireScores = () => { try { return JSON.parse(localStorage.getItem("quiz-scores") || "{}"); } catch (e) { return {}; } };
-  const garderScore = (id, s) => {
-    try { const all = lireScores(); if (!(id in all) || s > all[id]) { all[id] = s; localStorage.setItem("quiz-scores", JSON.stringify(all)); } } catch (e) { /* stockage indisponible */ }
+  // ---------- Progression, gardée sur l'appareil de l'élève ----------
+  // Format : { [id]: { best, last, essais, hist: [{ d: "JJ/MM", s: score }] } }
+  const CLE = "quiz-progression";
+  const lireProgression = () => { try { return JSON.parse(localStorage.getItem(CLE) || "{}"); } catch (e) { return {}; } };
+  const ecrireProgression = (p) => { try { localStorage.setItem(CLE, JSON.stringify(p)); } catch (e) { /* stockage indisponible */ } };
+  const enregistrerTentative = (id, score) => {
+    const p = lireProgression();
+    const e = p[id] || { best: 0, last: 0, essais: 0, hist: [] };
+    const d = new Date();
+    e.hist = (e.hist || []).concat([{ d: String(d.getDate()).padStart(2, "0") + "/" + String(d.getMonth() + 1).padStart(2, "0"), s: score }]).slice(-10);
+    e.last = score; e.essais = (e.essais || 0) + 1; e.best = Math.max(e.best || 0, score);
+    p[id] = e; ecrireProgression(p);
   };
+  const reinitialiserProgression = () => { try { localStorage.removeItem(CLE); } catch (e) {} };
 
   const melanger = arr => { const a = arr.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
 
   // ---------- Liste des quiz ----------
   function afficherListe() {
-    const scores = lireScores();
+    const prog = lireProgression();
     liste.innerHTML = "";
+
+    // Bandeau de progression globale
+    const tentes = QUIZZES.filter(q => prog[q.id]);
+    const masterises = tentes.filter(q => prog[q.id].best / q.questions.length >= 0.8);
+    if (QUIZZES.length) {
+      const effacer = el("button", { type: "button", class: "btn-prog-effacer", text: "Réinitialiser ma progression" });
+      effacer.addEventListener("click", () => {
+        if (confirm("Effacer tous tes scores enregistrés sur cet appareil ?")) { reinitialiserProgression(); afficherListe(); }
+      });
+      const meta = tentes.length
+        ? tentes.length + " quiz" + (tentes.length > 1 ? " tentés" : " tenté") + " · " + masterises.length + " masterisé" + (masterises.length > 1 ? "s" : "") + " (80 % ou plus)"
+        : "Aucun quiz terminé pour le moment : lance-toi !";
+      liste.append(el("div", { class: "quiz-prog", role: "status" },
+        el("p", { class: "quiz-prog-titre", text: "📈 Ma progression" }),
+        el("p", { class: "quiz-prog-meta", text: meta }),
+        effacer));
+    }
+
     const matieres = [...new Set(QUIZZES.map(q => q.matiere))];
     matieres.forEach(m => {
       liste.append(el("h2", { class: "theme-titre", text: m }));
       const g = el("div", { class: "grille" });
       QUIZZES.filter(q => q.matiere === m).forEach(q => {
-        const best = scores[q.id];
-        g.append(el("a", { class: "fiche-item quiz-item", href: "#" + q.id },
-          el("span", { class: "fiche-item-titre", text: q.titre }),
-          el("span", { class: "fiche-item-meta", text: q.questions.length + " questions" + (best != null ? " · meilleur score : " + best + "/" + q.questions.length : "") })));
+        const e = prog[q.id];
+        const n = q.questions.length;
+        const master = e && e.best / n >= 0.8;
+        let metaTxt = n + " questions";
+        if (e) {
+          metaTxt += " · meilleur : " + e.best + "/" + n;
+          if (e.essais > 1) metaTxt += " · dernier : " + e.last + "/" + n;
+          if (e.essais > 2) metaTxt += " · " + e.essais + " essais";
+        }
+        const item = el("a", { class: "fiche-item quiz-item" + (master ? " quiz-master" : ""), href: "#" + q.id },
+          el("span", { class: "fiche-item-titre", text: q.titre + (master ? " ✓" : "") }),
+          el("span", { class: "fiche-item-meta", text: metaTxt }));
+        g.append(item);
       });
       liste.append(g);
     });
@@ -94,9 +130,11 @@
     }
 
     function resultat() {
-      garderScore(quiz.id, score);
+      enregistrerTentative(quiz.id, score);
+      const prog = lireProgression()[quiz.id] || {};
       const n = questions.length;
       const msg = score === n ? "Parfait, bravo !" : score >= n * 0.8 ? "Très bien !" : score >= n * 0.5 ? "Pas mal, encore un effort." : "À retravailler : relis ta fiche de révision.";
+      const record = prog.essais > 1 ? (prog.best === score ? " 🏆 Nouveau record !" : " (record : " + prog.best + "/" + n + ")") : "";
       jeu.innerHTML = "";
       const rejouer = el("button", { type: "button", class: "btn", text: "Recommencer" });
       rejouer.addEventListener("click", () => lancer(quiz));
@@ -105,7 +143,7 @@
         el("div", { class: "card resultat" },
           el("p", { class: "eyebrow-dark", text: quiz.titre }),
           el("p", { class: "score-final", text: score + " / " + n }),
-          el("p", { class: "lead-dark", text: msg }),
+          el("p", { class: "lead-dark", text: msg + record }),
           el("div", { class: "actions" }, rejouer, el("a", { class: "btn btn-light", href: "#", text: "Choisir un autre quiz" }))));
       if (erreurs.length) {
         jeu.append(el("h2", { class: "theme-titre", text: "À revoir" }));
