@@ -84,6 +84,7 @@ function afficher() {
       '<td><button type="button" class="cal-suppr" data-i="' + i + '" aria-label="Retirer ' + echappe(x.nom) + '">✕</button></td></tr>';
   }).join("");
   el("vide").hidden = recette.length > 0;
+  el("form-carnet").hidden = recette.length === 0;
   var t = totaux();
   el("total").innerHTML = ligneTotal(t);
   bilan(t);
@@ -177,11 +178,14 @@ el("form-perso").addEventListener("submit", function (e) {
    - 10 à 17 ans : formule de Schofield (1985) avec poids et taille
        garçon 0,068 P + 0,574 T + 2,157 ; fille 0,035 P + 1,948 T + 0,837
    (P en kg, T en m, A en années). Besoin = MB × niveau d'activité physique (NAP). */
-var besoinPerso = null; // kcal par jour, si l'élève a fait le calcul
+var besoinPerso = null; // kcal par jour, si l'élève a fait le calcul (gardé sur le téléphone, voir le carnet)
 
 el("form-besoin").addEventListener("submit", function (e) {
   e.preventDefault();
-  var f = e.target;
+  calculerBesoin(true);
+});
+function calculerBesoin(garder) {
+  var f = el("form-besoin");
   var age = parseFloat(f.age.value), P = parseFloat(String(f.poids.value).replace(",", ".")),
       T = parseFloat(f.taille.value) / 100, nap = parseFloat(f.nap.value), h = f.sexe.value === "h";
   if (!(age > 0 && P > 0 && T > 0)) return;
@@ -190,6 +194,15 @@ el("form-besoin").addEventListener("submit", function (e) {
     : (h ? 0.068 * P + 0.574 * T + 2.157 : 0.035 * P + 1.948 * T + 0.837);
   var mb = mbMJ * 1000 / 4.184, besoin = mb * nap;
   besoinPerso = besoin;
+  if (garder) {
+    var auj = isoJour(new Date());
+    historique = historique.filter(function (h) { return h.d !== auj; });
+    historique.push({ d: auj, kcal: Math.round(besoin), poids: P });
+    historique.sort(function (a, b) { return a.d < b.d ? -1 : 1; });
+    stocker(CLE_BESOIN, historique);
+    stocker(CLE_PROFIL, { sexe: f.sexe.value, age: f.age.value, poids: f.poids.value, taille: f.taille.value, nap: f.nap.value });
+  }
+  afficherCarnet();
   function arr(x) { return Math.round(x / 10) * 10; }
   el("resultat-besoin").innerHTML =
     '<div class="card cal-bilan">' +
@@ -206,9 +219,147 @@ el("form-besoin").addEventListener("submit", function (e) {
       "</div>" +
       '<p class="small">Repas conseillés : petit-déjeuner 25 % (' + nb(arr(besoin * 0.25), 0) + " kcal), déjeuner 35 % (" +
         nb(arr(besoin * 0.35), 0) + " kcal), goûter 10 % (" + nb(arr(besoin * 0.10), 0) + " kcal), dîner 30 % (" + nb(arr(besoin * 0.30), 0) + " kcal).</p>" +
-      '<p class="small">C\'est une estimation : le besoin réel varie d\'une personne à l\'autre. Les pourcentages de ta recette sont maintenant calculés sur ton besoin.</p>' +
+      '<p class="small">C\'est une estimation : le besoin réel varie d\'une personne à l\'autre. Ton besoin est gardé sur ce téléphone : ta recette et ton carnet y sont comparés.</p>' +
+      htmlHistorique() +
+      '<p><button type="button" class="btn btn-light" id="besoin-oublier">Oublier mon besoin</button></p>' +
     "</div>";
   afficher();
+}
+el("resultat-besoin").addEventListener("click", function (e) {
+  if (!e.target.closest("#besoin-oublier")) return;
+  try { localStorage.removeItem(CLE_BESOIN); localStorage.removeItem(CLE_PROFIL); } catch (err) {}
+  besoinPerso = null; historique = []; el("resultat-besoin").innerHTML = ""; el("form-besoin").reset();
+  afficher(); afficherCarnet();
+});
+
+/* ---------- Carnet : ce que j'ai mangé, jour par jour, et somme de la semaine ----------
+   Gardé uniquement sur le téléphone (localStorage), toujours dans un try/catch. */
+var CLE_CARNET = "cap-cuisine-carnet-calories", CLE_BESOIN = "cap-cuisine-besoin-historique", CLE_PROFIL = "cap-cuisine-besoin-profil";
+var JOURS = ["Lundi", "Mardi", "Mercredi", "Jeudi", "Vendredi", "Samedi", "Dimanche"];
+var REPAS = ["Petit-déjeuner", "Déjeuner", "Goûter", "Dîner", "Autre"];
+
+function lire(cle, defaut) {
+  try { var v = localStorage.getItem(cle); return v === null ? defaut : JSON.parse(v); } catch (e) { return defaut; }
+}
+function stocker(cle, val) {
+  try { localStorage.setItem(cle, JSON.stringify(val)); return true; } catch (e) { return false; }
+}
+function isoJour(d) { // date locale au format 2026-12-07
+  return d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0");
+}
+function lundiDe(d) { var x = new Date(d.getFullYear(), d.getMonth(), d.getDate()); x.setDate(x.getDate() - (x.getDay() + 6) % 7); return x; }
+function dateCourte(d) { return d.toLocaleDateString("fr-FR", { day: "numeric", month: "long" }); }
+
+var carnet = lire(CLE_CARNET, []);
+if (!Array.isArray(carnet)) carnet = [];
+var lundiAffiche = lundiDe(new Date());
+/* Historique du besoin : [{d: date du calcul, kcal, poids}], du plus ancien au plus récent.
+   Chaque jour du carnet est comparé au besoin calculé le plus récemment avant ce jour (poids qui change dans l'année). */
+var historique = lire(CLE_BESOIN, []);
+if (!Array.isArray(historique)) historique = [];
+historique = historique.filter(function (h) { return h && typeof h.kcal === "number" && h.kcal > 0 && h.d; });
+if (historique.length) besoinPerso = historique[historique.length - 1].kcal;
+function besoinLe(iso) {
+  if (!historique.length) return null;
+  var b = historique[0].kcal; // avant le premier calcul : on prend le premier besoin connu
+  historique.forEach(function (h) { if (h.d <= iso) b = h.kcal; });
+  return b;
+}
+function htmlHistorique() {
+  if (historique.length < 2) return '<p class="small">Si ton poids change dans l\'année, modifie-le et appuie de nouveau sur « Calculer » : ton carnet utilisera le nouveau besoin à partir de ce jour.</p>';
+  return '<h3>Évolution de ton besoin</h3><ul class="cal-jour-liste">' + historique.slice().reverse().map(function (h) {
+    return "<li><span>" + new Date(h.d + "T12:00").toLocaleDateString("fr-FR", { day: "numeric", month: "long", year: "numeric" }) +
+      (h.poids ? " · " + nb(h.poids, 1) + " kg" : "") + "</span><span><strong>" + nb(Math.round(h.kcal / 10) * 10, 0) + " kcal</strong></span></li>";
+  }).join("") + '</ul><p class="small">Modifie ton poids et appuie sur « Calculer » à chaque changement.</p>';
+}
+(function () { // remettre les cases du besoin telles que l'élève les a remplies
+  var pr = lire(CLE_PROFIL, null), f = el("form-besoin");
+  if (!pr || typeof pr !== "object") return;
+  ["sexe", "age", "poids", "taille", "nap"].forEach(function (k) { if (pr[k] != null) f[k].value = pr[k]; });
+  if (f.checkValidity()) calculerBesoin(false);
+})();
+
+el("form-carnet").jour.value = isoJour(new Date());
+el("form-carnet").addEventListener("submit", function (e) {
+  e.preventDefault();
+  var f = e.target, t = totaux();
+  var n = Math.max(1, parseInt(el("portions").value, 10) || 1);
+  var mange = Math.max(0, parseFloat(String(f.portions.value).replace(",", ".")) || 0) / n; // part de la recette mangée
+  var nom = f.nom.value.trim() || recette.map(function (x) { return x.nom.split(",")[0]; }).slice(0, 3).join(", ");
+  carnet.push({ id: Date.now(), d: f.jour.value || isoJour(new Date()), r: f.repas.value, nom: nom,
+    kcal: Math.round(t.kcal * mange), p: +(t.p * mange).toFixed(1), g: +(t.g * mange).toFixed(1), l: +(t.l * mange).toFixed(1) });
+  var ok = stocker(CLE_CARNET, carnet);
+  el("carnet-ok").textContent = ok ? "Ajouté au carnet (" + nb(Math.round(t.kcal * mange), 0) + " kcal). Tu peux effacer la recette et en faire une autre."
+                                   : "Impossible de garder le carnet sur ce téléphone (navigation privée ?).";
+  f.nom.value = "";
+  lundiAffiche = lundiDe(new Date(f.jour.value + "T12:00"));
+  afficherCarnet();
+});
+
+function afficherCarnet() {
+  var debut = lundiAffiche, fin = new Date(debut); fin.setDate(fin.getDate() + 6);
+  el("sem-titre").textContent = "Semaine du " + dateCourte(debut) + " au " + dateCourte(fin);
+  var tot = { kcal: 0, p: 0, g: 0, l: 0 }, joursRemplis = 0, besoinJours = 0, cible = 0, html = "";
+  for (var k = 0; k < 7; k++) { var dk = new Date(debut); dk.setDate(dk.getDate() + k); cible += besoinLe(isoJour(dk)) || 0; }
+  if (!historique.length) cible = null;
+  for (var j = 0; j < 7; j++) {
+    var d = new Date(debut); d.setDate(d.getDate() + j);
+    var iso = isoJour(d);
+    var lignes = carnet.filter(function (x) { return x.d === iso; })
+      .sort(function (a, b) { return REPAS.indexOf(a.r) - REPAS.indexOf(b.r) || a.id - b.id; });
+    if (!lignes.length) continue;
+    joursRemplis++;
+    var tj = { kcal: 0, p: 0, g: 0, l: 0 };
+    lignes.forEach(function (x) { ["kcal", "p", "g", "l"].forEach(function (k) { tj[k] += x[k]; tot[k] += x[k]; }); });
+    var bj = besoinLe(iso);
+    besoinJours += bj || 0;
+    var pc = bj ? " · " + Math.round(tj.kcal / bj * 100) + " % de ton besoin" : "";
+    var ecartJour = bj ? '<p class="cal-ecart ' + (tj.kcal > bj ? "plus" : "moins") + '">' + ecart(tj.kcal, bj, "du jour", iso < isoJour(new Date())) + "</p>" : "";
+    html += '<div class="card cal-jour"><h3>' + JOURS[j] + " " + dateCourte(d) + ' <span class="cal-jour-total">' + nb(tj.kcal, 0) + " kcal</span></h3>" +
+      '<p class="small">' + nb(Math.round(tj.kcal * 4.184), 0) + " kJ · P " + nb(tj.p, 0) + " g · G " + nb(tj.g, 0) + " g · L " + nb(tj.l, 0) + " g" + pc + "</p>" + ecartJour +
+      '<ul class="cal-jour-liste">' + lignes.map(function (x) {
+        return "<li><span><strong>" + echappe(x.r) + "</strong> · " + echappe(x.nom) + "</span><span>" + nb(x.kcal, 0) + " kcal" +
+          ' <button type="button" class="cal-suppr" data-id="' + x.id + '" aria-label="Retirer ' + echappe(x.nom) + ' du carnet">✕</button></span></li>';
+      }).join("") + "</ul></div>";
+  }
+  el("carnet-jours").innerHTML = html;
+  if (!joursRemplis) {
+    el("carnet-semaine").innerHTML = '<p class="small">Rien dans le carnet pour cette semaine.</p>';
+    return;
+  }
+  el("carnet-semaine").innerHTML = '<div class="card cal-bilan"><h3>Total de la semaine</h3><div class="infos">' +
+    info("Énergie", nb(tot.kcal, 0) + " kcal", nb(Math.round(tot.kcal * 4.184), 0) + " kJ" +
+      (cible ? " · " + Math.round(tot.kcal / cible * 100) + " % de ton besoin de la semaine (" + nb(Math.round(cible / 10) * 10, 0) + " kcal)" : "")) +
+    info("Moyenne par jour", nb(Math.round(tot.kcal / joursRemplis), 0) + " kcal", "sur " + joursRemplis + (joursRemplis > 1 ? " jours remplis" : " jour rempli") +
+      (cible ? " · besoin : " + nb(Math.round(cible / 7 / 10) * 10, 0) + " kcal" : "")) +
+    info("Protides", nb(tot.p, 0) + " g", "") + info("Glucides", nb(tot.g, 0) + " g", "") + info("Lipides", nb(tot.l, 0) + " g", "") +
+    "</div>" + (cible
+      ? '<p class="cal-ecart ' + (tot.kcal > cible ? "plus" : "moins") + '">Semaine : ' + ecart(tot.kcal, cible, "de la semaine") + "</p>" +
+        '<p class="small">' + (joursRemplis > 1 ? "Sur les " + joursRemplis + " jours remplis" : "Sur le jour rempli") + ", ton besoin était de " +
+        nb(Math.round(besoinJours / 10) * 10, 0) + " kcal : " + ecart(tot.kcal, besoinJours, "").replace(/ $/, "") + ".</p>"
+      : '<p class="small">Calcule ton besoin (plus bas) pour voir la différence entre ce que tu as mangé et ce dont ton corps a besoin.</p>') + "</div>";
+}
+function ecart(mange, besoin, quand, passe) { // phrase « il te reste… » ou « … de plus que ton besoin »
+  var d = Math.round(mange - besoin);
+  if (Math.abs(d) < 10) return "pile ton besoin " + quand;
+  if (passe && d < 0) return "il t'a manqué " + nb(-d, 0) + " kcal (" + nb(Math.round(-d * 4.184), 0) + " kJ) par rapport à ton besoin " + quand;
+  return d < 0 ? "il te reste " + nb(-d, 0) + " kcal (" + nb(Math.round(-d * 4.184), 0) + " kJ) pour atteindre ton besoin " + quand
+               : nb(d, 0) + " kcal (" + nb(Math.round(d * 4.184), 0) + " kJ) de plus que ton besoin " + quand;
+}
+
+el("carnet-jours").addEventListener("click", function (e) {
+  var b = e.target.closest(".cal-suppr");
+  if (!b) return;
+  carnet = carnet.filter(function (x) { return String(x.id) !== b.dataset.id; });
+  stocker(CLE_CARNET, carnet);
+  afficherCarnet();
+});
+el("sem-prec").addEventListener("click", function () { lundiAffiche.setDate(lundiAffiche.getDate() - 7); afficherCarnet(); });
+el("sem-suiv").addEventListener("click", function () { lundiAffiche.setDate(lundiAffiche.getDate() + 7); afficherCarnet(); });
+el("carnet-vider").addEventListener("click", function () {
+  if (!carnet.length || !confirm("Effacer tout le carnet, toutes les semaines ?")) return;
+  carnet = []; stocker(CLE_CARNET, carnet); afficherCarnet();
 });
 
 afficher();
+afficherCarnet();
