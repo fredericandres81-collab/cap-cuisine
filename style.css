@@ -518,6 +518,7 @@ body.vue-fiche .site-header .lead { display: none; }
 .cal-barre .p, .cal-legende .p { background: var(--mfr-bleu-ardoise); }
 .cal-barre .g, .cal-legende .g { background: var(--mfr-ocre-dore); }
 .cal-barre .l, .cal-legende .l { background: var(--mfr-ocre-brun); }
+.cal-barre .a, .cal-legende .a { background: var(--mfr-brique); }
 .cal-barre .g { color: var(--mfr-noir); }
 .cal-legende { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 14px; margin: 8px 0; font-size: .92rem; }
 .cal-legende > span { white-space: nowrap; }
@@ -525,6 +526,8 @@ body.vue-fiche .site-header .lead { display: none; }
 .cal-perso { margin-top: 10px; }
 .cal-form { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 10px; align-items: end; }
 .cal-form label { display: flex; flex-direction: column; gap: 4px; font-weight: 600; font-size: .95rem; }
+.cal-form .cal-large { grid-column: 1 / -1; }
+.cal-form select { font: inherit; padding: 8px 10px; border: 1px solid var(--line); border-radius: 8px; background: #fff; max-width: 100%; }
 .cal-form input { font: inherit; padding: 8px 10px; border: 1px solid var(--line); border-radius: 8px; }
 @media print {
   body.page-calories .search-bar, body.page-calories .cal-resultats, body.page-calories .cal-perso,

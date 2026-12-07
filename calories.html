@@ -6,13 +6,13 @@
   <meta name="robots" content="noindex, nofollow">
   <title>Calories et macros – CAP Cuisine</title>
   <meta name="description" content="Calcule les calories, protides, glucides et lipides d'une recette.">
-  <link rel="stylesheet" href="style.css?v=202612070552">
+  <link rel="stylesheet" href="style.css?v=202612070605">
 </head>
 <body class="page-calories">
   <header class="site-header">
     <div class="wrap">
       <h1>Calories et macros</h1>
-      <p class="lead">Ajoute les denrées de ta recette avec leur poids : tu obtiens l'énergie (kcal) et les protides, glucides et lipides, pour toute la recette et par portion.</p>
+      <p class="lead">Calcule ton besoin en énergie par jour, puis les calories, protides, glucides et lipides d'un aliment, d'un plat ou de ta recette.</p>
     </div>
   </header>
   <nav class="tabs" aria-label="Sections">
@@ -21,6 +21,7 @@
       <a href="quiz.html">Quiz</a>
       <a href="fiches.html">Fiches techniques</a>
       <a href="calories.html" aria-current="page">Calories</a>
+      <a href="#besoin">Mon besoin</a>
     </div>
   </nav>
 
@@ -29,8 +30,8 @@
       <h2>Ta recette</h2>
 
       <div class="search-bar">
-        <label for="cherche" class="sr-only">Chercher une denrée</label>
-        <input id="cherche" type="search" placeholder="Chercher une denrée : beurre, farine, saumon…" autocomplete="off">
+        <label for="cherche" class="sr-only">Chercher un aliment ou un plat</label>
+        <input id="cherche" type="search" placeholder="Aliment ou plat : beurre, saumon, pizza, blanquette…" autocomplete="off">
       </div>
       <div id="resultats" class="cal-resultats" aria-live="polite"></div>
 
@@ -44,7 +45,7 @@
         </table>
       </div>
       <p class="small">P = protides, G = glucides, L = lipides (en grammes).</p>
-      <p id="vide" class="small">Aucune denrée pour l'instant. Cherche une denrée ci-dessus pour l'ajouter.</p>
+      <p id="vide" class="small">Aucun aliment pour l'instant. Cherche un aliment ou un plat ci-dessus (plus de 3 300 au choix) : il est ajouté pour 100 g, change ensuite le poids.</p>
 
       <div class="couverts cal-portions">
         <label for="portions">Nombre de portions</label>
@@ -70,6 +71,29 @@
       </details>
     </section>
 
+    <section id="besoin">
+      <h2>Mon besoin par jour</h2>
+      <p>Ton corps dépense de l'énergie même au repos (métabolisme de base), puis selon ton activité. Remplis ces cases : le calcul est fait sur ton téléphone, rien n'est envoyé ni gardé.</p>
+      <form id="form-besoin" class="card cal-form">
+        <label>Sexe
+          <select name="sexe"><option value="f">Fille / femme</option><option value="h">Garçon / homme</option></select>
+        </label>
+        <label>Âge (ans) <input name="age" type="number" min="10" max="100" inputmode="numeric" required></label>
+        <label>Poids (kg) <input name="poids" type="number" min="25" max="250" step="any" inputmode="decimal" required></label>
+        <label>Taille (cm) <input name="taille" type="number" min="120" max="230" inputmode="numeric" required></label>
+        <label class="cal-large">Activité
+          <select name="nap">
+            <option value="1.4">Peu active (assis, pas de sport)</option>
+            <option value="1.6">Moyenne (cours, un peu de sport)</option>
+            <option value="1.8" selected>Active (debout en cuisine, sport)</option>
+            <option value="2.0">Très active (sport intense en plus)</option>
+          </select>
+        </label>
+        <button class="btn" type="submit">Calculer</button>
+      </form>
+      <div id="resultat-besoin" aria-live="polite"></div>
+    </section>
+
     <section id="rappel">
       <h2>Rappel de cours</h2>
       <div class="card">
@@ -78,10 +102,12 @@
           <li><strong>Protides</strong> (protéines) : 1 g = <strong>4 kcal</strong> (17 kJ). Rôle bâtisseur : muscles, peau, organes.</li>
           <li><strong>Glucides</strong> (sucres, amidon) : 1 g = <strong>4 kcal</strong> (17 kJ). Rôle énergétique rapide.</li>
           <li><strong>Lipides</strong> (matières grasses) : 1 g = <strong>9 kcal</strong> (38 kJ). Rôle énergétique de réserve.</li>
+          <li>À savoir : l'<strong>alcool</strong> apporte aussi de l'énergie : 1 g = 7 kcal (29 kJ), sans aucun intérêt nutritionnel.</li>
         </ul>
         <p>Répartition conseillée de l'énergie de la journée : <strong>10 à 20 %</strong> de protides, <strong>40 à 55 %</strong> de glucides, <strong>35 à 40 %</strong> de lipides.</p>
         <p class="small">1 kcal = 4,18 kJ. Repères d'un adulte pour une journée (étiquetage européen) : 2 000 kcal, 50 g de protéines, 260 g de glucides, 70 g de lipides.</p>
-        <p class="small">Les valeurs de la liste sont des moyennes indicatives pour 100 g de denrée <strong>crue</strong> (sauf mention), arrondies à partir de la table Ciqual de l'Anses. Pèse les denrées crues et épluchées.</p>
+        <p class="small">Attention à bien choisir l'aliment <strong>cru</strong> ou <strong>cuit</strong> selon ce que tu pèses : 100 g de riz cru donnent environ 300 g de riz cuit.</p>
+        <p class="small">Source des valeurs : Anses. 2025. Table de composition nutritionnelle des aliments Ciqual (<a href="https://ciqual.anses.fr/">ciqual.anses.fr</a>), licence ouverte Etalab 2.0.</p>
       </div>
     </section>
   </main>
@@ -92,6 +118,7 @@
     </div>
   </footer>
 
-  <script src="calories.js?v=202612070552"></script>
+  <script src="calories-data.js?v=202612070605"></script>
+  <script src="calories.js?v=202612070605"></script>
 </body>
 </html>

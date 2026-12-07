@@ -16,6 +16,11 @@ lui répondre simplement, sans jargon.
   Format court par question : q, c (choix), b (bonne), e (explication), r (rappel de cours, dans le même fichier).
   `quiz-app.js` les fusionne et les affiche avant les quiz de révision. Séquençages fournis par le formateur (Word).
   Vérifier que la bonne réponse n'est pas trop souvent la plus longue (objectif < 20 %).
+- `calories.html` + `calories.js` : compteur de calories et de macros (recette, par portion) et calcul du besoin énergétique
+  par jour (Black et al. dès 18 ans, Schofield de 10 à 17 ans, × niveau d'activité). Rien n'est gardé sur le téléphone.
+  Aliments : `calories-data.js`, généré depuis la table **Ciqual 2025 de l'Anses** (licence Etalab 2.0, citer la source sur
+  la page) par `python3 -I outils/convertir_ciqual.py <fichier .xlsx> calories-data.js`. Fichier .xlsx sur
+  entrepot.recherche.data.gouv.fr (doi:10.57745/RDMHWY) ; environnement cloud « cap-cuisine » autorisé à le télécharger.
 - `fiches.html` + `fiches.js` : fiches techniques, **protégées par un code d'accès** (code de classe donné par le formateur).
   Tout le contenu des fiches est chiffré dans `protege/` (AES-GCM, clé dérivée du code, voir `outils/chiffrer.py`) ;
   le navigateur déchiffre après saisie du code.
