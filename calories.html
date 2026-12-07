@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Calories et macros – CAP Cuisine</title>
+  <meta name="description" content="Calcule les calories, protides, glucides et lipides d'une recette.">
+  <link rel="stylesheet" href="style.css?v=202612070552">
+</head>
+<body class="page-calories">
+  <header class="site-header">
+    <div class="wrap">
+      <h1>Calories et macros</h1>
+      <p class="lead">Ajoute les denrées de ta recette avec leur poids : tu obtiens l'énergie (kcal) et les protides, glucides et lipides, pour toute la recette et par portion.</p>
+    </div>
+  </header>
+  <nav class="tabs" aria-label="Sections">
+    <div class="wrap tabs-inner">
+      <a href="index.html#revision">Révision</a>
+      <a href="quiz.html">Quiz</a>
+      <a href="fiches.html">Fiches techniques</a>
+      <a href="calories.html" aria-current="page">Calories</a>
+    </div>
+  </nav>
+
+  <main class="wrap">
+    <section id="calcul">
+      <h2>Ta recette</h2>
+
+      <div class="search-bar">
+        <label for="cherche" class="sr-only">Chercher une denrée</label>
+        <input id="cherche" type="search" placeholder="Chercher une denrée : beurre, farine, saumon…" autocomplete="off">
+      </div>
+      <div id="resultats" class="cal-resultats" aria-live="polite"></div>
+
+      <div class="table-scroll">
+        <table class="cal-table">
+          <thead>
+            <tr><th>Denrée</th><th>g</th><th>kcal</th><th title="Protides (g)">P</th><th title="Glucides (g)">G</th><th title="Lipides (g)">L</th><th><span class="sr-only">Retirer</span></th></tr>
+          </thead>
+          <tbody id="lignes"></tbody>
+          <tfoot id="total"></tfoot>
+        </table>
+      </div>
+      <p class="small">P = protides, G = glucides, L = lipides (en grammes).</p>
+      <p id="vide" class="small">Aucune denrée pour l'instant. Cherche une denrée ci-dessus pour l'ajouter.</p>
+
+      <div class="couverts cal-portions">
+        <label for="portions">Nombre de portions</label>
+        <input id="portions" type="number" min="1" max="500" value="4" inputmode="numeric">
+        <button type="button" class="btn btn-light" id="vider">Tout effacer</button>
+        <button type="button" class="btn btn-light" id="imprimer">Imprimer</button>
+      </div>
+
+      <div id="bilan"></div>
+
+      <details class="card cal-perso">
+        <summary>Ajouter une denrée qui n'est pas dans la liste</summary>
+        <p class="small">Recopie les valeurs « pour 100 g » de l'étiquette (tableau des valeurs nutritionnelles).</p>
+        <form id="form-perso" class="cal-form">
+          <label>Nom <input name="nom" required maxlength="60"></label>
+          <label>Poids utilisé (g) <input name="g" type="number" min="0" step="any" required value="100"></label>
+          <label>Énergie (kcal / 100 g) <input name="kcal" type="number" min="0" step="any" required></label>
+          <label>Protéines (g / 100 g) <input name="p" type="number" min="0" step="any" required value="0"></label>
+          <label>Glucides (g / 100 g) <input name="gl" type="number" min="0" step="any" required value="0"></label>
+          <label>Lipides (g / 100 g) <input name="l" type="number" min="0" step="any" required value="0"></label>
+          <button class="btn" type="submit">Ajouter</button>
+        </form>
+      </details>
+    </section>
+
+    <section id="rappel">
+      <h2>Rappel de cours</h2>
+      <div class="card">
+        <p><strong>Les macronutriments</strong> sont les nutriments qui apportent de l'énergie :</p>
+        <ul>
+          <li><strong>Protides</strong> (protéines) : 1 g = <strong>4 kcal</strong> (17 kJ). Rôle bâtisseur : muscles, peau, organes.</li>
+          <li><strong>Glucides</strong> (sucres, amidon) : 1 g = <strong>4 kcal</strong> (17 kJ). Rôle énergétique rapide.</li>
+          <li><strong>Lipides</strong> (matières grasses) : 1 g = <strong>9 kcal</strong> (38 kJ). Rôle énergétique de réserve.</li>
+        </ul>
+        <p>Répartition conseillée de l'énergie de la journée : <strong>10 à 20 %</strong> de protides, <strong>40 à 55 %</strong> de glucides, <strong>35 à 40 %</strong> de lipides.</p>
+        <p class="small">1 kcal = 4,18 kJ. Repères d'un adulte pour une journée (étiquetage européen) : 2 000 kcal, 50 g de protéines, 260 g de glucides, 70 g de lipides.</p>
+        <p class="small">Les valeurs de la liste sont des moyennes indicatives pour 100 g de denrée <strong>crue</strong> (sauf mention), arrondies à partir de la table Ciqual de l'Anses. Pèse les denrées crues et épluchées.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p class="signature">CAP Cuisine · CSHCR · PSR — Frédéric Andrès, formateur cuisine</p>
+    </div>
+  </footer>
+
+  <script src="calories.js?v=202612070552"></script>
+</body>
+</html>
