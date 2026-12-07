@@ -16,11 +16,8 @@ lui répondre simplement, sans jargon.
   Format court par question : q, c (choix), b (bonne), e (explication), r (rappel de cours, dans le même fichier).
   `quiz-app.js` les fusionne et les affiche avant les quiz de révision. Séquençages fournis par le formateur (Word).
   Vérifier que la bonne réponse n'est pas trop souvent la plus longue (objectif < 20 %).
-- `calories.html` + `calories.js` : compteur de calories et de macros (recette, par portion) et calcul du besoin énergétique
-  par jour (Black et al. dès 18 ans, Schofield de 10 à 17 ans, × niveau d'activité). Carnet et besoin gardés sur le téléphone (voir `localStorage`).
-  Aliments : `calories-data.js`, généré depuis la table **Ciqual 2025 de l'Anses** (licence Etalab 2.0, citer la source sur
-  la page) par `python3 -I outils/convertir_ciqual.py <fichier .xlsx> calories-data.js`. Fichier .xlsx sur
-  entrepot.recherche.data.gouv.fr (doi:10.57745/RDMHWY) ; environnement cloud « cap-cuisine » autorisé à le télécharger.
+- `calories.html` : simple renvoi vers le site séparé « calories » (dépôt `calories`, créé le 07/12/2026 à la demande du
+  formateur). La page Calories ne fait plus partie de ce site : ne pas la remettre.
 - `fiches.html` + `fiches.js` : fiches techniques, **protégées par un code d'accès** (code de classe donné par le formateur).
   Tout le contenu des fiches est chiffré dans `protege/` (AES-GCM, clé dérivée du code, voir `outils/chiffrer.py`) ;
   le navigateur déchiffre après saisie du code.
@@ -114,10 +111,7 @@ Il dépose une copie du dossier de la semaine sur son Google Drive, dans le doss
 
 - Les fiches sont adaptées d'un livre : elles ne doivent jamais être publiées en clair (seulement dans `protege/`).
   Vérifier avec `git status` qu'aucun fichier de `.gitignore` n'est ajouté par erreur.
-- `localStorage` (toujours dans un try/catch) sert aux scores des quiz et, sur la page Calories (demande du formateur, 07/12/2026),
-  au carnet de ce que l'élève a mangé (total par jour et par semaine), à son profil (sexe, âge, poids, taille, activité) et à
-  l'historique daté de son besoin (le poids peut changer dans l'année : chaque jour du carnet est comparé au besoin valable ce jour-là).
-  Rien n'est envoyé : tout reste sur le téléphone.
+- `localStorage` sert seulement aux scores des quiz (toujours dans un try/catch).
 - Ne jamais inclure d'informations personnelles dans des requêtes vers des services extérieurs.
 
 ## À faire (demandé par le formateur)
