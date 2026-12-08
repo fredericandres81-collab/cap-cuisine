@@ -317,6 +317,8 @@ body.vue-fiche .site-header .lead { display: none; }
 .suivant { width: 100%; margin-top: 4px; padding: 14px; }
 .resultat { text-align: center; padding: 24px 18px; }
 .resultat .actions { justify-content: center; }
+.envoi-score { padding: 8px 12px; }
+.envoi-score iframe { display: block; border: 0; width: 100%; }
 .score-final { font-size: 4.5rem; font-weight: 700; line-height: 1; color: var(--accent); margin: 8px 0; }
 .lead-dark { font-size: 1.1rem; margin: 0 0 8px; }
 .bonne-rep { color: var(--ok); font-weight: 600; margin: 0; }

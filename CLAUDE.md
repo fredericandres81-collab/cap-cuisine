@@ -18,6 +18,9 @@ lui répondre simplement, sans jargon.
   Vérifier que la bonne réponse n'est pas trop souvent la plus longue (objectif < 20 %).
 - `calories.html` : simple renvoi vers le site séparé « calories » (dépôt `calories`, créé le 07/12/2026 à la demande du
   formateur). La page Calories ne fait plus partie de ce site : ne pas la remettre.
+- Fin de quiz : formulaire Tally « Résultats des quiz CAP Cuisine » (id `Kp6BkD`, champs cachés `quiz` et `score`) intégré
+  dans `quiz-app.js` : l'élève tape son prénom et son nom, le formateur voit les résultats dans Tally (demandé le 08/12/2026,
+  élèves à prévenir, RGPD).
 - `fiches.html` + `fiches.js` : fiches techniques, **protégées par un code d'accès** (code de classe donné par le formateur).
   Tout le contenu des fiches est chiffré dans `protege/` (AES-GCM, clé dérivée du code, voir `outils/chiffrer.py`) ;
   le navigateur déchiffre après saisie du code.

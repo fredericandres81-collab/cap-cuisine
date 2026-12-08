@@ -145,6 +145,11 @@
           el("p", { class: "score-final", text: score + " / " + n }),
           el("p", { class: "lead-dark", text: msg + record }),
           el("div", { class: "actions" }, rejouer, el("a", { class: "btn btn-light", href: "#", text: "Choisir un autre quiz" }))));
+      // Envoi du résultat au formateur (formulaire Tally : prénom + quiz + score)
+      const envoi = "https://tally.so/embed/Kp6BkD?hideTitle=1&transparentBackground=1&alignLeft=1"
+        + "&quiz=" + encodeURIComponent(quiz.titre) + "&score=" + encodeURIComponent(score + "/" + n);
+      jeu.append(el("div", { class: "card envoi-score" },
+        el("iframe", { src: envoi, title: "Envoyer mon résultat à M. Andrès", loading: "lazy", width: "100%", height: "230", frameborder: "0" })));
       if (erreurs.length) {
         jeu.append(el("h2", { class: "theme-titre", text: "À revoir" }));
         erreurs.forEach(q => jeu.append(el("div", { class: "card" },
