@@ -110,6 +110,8 @@ Il dépose une copie du dossier de la semaine sur son Google Drive, dans le doss
   549 C bleu ardoise (65/30/25/5) #6A9FB5 · 533 C bleu nuit (90/75/40/30) #1F2A44 · 1815 C rouge brique (35/90/80/35) #7C2529 ·
   Black 6 C #101820 · blanc. Usage sur le site : en-tête bleu nuit avec liseré jaune, boutons et titres ocre brun,
   bonne réponse vert forêt, erreur rouge brique, points de vigilance ocre doré, rappels de cours bleu ardoise.
+- Compteur de visites anonyme GoatCounter (compte du formateur, `frederic.goatcounter.com`, sans cookie) : balise en bas
+  de `index.html`, `quiz.html`, `fiches.html`, à mettre sur toute nouvelle page (ajouté le 08/12/2026).
 - Le site est masqué des moteurs de recherche (`<meta name="robots" content="noindex, nofollow">` sur chaque page) : le garder sur toute nouvelle page.
 
 - Les fiches sont adaptées d'un livre : elles ne doivent jamais être publiées en clair (seulement dans `protege/`).
