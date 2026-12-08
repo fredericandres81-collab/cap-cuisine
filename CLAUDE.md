@@ -7,14 +7,17 @@ lui répondre simplement, sans jargon.
 ## Structure
 
 - `index.html` : accueil + fiches de révision CAP Cuisine, CAP CSHCR (`#cshcr`) et CAP PSR (`#psr`).
-  Quiz CSHCR/PSR dans `quizzes-data.js` (matières « CAP CSHCR » et « CAP PSR »), rédigés sans cours du formateur : à faire relire.
-- `quiz.html` + `quiz-app.js` : quiz. Questions dans `quizzes-data.js` (un bloc par quiz, `bonne` = index de la bonne réponse).
-  Rappels de cours (2-4 lignes, affichés sous chaque réponse) dans `quizzes-rappels.js` : une liste par quiz, dans le
-  même ordre que les questions. Tout nouveau quiz ou nouvelle question doit avoir son rappel.
+- `quiz.html` + `quiz-app.js` : quiz. **Depuis le 08/12/2026, seuls restent les quiz liés aux séances** (les anciens quiz
+  de révision `quizzes-data.js` / `quizzes-rappels.js` ont été supprimés à la demande du formateur), plus :
+  - `quizzes-grands.js` : 4 grands quiz de 40 questions sur tout le programme (Gestion appliquée, Sciences appliquées,
+    Technologie cuisine, Connaissance des produits), affichés en haut de la page (groupe « Grands quiz · tout le programme ») ;
+  - `quizzes-psr.js` : 23 quiz CAP PSR de 15 questions, un par chapitre du livre Nathan « CAP PSR, tome unique »
+    (livre du professeur fourni en PDF par le formateur, non stocké dans le dépôt). Questions reformulées, pas de texte copié.
+  Tous au format court q / c / b / e / r (window.QUIZZES_SEQ). Tout nouveau quiz ou nouvelle question doit avoir son rappel (r).
 - Quiz par séance du séquençage (30/11/2026) : `quizzes-seq-techno.js`, `quizzes-seq-gestion.js`, `quizzes-seq-sciences.js`
   (49 quiz : Technologie cuisine, Gestion appliquée, Sciences appliquées, CAP 1 et CAP 2, titre « Séance N · Fiche N — … »).
   Format court par question : q, c (choix), b (bonne), e (explication), r (rappel de cours, dans le même fichier).
-  `quiz-app.js` les fusionne et les affiche avant les quiz de révision. Séquençages fournis par le formateur (Word).
+  `quiz-app.js` les fusionne dans l'ordre de chargement des scripts. Séquençages fournis par le formateur (Word).
   Vérifier que la bonne réponse n'est pas trop souvent la plus longue (objectif < 20 %).
 - `calories.html` : simple renvoi vers le site séparé « calories » (dépôt `calories`, créé le 07/12/2026 à la demande du
   formateur). La page Calories ne fait plus partie de ce site : ne pas la remettre.
@@ -100,7 +103,7 @@ Il dépose une copie du dossier de la semaine sur son Google Drive, dans le doss
 - **Design (05/12/2026)** : titres en *Barlow Condensed*, texte en *Atkinson Hyperlegible* (polices libres OFL, hébergées
   dans `polices/`, rien chargé de l'extérieur). Fond gris inox clair. Sur l'accueil, les trois entrées (Réviser, Quiz,
   Fiches techniques) sont des « bons » accrochés à la barre du passe (`.passe`, `.bon`) : les nombres de quiz et de fiches
-  y sont écrits à la main (« 89 quiz », « 206 fiches »), à mettre à jour.
+  y sont écrits à la main (« 76 quiz », « 206 fiches »), à mettre à jour.
 - Photos d'en-tête (`images/accueil.jpg`, `quiz.jpg`, `fiches.jpg`) : Unsplash, licence libre, auteur crédité dans le pied
   de page de chaque page. Pour en changer : outil Unsplash (search_photos puis download_asset), image ~1400 px, < 200 Ko.
 - **Code couleur MFR** (demandé le 30/11/2026), à utiliser pour tout le site et tout nouveau document : variables `--mfr-*`

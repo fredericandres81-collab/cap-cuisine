@@ -1,6 +1,6 @@
-// Fonctionnement des quiz (les questions sont dans quizzes-data.js)
+// Fonctionnement des quiz (questions dans quizzes-grands.js, quizzes-seq-*.js et quizzes-psr.js)
 (function () {
-  // Quiz par séance (quizzes-seq-*.js) : format court q / c / b / e / r, affichés avant les quiz de révision.
+  // Tous les quiz utilisent le format court q / c / b / e / r (window.QUIZZES_SEQ), dans l'ordre de chargement.
   const SEQ = (window.QUIZZES_SEQ || []).map(z => ({
     id: z.id, titre: z.titre, matiere: z.matiere,
     questions: z.questions.map(x => ({ q: x.q, choix: x.c, bonne: x.b, explication: x.e }))
