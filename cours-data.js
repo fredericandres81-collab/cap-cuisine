@@ -1,0 +1,315 @@
+// Cours de technologie cuisine — rédaction originale (17/12/2026). Un objet par onglet.
+// Blocs : h (titre), p (paragraphe), l (liste), t ({c: colonnes, r: lignes}), a (encadré « À retenir »)
+window.COURS = [
+{ id: "metier", titre: "Le métier", intro: "Cuisinier, c'est un métier de passion, mais aussi de rigueur. Avant de parler technique, il faut savoir d'où vient la cuisine française, comment une cuisine s'organise et ce qu'on attend de toi.",
+  blocs: [
+  { h: "Quelques repères d'histoire", t: { c: ["Époque", "Ce qui change"], r: [
+    ["Préhistoire", "Le feu permet de griller et de rôtir ; la fermentation donne le pain, les fromages, les boissons."],
+    ["Moyen Âge", "Peu de techniques : rôtir, bouillir, braiser, frire. Sauces acides liées au pain ou au jaune d'œuf."],
+    ["Renaissance", "Arrivée de nouveaux produits (tomate, pomme de terre, haricot, maïs, cacao, café)."],
+    ["XVIIe – XVIIIe s.", "Naissance des jus, coulis, ragoûts et sauces ; La Varenne codifie la cuisine ; apparition du mot « restaurant »."],
+    ["XIXe s.", "Carême, puis l'âge d'or : fourneaux en fonte, conserve (Appert), froid artificiel."],
+    ["Début XXe s.", "Escoffier simplifie et codifie la cuisine, organise la brigade."],
+    ["Années 1970", "Nouvelle cuisine : sauces allégées, cuissons courtes, produit mis en avant (Bocuse, Guérard…)."],
+    ["Aujourd'hui", "Restauration rapide et collective, cuisine durable, produits locaux et de saison."]] } },
+  { h: "La brigade de cuisine", p: "La brigade, c'est l'équipe de cuisine. Sa taille dépend de l'établissement et du nombre de couverts : dans un petit restaurant, une seule personne tient plusieurs postes.",
+    t: { c: ["Poste", "Rôle"], r: [
+    ["Chef de cuisine", "Dirige l'équipe, compose la carte, passe les commandes, contrôle la qualité et les coûts."],
+    ["Second", "Remplace le chef, souvent un chef de partie expérimenté."],
+    ["Saucier", "Fonds, sauces, viandes en sauce, plats du jour."],
+    ["Rôtisseur", "Rôtis, grillades, fritures."],
+    ["Poissonnier", "Poissons, crustacés, coquillages et leurs sauces."],
+    ["Entremétier", "Potages, légumes, œufs, garnitures."],
+    ["Garde-manger", "Préparations froides, découpe, gestion des chambres froides."],
+    ["Pâtissier", "Desserts, pâtes, crèmes, viennoiseries, glaces."],
+    ["Commis", "Seconde un chef de partie."],
+    ["Apprenti", "Se forme en passant par les différents postes."],
+    ["Plongeur", "Lave la batterie (casseroles) ou la vaisselle."]] } },
+  { h: "La tenue professionnelle", l: ["Veste blanche fermée, pantalon de cuisine, tablier, calot ou toque.", "Chaussures de sécurité fermées et antidérapantes.", "Cheveux attachés et couverts, ongles courts, sans vernis ni bijoux.", "Une tenue propre chaque jour : c'est une règle d'hygiène et l'image de la maison."] },
+  { h: "Les qualités attendues", l: ["Propreté et hygiène irréprochables.", "Organisation : préparer son poste, ranger et nettoyer au fur et à mesure.", "Goût : savoir goûter, assaisonner, associer les saveurs.", "Ponctualité, respect des consignes et de l'équipe.", "Rapidité, qui vient avec la maîtrise : d'abord bien faire, ensuite vite.", "Sens de l'économie : ne rien gaspiller.", "Curiosité et créativité."] },
+  { a: "Une brigade fonctionne grâce à la hiérarchie et au travail d'équipe. Chaque poste compte pour que les assiettes partent à l'heure." }
+]},
+{ id: "langage", titre: "Langage professionnel", intro: "En cuisine, on parle un langage précis. Un mot remplace souvent une phrase entière : il faut le connaître pour comprendre une fiche technique et les consignes du chef.",
+  blocs: [
+  { h: "Les verbes à connaître", t: { c: ["Verbe", "Sens"], r: [
+    ["Abaisser", "Étaler une pâte au rouleau à l'épaisseur voulue."],
+    ["Blanchir", "Plonger dans l'eau bouillante quelques instants ; en pâtisserie, fouetter jaunes et sucre jusqu'à ce qu'ils pâlissent."],
+    ["Brider", "Ficeler une volaille pour qu'elle garde sa forme à la cuisson."],
+    ["Chinoiser", "Passer une préparation au chinois."],
+    ["Ciseler", "Tailler finement oignon, échalote ou herbes sans les écraser."],
+    ["Clarifier", "Rendre limpide (bouillon, beurre) ; séparer le blanc du jaune d'un œuf."],
+    ["Concasser", "Hacher grossièrement."],
+    ["Déglacer", "Dissoudre les sucs de cuisson avec un liquide."],
+    ["Dégorger", "Faire tremper pour éliminer le sang ou les impuretés ; saler un légume pour lui faire rendre son eau."],
+    ["Dégraisser", "Retirer la graisse d'une pièce ou d'un liquide."],
+    ["Détendre", "Rendre une préparation moins épaisse en ajoutant un liquide."],
+    ["Dresser", "Disposer harmonieusement sur plat ou assiette."],
+    ["Écumer", "Retirer l'écume qui monte à la surface d'un liquide."],
+    ["Émincer", "Couper en tranches fines."],
+    ["Étuver", "Cuire doucement à couvert avec peu ou pas de liquide."],
+    ["Flamber", "Passer une volaille à la flamme ; enflammer un alcool dans une préparation."],
+    ["Foncer", "Garnir un moule ou un cercle avec une pâte."],
+    ["Fraiser", "Écraser une pâte avec la paume pour la rendre homogène."],
+    ["Habiller", "Préparer une volaille ou un poisson avant cuisson (vider, parer…)."],
+    ["Lier", "Épaissir une sauce ou un potage."],
+    ["Monder", "Retirer la peau (tomate, amande) après un passage à l'eau bouillante."],
+    ["Monter", "Fouetter pour incorporer de l'air (blancs, crème) ; incorporer du beurre à une sauce."],
+    ["Mouiller", "Ajouter un liquide de cuisson."],
+    ["Napper", "Recouvrir d'une sauce."],
+    ["Parer", "Retirer les parties inutiles pour une belle présentation."],
+    ["Pincer", "Faire colorer légèrement des sucs ou du concentré au fond d'un récipient."],
+    ["Réduire", "Faire évaporer un liquide pour le concentrer."],
+    ["Revenir (faire)", "Colorer légèrement dans un corps gras."],
+    ["Singer", "Saupoudrer de farine pour lier une préparation."],
+    ["Suer (faire)", "Chauffer doucement des légumes dans un corps gras, sans coloration, pour qu'ils rendent leur eau."],
+    ["Tamiser", "Passer une poudre au tamis pour l'aérer et retirer les grumeaux."],
+    ["Vanner", "Remuer une sauce ou une crème pendant qu'elle refroidit pour éviter la peau."]] } },
+  { h: "Les noms à connaître", t: { c: ["Mot", "Sens"], r: [
+    ["Appareil", "Mélange de plusieurs éléments prêt à l'emploi (appareil à crème prise…)."],
+    ["Bouquet garni", "Thym, laurier, vert de poireau et queues de persil ficelés."],
+    ["Brunoise", "Petits dés de 1 à 2 mm."],
+    ["Chiffonnade", "Feuilles roulées et taillées en fines lanières."],
+    ["Fond", "Bouillon aromatique servant de base aux sauces."],
+    ["Fumet", "Fond à base d'arêtes de poisson."],
+    ["Garniture aromatique", "Légumes et aromates qui parfument une préparation (carotte, oignon, ail…)."],
+    ["Julienne", "Fins filaments de légumes."],
+    ["Liaison", "Ce qui sert à épaissir (roux, fécule, jaune d'œuf, crème…)."],
+    ["Mirepoix", "Dés grossiers de carotte et d'oignon."],
+    ["Mise en place", "Tout ce qui est préparé avant le service."],
+    ["Paysanne", "Fines tranches de légumes d'environ 1 cm de côté."],
+    ["Roux", "Mélange cuit de beurre et de farine pour lier."],
+    ["Salpicon", "Petits dés d'un ou plusieurs éléments liés à une sauce."],
+    ["Sucs", "Dépôts caramélisés au fond d'un récipient après cuisson."],
+    ["Coup de feu", "Moment de forte activité pendant le service."]] } },
+  { a: "Retrouve tous ces mots dans les fiches techniques : à chaque fois que tu en croises un, vérifie que tu sais le montrer en geste." }
+]},
+{ id: "materiel", titre: "Le matériel", intro: "Bien connaître ton matériel, c'est travailler plus vite, plus proprement et en sécurité.",
+  blocs: [
+  { h: "La coutellerie", t: { c: ["Couteau", "Usage"], r: [
+    ["Couteau d'office", "Éplucher, tourner, petites découpes."],
+    ["Éminceur (couteau de chef)", "Émincer, hacher, ciseler."],
+    ["Couteau à filets de sole", "Lever les filets de poisson (lame fine et souple)."],
+    ["Désosseur", "Désosser, parer les viandes."],
+    ["Économe", "Éplucher les légumes."],
+    ["Fusil", "Entretenir le fil des couteaux."],
+    ["Petits outils", "Canneleur, cuillère parisienne, zesteur, aiguille à brider, ciseaux à poisson."]] } },
+  { h: "L'outillage et la batterie de cuisine", l: ["Préparation : calottes, bahuts, plaques à débarrasser, planches à découper (code couleur), fouets, spatules, maryse, corne.", "Passage et filtrage : chinois, chinois étamine, passoires, tamis, moulin à légumes.", "Cuisson sur le feu : russes (casseroles), sautoirs (bords droits), sauteuses (bords évasés), rondeaux, marmites, poêles.", "Cuisson au four : plaques à rôtir, plats, moules, cercles.", "Pâtisserie : rouleau, poches et douilles, cercles, tapis de cuisson, pinceaux."] },
+  { h: "Le matériel électrique", t: { c: ["Appareil", "Usage", "Point de sécurité"], r: [
+    ["Mixeur plongeant", "Mixer potages, sauces, purées dans le récipient", "Toujours plongé, débranché après usage"],
+    ["Robot-coupe (cutter)", "Hacher, farces fines, beurres composés", "Couvercle de sécurité, jamais la main dans la cuve"],
+    ["Coupe-légumes", "Trancher, râper, tailler", "Toujours utiliser le poussoir"],
+    ["Batteur-mélangeur", "Pétrir (crochet), mélanger (feuille), monter (fouet)", "Grille de protection, arrêt d'urgence"],
+    ["Trancheur", "Trancher charcuterie et viandes froides", "Une des premières causes d'accident : protège-lame obligatoire"],
+    ["Hachoir à viande", "Hacher les viandes", "Poussoir, jamais à vide"],
+    ["Blender", "Mixer les liquides", "Couvercle fermé, jamais d'ustensile dedans"]] } },
+  { h: "Le gros matériel de cuisson", t: { c: ["Équipement", "Ce qu'il faut retenir"], r: [
+    ["Fourneau", "Feux vifs, plaque de mijotage et four : permet presque toutes les cuissons."],
+    ["Plaque à induction", "Le récipient chauffe lui-même (il doit être ferromagnétique) ; rapide, économe, moins de brûlures."],
+    ["Four à convection (chaleur tournante)", "Air chaud pulsé : chaleur bien répartie, cuisson sur plusieurs niveaux."],
+    ["Four mixte", "Air pulsé, vapeur ou les deux combinés ; cuissons basse température."],
+    ["Salamandre", "Chaleur par le dessus : gratiner, glacer, maintenir au chaud."],
+    ["Friteuse à zone froide", "Les déchets tombent dans une zone plus froide, l'huile dure plus longtemps. Ne jamais dépasser 180 °C."],
+    ["Micro-ondes", "Décongeler, remettre en température ; chauffe le contenu, pas le contenant. Pas de métal ni de récipient fermé."],
+    ["Cellule de refroidissement", "Fait passer un plat de +63 °C à +10 °C en moins de 2 h."]] } },
+  { a: "Toute machine se débranche avant d'être montée, démontée ou nettoyée. Nettoyage et désinfection après chaque utilisation." }
+]},
+{ id: "techniques", titre: "Techniques de base", intro: "Avant toute cuisson, les produits bruts passent par des opérations préliminaires : on élimine ce qui ne se mange pas, on lave, puis on taille.",
+  blocs: [
+  { h: "Les opérations préliminaires", t: { c: ["Produit", "Étapes"], r: [
+    ["Légumes", "Éplucher, équeuter, écosser → laver et rincer → tailler, tourner, hacher."],
+    ["Volaille", "Étirer, flamber, vider → parer → brider ou découper."],
+    ["Poisson", "Ébarber, écailler, vider, laver → étêter, lever les filets → détailler."],
+    ["Viande", "Désosser → parer, dégraisser, dénerver → détailler."]] } },
+  { h: "Le poste d'épluchage", p: "On travaille de gauche à droite avec trois récipients : à gauche les légumes à éplucher, au centre les déchets, à droite les légumes épluchés. Les légumes sont ensuite lavés soigneusement : la terre peut contenir des parasites et des résidus de traitement." },
+  { h: "Les taillages des légumes", t: { c: ["Taillage", "Forme et dimensions", "Exemples"], r: [
+    ["Julienne", "Filaments de 1 à 2 mm, 5 à 6 cm de long", "Poireau, carotte, céleri"],
+    ["Brunoise", "Dés de 1 à 2 mm", "Garniture de sauces, potages"],
+    ["Jardinière", "Bâtonnets de 4 à 5 mm de section, environ 4-5 cm", "Carottes, navets"],
+    ["Macédoine", "Dés de 4 à 5 mm", "Salades composées"],
+    ["Paysanne", "Fines tranches d'environ 1 cm de côté", "Potages taillés"],
+    ["Mirepoix", "Dés grossiers de 1 à 3 cm", "Fonds, sauces, braisés"],
+    ["Chiffonnade", "Lanières de 2 à 3 mm de feuilles roulées", "Salade, oseille"]] } },
+  { h: "Les tailles de pommes de terre", t: { c: ["Nom", "Taille"], r: [
+    ["Pont-Neuf", "Bâtonnets d'environ 1,2 cm de section"],
+    ["Mignonnette", "Bâtonnets d'environ 6 mm de section"],
+    ["Allumettes", "Bâtonnets de 3 mm de section"],
+    ["Paille", "Filaments très fins (mandoline)"],
+    ["Chips", "Tranches de 1 mm (mandoline)"],
+    ["Gaufrettes", "Tranches en quadrillage (mandoline, lame ondulée)"],
+    ["Pommes tournées", "Forme de tonneau à 7 faces : anglaise ou vapeur (environ 50 g), château (plus grosse et allongée), cocotte (plus petite)"]] } },
+  { h: "Ciseler, hacher, tourner", l: ["Ciseler un oignon : le couper en deux, l'émincer sans aller jusqu'à la racine, inciser à l'horizontale puis trancher perpendiculairement.", "Hacher les herbes : laver, bien sécher, rassembler les feuilles puis hacher finement au couteau.", "Tourner : donner une forme régulière au couteau d'office pour une cuisson égale et une belle présentation.", "Les champignons se tournent avant d'être lavés, puis on les citronne pour qu'ils restent blancs."] },
+  { h: "Le poisson : reconnaître la fraîcheur", t: { c: ["Critère", "Poisson frais"], r: [
+    ["Odeur", "Légère, d'iode et d'algue"], ["Œil", "Bombé, clair, brillant"], ["Ouïes", "Rouge vif ou rosé, humides"], ["Peau et écailles", "Brillantes, adhérentes"], ["Chair", "Ferme, élastique, adhérente à l'arête"]] } },
+  { h: "Les découpes du poisson", l: ["Darne : tranche épaisse d'un gros poisson rond (saumon, cabillaud).", "Tronçon : tranche d'un gros poisson plat (turbot) ou d'un poisson rond allongé.", "Filets : 2 filets pour un poisson rond, 4 pour un poisson plat (sole, turbotin)."] },
+  { h: "Les panures", t: { c: ["Panure", "Composition", "Cuisson"], r: [
+    ["À l'anglaise", "Farine → œuf battu avec huile, sel, poivre → chapelure ou mie de pain", "Sauter, frire"],
+    ["À la milanaise", "Comme l'anglaise, avec parmesan dans la mie de pain", "Sauter"],
+    ["Au beurre", "Beurre fondu puis mie de pain", "Griller"],
+    ["À la moutarde", "Moutarde puis mie de pain", "Griller, rôtir"]] } },
+  { a: "Des morceaux taillés de façon régulière cuisent en même temps : c'est la base d'un travail propre." }
+]},
+{ id: "cuissons", titre: "Les cuissons", intro: "Cuire transforme l'aliment : goût, couleur, texture, volume. La cuisson le rend aussi plus digeste et détruit les microbes.",
+  blocs: [
+  { h: "Les trois types de cuisson", t: { c: ["Type", "Principe", "Modes de cuisson"], r: [
+    ["Concentration", "Départ à chaud : une croûte se forme et garde les sucs à l'intérieur.", "Rôtir, griller, sauter, poêler, frire, pocher départ à chaud"],
+    ["Expansion", "Départ à froid : les sucs passent dans le liquide, qui prend le goût.", "Pocher départ à froid (fonds, pot-au-feu), blanchir à froid"],
+    ["Mixte", "On saisit d'abord (concentration) puis on cuit longuement dans un liquide (expansion).", "Braiser, ragoûts (sauter en sauce)"]] } },
+  { h: "Les modes de cuisson", t: { c: ["Mode", "Comment", "Pour quels produits"], r: [
+    ["Rôtir", "Au four ou à la broche, chaleur sèche, arrosage fréquent, repos après cuisson", "Viandes tendres, volailles"],
+    ["Griller", "Sur un gril très chaud, quadrillage", "Petites pièces tendres, poissons"],
+    ["Sauter", "À feu vif dans un corps gras, sautoir ou poêle", "Petites pièces tendres, légumes"],
+    ["Sauter-déglacer", "Sauter puis déglacer les sucs pour faire la sauce", "Escalopes, tournedos, volailles"],
+    ["Poêler", "En cocotte couverte, au four, sur garniture aromatique, avec du beurre", "Volailles, pièces de veau"],
+    ["Frire", "Immersion dans un bain d'huile (140 à 180 °C)", "Produits panés, beignets, pommes de terre"],
+    ["Pocher", "Dans un liquide frémissant (jamais bouillant), départ chaud ou froid", "Poissons, volailles, œufs, fruits"],
+    ["Vapeur", "Dans la vapeur, sans contact avec l'eau", "Légumes, poissons"],
+    ["Braiser", "Saisir puis cuire longuement à couvert dans un mouillement", "Pièces fermes riches en collagène"],
+    ["Ragoût", "Morceaux saisis (à brun) ou raidis (à blanc), puis mijotés en sauce", "Bœuf bourguignon, blanquette, navarin"],
+    ["Sous vide", "Cuisson en sachet sous vide à basse température contrôlée", "Viandes, poissons (règles d'hygiène strictes)"]] } },
+  { h: "L'à-point des viandes rouges", t: { c: ["Cuisson", "Repère"], r: [
+    ["Bleu", "Juste saisi, intérieur cru et froid"], ["Saignant", "Intérieur rouge, la viande résiste peu au toucher"], ["À point", "Intérieur rosé, la viande résiste un peu"], ["Bien cuit", "Plus de rose, la viande est ferme"]] } },
+  { h: "Les légumes, le riz et les pâtes", l: ["Légumes verts : cuisson à l'anglaise, dans beaucoup d'eau bouillante salée et à découvert, puis refroidissement dans l'eau glacée pour garder la couleur.", "Légumes secs : trempage (sauf lentilles), départ à l'eau froide, sel en fin de cuisson.", "Pommes de terre : à l'anglaise départ eau froide ; une variété farineuse (type Bintje) pour les purées et fritures.", "Purée et dérivés : duchesse (avec jaunes), dauphine (avec pâte à choux), croquettes (panées).", "Riz pilaf : nacré dans le beurre avec l'oignon, mouillé à 1,5 à 2 fois son volume de liquide bouillant, cuit couvert au four.", "Pâtes : beaucoup d'eau bouillante salée (environ 1 l pour 100 g), cuisson al dente."] },
+  { h: "Les cuissons des œufs", t: { c: ["Cuisson", "Durée indicative"], r: [
+    ["À la coque", "3 min dans l'eau bouillante"], ["Mollet", "5 à 6 min, blanc pris, jaune coulant"], ["Dur", "9 à 10 min, puis refroidir"], ["Poché", "3 min dans l'eau vinaigrée frémissante, sans sel"], ["Sur le plat / cocotte", "Au four, blanc pris, jaune brillant"], ["Brouillé", "À feu très doux en remuant, texture crémeuse"], ["Omelette", "Œufs battus, cuits vite, baveuse à l'intérieur"]] } },
+  { a: "Concentration = départ chaud, on garde les sucs. Expansion = départ froid, on donne le goût au liquide. Mixte = les deux à la suite." }
+]},
+{ id: "fonds-sauces", titre: "Fonds et sauces", intro: "Les fonds sont la base de la cuisine classique : sans bon fond, pas de bonne sauce.",
+  blocs: [
+  { h: "Les fonds", t: { c: ["Fond", "Composition", "Utilisation"], r: [
+    ["Fond blanc (veau, volaille)", "Os et parures blanchis, garniture aromatique non colorée, départ eau froide", "Veloutés, blanquettes, fricassées, potages"],
+    ["Fond brun", "Os et garniture colorés au four, tomate, mouillés à l'eau froide", "Sauces brunes, braisés, ragoûts à brun"],
+    ["Fumet de poisson", "Arêtes de poissons blancs dégorgées et raidies, oignon, champignons, vin blanc ; cuisson courte (20 min)", "Sauces poisson, pochage"],
+    ["Court-bouillon", "Eau, garniture aromatique, vin blanc ou vinaigre", "Pocher poissons et crustacés"],
+    ["Glace de viande", "Fond brun réduit jusqu'à consistance sirupeuse", "Renforcer le goût d'une sauce"],
+    ["Gelée", "Fond clarifié qui prend en refroidissant", "Lustrer et présenter les préparations froides"]] } },
+  { h: "Les liaisons", l: ["À l'amidon : roux, beurre manié, fécule ou maïzena délayée à froid, riz, semoule.", "Au jaune d'œuf : crème anglaise, liaison des blanquettes (jamais à ébullition, sinon le jaune coagule).", "À la crème ou au beurre : réduction crémée, sauce montée au beurre.", "Au sang : civets.", "Par les légumes : purées et potages mixés."] },
+  { h: "Les roux", t: { c: ["Roux", "Cuisson", "Utilisation"], r: [
+    ["Blanc", "Cuit sans coloration", "Béchamel, veloutés"], ["Blond", "Légèrement doré", "Veloutés plus soutenus"], ["Brun", "Coloré noisette", "Sauces brunes (espagnole)"]] },
+    p: "Proportions : beurre et farine à poids égal. Plus il y a de roux par litre, plus la sauce est épaisse (environ 80 g de roux pour une sauce légère, 100 à 120 g pour une sauce normale, davantage pour une sauce épaisse)." },
+  { h: "Les sauces mères et leurs dérivées", t: { c: ["Sauce mère", "Base", "Dérivées"], r: [
+    ["Béchamel", "Lait + roux blanc", "Mornay (fromage), Soubise (oignon), crème"],
+    ["Velouté", "Fond blanc + roux blanc ou blond", "Suprême (volaille), poulette, allemande, sauce vin blanc (poisson)"],
+    ["Espagnole / demi-glace", "Fond brun + roux brun, ou fond brun lié", "Madère, bordelaise, chasseur, poivrade, Robert, bigarade"],
+    ["Tomate", "Tomates, garniture aromatique, fond", "Portugaise, provençale"],
+    ["Américaine", "Carcasses de crustacés, tomate, cognac, vin blanc", "Cardinal, Nantua, Newburg"]] } },
+  { h: "Les sauces émulsionnées", t: { c: ["Famille", "Exemple", "Dérivées"], r: [
+    ["Froide stable", "Mayonnaise (jaune, moutarde, huile)", "Tartare, rémoulade, cocktail, aïoli"],
+    ["Froide instable", "Vinaigrette (huile, vinaigre)", "Ravigote, sauce aux herbes"],
+    ["Chaude stable", "Hollandaise (sabayon + beurre clarifié)", "Mousseline, maltaise, moutarde"],
+    ["Chaude stable", "Béarnaise (réduction d'échalote et d'estragon)", "Choron (tomate), Foyot"],
+    ["Chaude instable", "Beurre blanc (réduction + beurre monté)", "Beurre nantais"]] } },
+  { a: "Une émulsion, c'est un mélange d'eau et de matière grasse rendu stable par un émulsifiant (jaune d'œuf, moutarde). Trop chaud, trop froid ou trop vite : elle tranche." }
+]},
+{ id: "potages", titre: "Les potages", intro: "Le potage est une préparation liquide servie en début de repas. On distingue deux grandes familles : les potages clairs et les potages liés.",
+  blocs: [
+  { h: "Les potages clairs", l: ["Bouillons et consommés : un fond limpide.", "Consommé : bouillon clarifié avec un mélange de viande hachée, blancs d'œufs et légumes qui emprisonnent les impuretés.", "Servi chaud ou froid, souvent avec une garniture (brunoise, julienne, vermicelle…)."] },
+  { h: "Les potages liés", t: { c: ["Famille", "Principe", "Exemples"], r: [
+    ["Purées de légumes frais", "Légumes cuits puis mixés, liés par la pomme de terre", "Parmentier, cressonnière, Crécy (carotte)"],
+    ["Purées de légumes secs", "Légumes secs cuits et mixés", "Saint-Germain (pois cassés), Conti (lentilles)"],
+    ["Potages taillés", "Légumes taillés en paysanne, non mixés", "Cultivateur, potage aux légumes"],
+    ["Veloutés", "Velouté de fond lié aux jaunes et à la crème", "Velouté de volaille, de poisson"],
+    ["Crèmes", "Base liée à la béchamel ou au roux, finie à la crème", "Crème Dubarry (chou-fleur)"],
+    ["Soupes", "Préparations rustiques et régionales", "Soupe à l'oignon, garbure, soupe de poisson"],
+    ["Bisques", "Crustacés, flambés, liés au riz ou à la crème", "Bisque de homard, d'étrilles"],
+    ["Soupes froides", "Servies glacées", "Gaspacho, vichyssoise"]] } },
+  { h: "Les garnitures de potage", l: ["Croûtons frits ou grillés.", "Pluches de cerfeuil, persil.", "Brunoise, julienne ou paysanne de légumes.", "Crème fouettée, fromage râpé."] },
+  { a: "Un potage se sert très chaud (ou très froid pour une soupe froide). Sa consistance doit être nappante, jamais pâteuse." }
+]},
+{ id: "marinades", titre: "Les marinades", intro: "Une marinade est un liquide aromatique dans lequel on fait tremper un aliment pour le parfumer, l'attendrir ou le conserver un temps.",
+  blocs: [
+  { h: "Les différentes marinades", t: { c: ["Marinade", "Composition", "Durée et usage"], r: [
+    ["Crue", "Vin (rouge ou blanc), garniture aromatique taillée, aromates, huile, éventuellement vinaigre", "12 à 48 h au froid : gibier, bœuf braisé, civets"],
+    ["Cuite", "Les mêmes éléments, cuits puis refroidis", "Pièces de gibier plus longues à mariner"],
+    ["Instantanée", "Huile, citron, herbes, échalote", "Quelques minutes à 1 h : grillades, poissons, brochettes"],
+    ["Sèche (saumure sèche)", "Sel, sucre, épices", "Saumon gravlax, confits"]] } },
+  { h: "Comment faire", l: ["Préparer la pièce (parer, détailler).", "La placer dans un récipient adapté, juste à sa taille, non métallique si la marinade est acide.", "Couvrir de marinade, filmer et réserver au froid en retournant de temps en temps.", "Égoutter et bien éponger avant cuisson ; la marinade peut servir de mouillement après avoir été bouillie et écumée."] },
+  { a: "Une marinade se garde toujours au froid. Un liquide qui a été en contact avec de la viande crue doit être porté à ébullition avant d'être réutilisé." }
+]},
+{ id: "farces", titre: "Farces et duxelles", intro: "Les farces servent à garnir (légumes, volailles, poissons) ou à confectionner des quenelles, terrines et pâtés.",
+  blocs: [
+  { h: "La duxelles", l: ["Duxelles sèche : champignons hachés finement, échalote ciselée, suée au beurre jusqu'à évaporation complète de l'eau.", "Duxelles à farcir : duxelles sèche liée (sauce, mie de pain, jaune) pour garnir tomates, champignons, courgettes.", "Utilisation : farces, garnitures, beurre composé, fond de feuilletés."] },
+  { h: "Les grandes farces", t: { c: ["Farce", "Composition", "Utilisation"], r: [
+    ["Mousseline", "Chair crue (volaille, poisson) mixée bien froide, blancs d'œufs, crème", "Quenelles, pains, ballottines"],
+    ["Fine (farce à pâté)", "Porc et veau hachés, gras, œufs, épices, alcool", "Pâtés, terrines"],
+    ["Commune (farce de porc)", "Chair à saucisse, oignon, persil, mie de pain", "Tomates farcies, paupiettes, légumes farcis"],
+    ["À gratin", "Foies de volaille et lard sautés rapidement puis mixés", "Canapés, croûtons, farce de gibier"]] } },
+  { a: "Une farce se travaille toujours très froide, avec du matériel froid : c'est une question de texture et d'hygiène (viande crue hachée = produit très sensible)." }
+]},
+{ id: "garnitures", titre: "Les garnitures", intro: "La garniture accompagne la pièce principale. En cuisine classique, beaucoup portent un nom (une « appellation ») qu'il faut connaître.",
+  blocs: [
+  { h: "Les petites garnitures", l: ["Tomate concassée : tomates mondées, épépinées, taillées en dés puis cuites doucement avec échalote et ail.", "Légumes étuvés au beurre : cuits à couvert, avec très peu de liquide.", "Légumes glacés à blanc : cuits avec eau, beurre, sel et sucre jusqu'à évaporation, roulés dans le glaçage sans coloration.", "Légumes glacés à brun : même principe, poursuivi jusqu'à une légère caramélisation (petits oignons).", "Champignons à blanc : cuits avec eau, beurre, citron et sel pour rester blancs.", "Champignons sautés : sautés à feu vif pour être colorés."] },
+  { h: "Les appellations de légumes", t: { c: ["Appellation", "Légume"], r: [
+    ["Argenteuil", "Asperges"], ["Clamart", "Petits pois"], ["Crécy", "Carottes"], ["Dubarry", "Chou-fleur"], ["Florentine", "Épinards"], ["Saint-Germain", "Pois cassés"], ["Conti", "Lentilles"], ["Condé", "Haricots rouges"], ["Soubise", "Oignons"], ["Parmentier", "Pommes de terre"], ["Favorite", "Haricots verts"], ["Princesse", "Pointes d'asperges"]] } },
+  { h: "Quelques garnitures de viandes et de poissons", t: { c: ["Appellation", "Composition"], r: [
+    ["Bourguignonne", "Lardons, petits oignons glacés, champignons"],
+    ["Bouquetière", "Bouquets de légumes variés tournés"],
+    ["Chasseur", "Champignons, échalote, vin blanc, tomate"],
+    ["Forestière", "Champignons sautés, lardons, pommes de terre"],
+    ["Grand-mère", "Lardons, petits oignons, champignons, pommes cocotte"],
+    ["Jardinière", "Légumes en jardinière, petits pois, haricots verts"],
+    ["Printanière", "Légumes nouveaux tournés"],
+    ["Bonne-femme (poisson)", "Champignons émincés, échalote, sauce vin blanc"],
+    ["Dieppoise (poisson)", "Moules, crevettes, champignons"],
+    ["Normande (poisson)", "Moules, crevettes, champignons, huîtres, sauce normande"]] } },
+  { a: "Connaître une appellation, c'est savoir immédiatement ce qu'on va trouver dans l'assiette : le client et le chef parlent le même langage." }
+]},
+{ id: "patisserie", titre: "Pâtisserie de base", intro: "En pâtisserie, la précision est la règle : on pèse tout, on respecte les températures et les temps de repos.",
+  blocs: [
+  { h: "Les pâtes de base", t: { c: ["Famille", "Pâtes", "Utilisation"], r: [
+    ["Pâtes sèches (friables)", "Brisée, sablée, sucrée, à foncer", "Tartes, tartelettes, fonds"],
+    ["Pâte feuilletée", "Détrempe + beurre de tourage, 5 à 6 tours simples", "Mille-feuille, vol-au-vent, galette, feuilletés salés"],
+    ["Pâtes molles", "Pâte à crêpes, pâte à choux", "Crêpes ; choux, éclairs, gougères"],
+    ["Pâtes battues ou montées", "Génoise, biscuit, pâte à frire", "Entremets, roulés, beignets"],
+    ["Pâtes levées", "Brioche, savarin, pâte à pain", "Viennoiseries, babas, pains"],
+    ["Pâtes poussées", "Madeleine, cake, quatre-quarts (levure chimique)", "Petits gâteaux, goûters"],
+    ["Meringues", "Française (à froid), suisse (au bain-marie), italienne (sucre cuit)", "Décor, vacherins, macarons"]] } },
+  { h: "Les crèmes de base", t: { c: ["Crème", "Composition", "Utilisation"], r: [
+    ["Anglaise", "Lait, jaunes, sucre, vanille ; cuite à la nappe (vers 84 °C, sans bouillir)", "Sauces, bavarois, glaces"],
+    ["Pâtissière", "Lait, jaunes, sucre, farine ou amidon ; cuite à ébullition", "Choux, éclairs, tartes, mille-feuille"],
+    ["Chantilly", "Crème fouettée sucrée et vanillée", "Décor, choux, fraisiers"],
+    ["Crème d'amande", "Beurre, sucre, œufs, poudre d'amande à poids égal", "Tartes, galettes"],
+    ["Frangipane", "Crème d'amande + crème pâtissière", "Galette des rois"],
+    ["Crème au beurre", "Beurre et sucre cuit sur jaunes ou meringue", "Moka, entremets"],
+    ["Mousseline", "Crème pâtissière + beurre", "Fraisier, Paris-Brest"],
+    ["Ganache", "Chocolat + crème chaude", "Fourrage, glaçage, truffes"]] } },
+  { h: "Les entremets", l: ["Entremets froids : bavarois (crème anglaise collée à la gélatine + crème fouettée), riz à l'impératrice, œufs à la neige, charlottes.", "Entremets chauds : soufflés, crêpes, beignets, puddings, riz au lait chaud.", "Bavarois aux fruits : purée de fruits, sucre, gélatine et crème fouettée."] },
+  { h: "Sauces, coulis et sucre cuit", l: ["Sauces : crème anglaise, sauce chocolat, sabayon, sauce caramel.", "Coulis : purée de fruits crus sucrée, passée au chinois.", "Sirops : eau et sucre portés à ébullition, plus ou moins concentrés (imbiber, pocher des fruits).", "Sucre cuit : sa température détermine l'usage, du nappé (105 °C) au caramel (plus de 160 °C) ; on contrôle au thermomètre."] },
+  { h: "Les températures du sucre cuit", t: { c: ["Stade", "Température", "Usage"], r: [
+    ["Nappé", "105 °C", "Sirops de fruits"], ["Petit boulé", "115 à 118 °C", "Fondant, crème au beurre"], ["Gros boulé", "120 à 125 °C", "Meringue italienne"], ["Petit cassé", "130 à 135 °C", "Nougat"], ["Grand cassé", "145 à 150 °C", "Sucre tiré, soufflé"], ["Caramel", "160 à 180 °C", "Caramel, nougatine"]] } },
+  { a: "Pèse tout avant de commencer, préchauffe le four et respecte les temps de repos : c'est la moitié de la réussite en pâtisserie." }
+]},
+{ id: "produits", titre: "Lexique des produits", intro: "Quelques produits et ingrédients qu'un cuisinier doit savoir reconnaître et utiliser.",
+  blocs: [
+  { h: "Épicerie et produits de base", t: { c: ["Produit", "Ce qu'il faut savoir"], r: [
+    ["Agar-agar", "Gélifiant extrait d'algues, prend à chaud, utilisé en petite quantité."],
+    ["Amidon de maïs (maïzena)", "Fécule qui lie à chaud ; se délaye à froid."],
+    ["Arrow-root", "Fécule tropicale, liaison très fine et transparente."],
+    ["Beurre clarifié", "Beurre fondu dont on a retiré le petit-lait : supporte mieux la chaleur."],
+    ["Câpres", "Boutons floraux confits au vinaigre (sauce tartare, gribiche)."],
+    ["Crème fleurette / crème épaisse", "Liquide (montable en Chantilly) ou maturée et épaisse."],
+    ["Farine T45 / T55 / T65", "Plus le chiffre est élevé, plus la farine est complète ; T45 pâtisserie, T55 usage courant et pains."],
+    ["Gélatine", "Gélifiant d'origine animale, en feuilles à ramollir à l'eau froide."],
+    ["Glucose", "Sucre sirupeux qui empêche le sucre de cristalliser."],
+    ["Levure de boulanger", "Organisme vivant qui fait lever les pâtes ; ne pas la mettre en contact direct avec le sel."],
+    ["Levure chimique", "Poudre qui dégage du gaz à la chaleur (cakes, madeleines)."],
+    ["Vergeoise", "Sucre de betterave roux, moelleux, au goût caramélisé."]] } },
+  { h: "Aromates, épices et condiments", t: { c: ["Produit", "Utilisation"], r: [
+    ["Ciboulette, cerfeuil, persil, estragon", "Fines herbes : sauces, omelettes, finitions."],
+    ["Thym, laurier", "Bouquet garni, marinades, braisés."],
+    ["Muscade", "Béchamel, purées, farces."],
+    ["Piment de Cayenne / d'Espelette", "Relever sauces, poissons, viandes."],
+    ["Safran", "Bouillabaisse, riz, sauces poisson."],
+    ["Mignonnette", "Poivre concassé (steak au poivre, béarnaise)."],
+    ["Moutarde", "Émulsifiant (mayonnaise, vinaigrette), condiment."],
+    ["Worcestershire (sauce anglaise)", "Condiment relevé pour sauces froides et cocktails."]] } },
+  { a: "Un produit bien connu est un produit bien utilisé : n'hésite pas à goûter chaque ingrédient séparément." }
+]},
+{ id: "fiche-recette", titre: "La fiche recette", intro: "La fiche technique (ou fiche recette) est l'outil de base du cuisinier : elle permet de refaire un plat à l'identique et d'en calculer le coût.",
+  blocs: [
+  { h: "Ce que contient une fiche technique", l: ["Le nom du plat, le nombre de couverts, les temps de préparation et de cuisson.", "Les denrées, avec unités, quantités et prix (pour le coût matière).", "Le matériel nécessaire.", "La progression : les étapes dans l'ordre, avec les gestes techniques.", "Les points critiques : températures, hygiène, points de vigilance.", "Le dressage, souvent avec une photo ou un croquis."] },
+  { h: "Bien s'organiser avec une fiche", l: ["Lire la fiche en entier avant de commencer.", "Faire sa mise en place : peser, préparer le matériel, régler le four.", "Commencer par ce qui demande du temps (fonds, pâtes qui reposent, marinades).", "Travailler propre et ranger au fur et à mesure.", "Goûter et rectifier l'assaisonnement avant d'envoyer.", "Respecter l'heure d'envoi et la température de service."] },
+  { h: "Exemple de lecture : une fricassée de volaille", t: { c: ["Étape", "Technique mobilisée"], r: [
+    ["Découper la volaille à cru", "Habillage, découpe en morceaux"], ["Raidir les morceaux au beurre", "Cuisson mixte, sans coloration"], ["Singer et mouiller au fond blanc", "Liaison au roux"], ["Cuire à frémissement", "Ragoût à blanc"], ["Lier à la crème et au jaune", "Liaison finale, sans ébullition"], ["Dresser avec la garniture à l'ancienne", "Champignons et petits oignons glacés à blanc"]] } },
+  { a: "Retrouve toutes les fiches de la formation dans l'onglet Fiches techniques : elles suivent toutes ce modèle." }
+]}
+];

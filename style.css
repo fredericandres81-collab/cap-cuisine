@@ -505,3 +505,17 @@ body.vue-fiche .site-header .lead { display: none; }
 .memo-table td:first-child { white-space: normal; }
 .memo-groupe { scroll-margin-top: 70px; }
 @media print { #memo .sous-onglets, #memo-groupes, #memo-imprimer { display: none; } .memo-grille { grid-template-columns: 1fr 1fr; } .memo-carte { break-inside: avoid; } }
+
+/* ---------- Cours de technologie cuisine (17/12/2026) ---------- */
+.cours-onglets { margin-top: 24px; }
+.cours-onglets .chip { text-decoration: none; white-space: nowrap; }
+.cours-partie { padding-top: 8px; }
+.eyebrow-cours { margin: 8px 0 0; color: var(--accent); font-weight: 700; font-size: .9rem; }
+.cours-intro { font-size: 1.08rem; max-width: 40em; }
+.cours-bloc ul { padding-left: 20px; }
+.cours-bloc li { margin-bottom: 6px; }
+.cours-table { padding: 4px 10px; overflow-x: auto; }
+.cours-retenir { border-left: 5px solid var(--mfr-ocre-dore, #CBA052); margin-top: 22px; }
+.cours-retenir h3 { margin-top: 4px; color: var(--accent); }
+.cours-suite { display: flex; justify-content: space-between; gap: 10px; flex-wrap: wrap; margin: 28px 0 10px; }
+.cours-suite .btn { text-decoration: none; }
