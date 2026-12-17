@@ -135,6 +135,8 @@ Il dépose une copie du dossier de la semaine sur son Google Drive, dans le doss
 - Le dossier « Site Cuisine » du formateur (copie du site basesdelacuisine.com) porte une mention d'interdiction de
   reproduction sans autorisation de l'auteur : ne pas en reprendre les recettes sans cette autorisation.
 - Le menu de toutes les pages contient maintenant « Cours ».
+- Thème « 12 - Végétarien (CAP PSR) » (CATS du convertisseur) : 12 fiches tirées du livret public de recettes
+  végétariennes du CNRC (2020), pour 100 couverts, source citée dans la remarque (accord du formateur).
 
 ## À faire (demandé par le formateur)
 
