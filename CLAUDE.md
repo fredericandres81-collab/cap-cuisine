@@ -145,3 +145,5 @@ Il dépose une copie du dossier de la semaine sur son Google Drive, dans le doss
   Eloy Spinnler « Apprendre à cuisiner » et « Recettes »). Les autres fiches n'avaient pas de vidéo correspondante.
   Pour une nouvelle fiche : proposer d'abord, n'ajouter qu'après validation. Vérification de la chaîne d'une vidéo :
   scraper `https://www.youtube.com/oembed?url=<lien>&format=json` (champ author_name, 1 crédit Firecrawl).
+- Thème « 13 - Boulangerie » (CATS du convertisseur) : 29 fiches (levains, pâte fermentée, pains, viennoiseries,
+  pains à partager) réécrites d'après un livre de boulangerie fourni par le formateur, sans mention de source.

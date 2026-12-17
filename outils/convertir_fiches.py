@@ -19,6 +19,7 @@ CATS = {
     "10 - Garnitures d'accompagnement": "Garnitures d'accompagnement",
     "11 - Desserts": "Desserts",
     "12 - Végétarien (CAP PSR)": "Végétarien (CAP PSR)",
+    "13 - Boulangerie": "Boulangerie",
 }
 DONNEES = os.path.join(SRC, "fiches techniques données")
 NEW_FORMAT = {  # fiches au nouveau modèle -> thème
