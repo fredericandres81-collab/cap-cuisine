@@ -122,6 +122,20 @@ Il dépose une copie du dossier de la semaine sur son Google Drive, dans le doss
 - `localStorage` sert seulement aux scores des quiz (toujours dans un try/catch).
 - Ne jamais inclure d'informations personnelles dans des requêtes vers des services extérieurs.
 
+## Ajouts du 17/12/2026
+
+- `memo-pates.js` + onglet « Aide-mémoire pâtes de base » dans `fiches.html` (route `#aide-memoire`, sous-onglets
+  Recettes / Aide-mémoire). Contenu = aide-mémoire personnel du formateur (scan), réorganisé en 8 familles.
+  Sur son document, la vapeur est classée en « concentration » (recopié tel quel, signalé au formateur).
+- `cours.html` + `cours.js` + `cours-data.js` : cours de technologie cuisine, 13 onglets (route par `#id`).
+  Rédaction ORIGINALE : le guide MOOC fourni est sous licence CC BY-NC-ND (pas de modification, citation obligatoire),
+  le formateur a choisi un cours original plutôt qu'une reformulation. Ne pas y recopier ce guide.
+- 31 nouvelles fiches (dinde rôtie, dinde farcie, 29 recettes d'un livre de préparation au CAP en candidat libre),
+  réécrites, sans mention de source (demande du formateur). Générées à partir d'un modèle Word (fiche « Poulets rôtis »).
+- Le dossier « Site Cuisine » du formateur (copie du site basesdelacuisine.com) porte une mention d'interdiction de
+  reproduction sans autorisation de l'auteur : ne pas en reprendre les recettes sans cette autorisation.
+- Le menu de toutes les pages contient maintenant « Cours ».
+
 ## À faire (demandé par le formateur)
 
 - **Vidéos pour les fiches : FAIT (28/11/2026)**. 86 fiches ont des liens (playlists consultées : MOOC Afpa
