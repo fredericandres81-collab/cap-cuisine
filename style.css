@@ -519,3 +519,9 @@ body.vue-fiche .site-header .lead { display: none; }
 .cours-retenir h3 { margin-top: 4px; color: var(--accent); }
 .cours-suite { display: flex; justify-content: space-between; gap: 10px; flex-wrap: wrap; margin: 28px 0 10px; }
 .cours-suite .btn { text-decoration: none; }
+.cours-cap { overflow-x: auto; }
+.cours-cap .sous-onglet { white-space: nowrap; }
+.cours-revision { margin-top: 20px; }
+.cours-onglets[hidden], .cours-revision[hidden] { display: none; }
+.cours-partie:empty, .cours-suite:empty { display: none; }
+@media (max-width: 480px) { .cours-cap .sous-onglet { padding: 10px 7px; font-size: .92rem; } .cours-cap { gap: 2px; } }

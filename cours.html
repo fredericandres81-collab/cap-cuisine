@@ -4,20 +4,20 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex, nofollow">
-  <title>Cours de technologie cuisine – CAP Cuisine</title>
-  <meta name="description" content="Cours de technologie cuisine du CAP : métier, vocabulaire, matériel, techniques de base, cuissons, fonds et sauces, potages, garnitures, pâtisserie.">
-  <link rel="stylesheet" href="style.css?v=202612171432">
+  <title>Cours – CAP Cuisine · CSHCR · PSR</title>
+  <meta name="description" content="Cours du CAP Cuisine, du CAP CSHCR et du CAP PSR : métier, vocabulaire, matériel, techniques de base, cuissons, fonds et sauces, potages, garnitures, pâtisserie.">
+  <link rel="stylesheet" href="style.css?v=202612171433">
 </head>
 <body>
   <header class="site-header photo-fiches">
     <div class="wrap">
-      <h1>Technologie cuisine</h1>
-      <p class="lead">Le cours, partie par partie : choisis un onglet, lis, puis entraîne-toi avec les quiz et les fiches techniques.</p>
+      <h1>Cours</h1>
+      <p class="lead">Choisis ton CAP, puis une partie du cours. Ensuite, entraîne-toi avec les quiz et les fiches techniques.</p>
     </div>
   </header>
   <nav class="tabs" aria-label="Sections">
     <div class="wrap tabs-inner">
-      <a href="index.html#revision">Révision</a>
+      <a href="index.html">Accueil</a>
       <a href="cours.html" aria-current="page">Cours</a>
       <a href="quiz.html">Quiz</a>
       <a href="fiches.html">Fiches techniques</a>
@@ -25,20 +25,275 @@
   </nav>
 
   <main class="wrap">
+    <div class="sous-onglets cours-cap" role="tablist" aria-label="Choisis ton CAP">
+      <a class="sous-onglet" href="#metier" data-cap="cuisine">Cours CAP Cuisine</a>
+      <a class="sous-onglet" href="#cshcr" data-cap="cshcr">Cours CAP CSHCR</a>
+      <a class="sous-onglet" href="#psr" data-cap="psr">Cours CAP PSR</a>
+    </div>
     <div class="chips cours-onglets" id="cours-onglets" role="tablist" aria-label="Parties du cours"></div>
     <article id="cours-partie" class="cours-partie" aria-live="polite"></article>
     <nav class="cours-suite" id="cours-suite" aria-label="Partie précédente ou suivante"></nav>
+
+      <!-- ===================== RÉVISION ===================== -->
+      <section id="revision" class="cours-revision" hidden>
+        <h2>Fiches de révision CAP Cuisine</h2>
+
+        <details class="card" open>
+          <summary>Hygiène et HACCP</summary>
+          <h3>Les températures à connaître</h3>
+          <table>
+            <tr><th>Situation</th><th>Température</th></tr>
+            <tr><td>Produits très périssables (viande, poisson, produits laitiers)</td><td>0&nbsp;°C à +3&nbsp;°C</td></tr>
+            <tr><td>Produits surgelés</td><td>−18&nbsp;°C ou moins</td></tr>
+            <tr><td>Liaison chaude (maintien au chaud)</td><td>+63&nbsp;°C minimum</td></tr>
+            <tr><td>Refroidissement rapide</td><td>de +63&nbsp;°C à +10&nbsp;°C en moins de 2 h</td></tr>
+            <tr><td>Remise en température</td><td>de +3&nbsp;°C à +63&nbsp;°C en moins de 1 h</td></tr>
+          </table>
+          <h3>La règle des 5 M</h3>
+          <p>Les 5 sources de contamination : <strong>M</strong>atière, <strong>M</strong>ain-d'œuvre, <strong>M</strong>ilieu, <strong>M</strong>atériel, <strong>M</strong>éthode.</p>
+          <h3>La marche en avant</h3>
+          <p>Les produits avancent toujours du <strong>sale</strong> vers le <strong>propre</strong>, sans jamais revenir en arrière ni croiser les déchets.</p>
+        </details>
+
+        <details class="card">
+          <summary>Les taillages des légumes</summary>
+          <table>
+            <tr><th>Taillage</th><th>Forme</th></tr>
+            <tr><td>Julienne</td><td>Bâtonnets très fins (1 à 2 mm, 4 à 5 cm de long)</td></tr>
+            <tr><td>Brunoise</td><td>Petits dés de 1 à 2 mm</td></tr>
+            <tr><td>Jardinière</td><td>Bâtonnets de 4 à 5 mm de section, environ 4 cm de long</td></tr>
+            <tr><td>Macédoine</td><td>Dés de 4 à 5 mm</td></tr>
+            <tr><td>Paysanne</td><td>Fines tranches d'environ 1 cm × 1 cm</td></tr>
+            <tr><td>Mirepoix</td><td>Gros dés irréguliers (pour les fonds et les sauces)</td></tr>
+            <tr><td>Ciseler</td><td>Tailler un oignon ou une échalote en tout petits dés</td></tr>
+            <tr><td>Chiffonnade</td><td>Feuilles (salade, oseille…) roulées puis taillées en fines lanières</td></tr>
+          </table>
+        </details>
+
+        <details class="card">
+          <summary>Fonds et sauces de base</summary>
+          <h3>Les roux</h3>
+          <p>Beurre + farine <strong>à poids égal</strong>. Selon la cuisson : roux blanc, roux blond ou roux brun.</p>
+          <h3>Les sauces mères</h3>
+          <table>
+            <tr><th>Sauce</th><th>Base</th></tr>
+            <tr><td>Béchamel</td><td>Roux blanc + lait</td></tr>
+            <tr><td>Velouté</td><td>Roux blond + fond blanc</td></tr>
+            <tr><td>Sauce espagnole</td><td>Roux brun + fond brun</td></tr>
+            <tr><td>Hollandaise</td><td>Émulsion chaude : jaunes d'œufs + beurre clarifié</td></tr>
+            <tr><td>Mayonnaise</td><td>Émulsion froide : jaune d'œuf + moutarde + huile</td></tr>
+          </table>
+          <h3>Les fonds</h3>
+          <p><strong>Fond blanc</strong> : os et garniture aromatique non colorés. <strong>Fond brun</strong> : os et garniture colorés au four avant le mouillage.</p>
+        </details>
+
+        <details class="card">
+          <summary>Les pâtes de base en pâtisserie</summary>
+          <ul>
+            <li><strong>Pâte brisée</strong> : tartes salées et sucrées, pâte friable.</li>
+            <li><strong>Pâte sablée</strong> : plus sucrée, texture sableuse (tartes, biscuits).</li>
+            <li><strong>Pâte feuilletée</strong> : détrempe + beurre, avec des tours (6 tours simples en général).</li>
+            <li><strong>Pâte à choux</strong> : panade desséchée puis œufs ajoutés (choux, éclairs, gougères).</li>
+          </ul>
+        </details>
+      </section>
+
+      <!-- ===================== CAP CSHCR ===================== -->
+      <section id="cshcr" class="cours-revision" hidden>
+        <h2>Cours CAP CSHCR</h2>
+        <p class="muted">Commercialisation et services en hôtel-café-restaurant.</p>
+
+        <details class="card">
+          <summary>Le service en salle</summary>
+          <h3>La brigade de salle</h3>
+          <p>Directeur de restaurant, maître d'hôtel, chef de rang, commis de salle. On y ajoute le sommelier pour les vins et le barman pour le bar. Le commis fait la navette entre la salle et l'office, débarrasse et aide le chef de rang.</p>
+          <h3>Les types de service</h3>
+          <table>
+            <tr><th>Service</th><th>Comment ça se passe</th></tr>
+            <tr><td>À l'assiette</td><td>L'assiette est dressée en cuisine et posée devant le client.</td></tr>
+            <tr><td>À la française</td><td>Le serveur présente le plat par la gauche et le client se sert lui-même.</td></tr>
+            <tr><td>À l'anglaise</td><td>Le serveur sert lui-même le client, à la pince, depuis le plat, par la gauche.</td></tr>
+            <tr><td>Au guéridon</td><td>Le plat est découpé, flambé ou dressé sur une petite table roulante, devant le client.</td></tr>
+          </table>
+          <h3>Les règles de base</h3>
+          <ul>
+            <li>Les assiettes dressées et les boissons se servent par la droite. Les plats se présentent par la gauche.</li>
+            <li>On sert d'abord les dames, puis les messieurs, et l'hôte (celui qui invite) en dernier.</li>
+            <li>On débarrasse quand tous les convives ont terminé. Couverts posés côte à côte en biais : le client a fini.</li>
+            <li>Avant le dessert, on retire le pain, le beurre, la salière et la poivrière.</li>
+          </ul>
+        </details>
+
+        <details class="card">
+          <summary>Accueil et vente</summary>
+          <h3>L'accueil</h3>
+          <p>Les premières secondes comptent : sourire, regard, « Bonjour Madame, bonjour Monsieur, avez-vous réservé ? ». On vouvoie toujours le client, on l'accompagne à sa table et on l'aide à s'installer.</p>
+          <h3>Vendre sans forcer</h3>
+          <ul>
+            <li>Argumenter avec la méthode CAP : une Caractéristique du plat, l'Avantage pour le client, une Preuve (produit local, fait maison, label).</li>
+            <li>La vente additionnelle propose un produit en plus : apéritif, entrée, dessert, café. Elle augmente le ticket moyen.</li>
+            <li>Ticket moyen = chiffre d'affaires ÷ nombre de couverts.</li>
+          </ul>
+          <h3>Réclamation et encaissement</h3>
+          <ul>
+            <li>Face à une réclamation : écouter sans couper, reconnaître le problème, proposer une solution (geste commercial si besoin), vérifier que le client est satisfait.</li>
+            <li>L'addition s'apporte quand le client la demande. On vérifie la note, puis on rend la monnaie en comptant devant lui.</li>
+            <li>Les prix affichés sont TTC et service compris. L'information sur les allergènes doit être disponible.</li>
+          </ul>
+        </details>
+
+        <details class="card">
+          <summary>Boissons et vins</summary>
+          <h3>Les familles de boissons</h3>
+          <table>
+            <tr><th>Famille</th><th>Exemples</th></tr>
+            <tr><td>Sans alcool</td><td>Eaux plates et gazeuses, jus de fruits, sodas, boissons chaudes</td></tr>
+            <tr><td>Fermentées</td><td>Vin, bière, cidre</td></tr>
+            <tr><td>Distillées (eaux-de-vie)</td><td>Cognac, armagnac, whisky, rhum, calvados</td></tr>
+            <tr><td>Liqueurs et apéritifs</td><td>Crème de cassis, anisés, vins doux naturels</td></tr>
+          </table>
+          <h3>Températures de service</h3>
+          <table>
+            <tr><th>Vin</th><th>Température</th></tr>
+            <tr><td>Champagne, crémant</td><td>6 à 8&nbsp;°C</td></tr>
+            <tr><td>Blanc sec, rosé</td><td>8 à 10&nbsp;°C</td></tr>
+            <tr><td>Rouge léger (gamay, pinot noir)</td><td>12 à 14&nbsp;°C</td></tr>
+            <tr><td>Rouge corsé (bordeaux, cahors)</td><td>16 à 18&nbsp;°C</td></tr>
+          </table>
+          <h3>Le service du vin</h3>
+          <ol>
+            <li>Présenter la bouteille à l'hôte, étiquette tournée vers lui.</li>
+            <li>Ouvrir la bouteille devant lui.</li>
+            <li>Lui faire goûter le vin.</li>
+            <li>Servir les dames, puis les messieurs, l'hôte en dernier, sans remplir le verre à ras bord.</li>
+          </ol>
+          <p>Carafer, c'est aérer un vin jeune. Décanter, c'est séparer un vin vieux de son dépôt. La licence restaurant permet de servir de l'alcool seulement pendant les repas.</p>
+        </details>
+
+        <details class="card">
+          <summary>Arts de la table et hébergement</summary>
+          <h3>Dresser une table</h3>
+          <ul>
+            <li>Le molleton se pose sous la nappe : il étouffe le bruit et protège la table. Le napperon (ou surnappe) se pose par-dessus la nappe.</li>
+            <li>La nappe tombe de la même longueur de chaque côté, pli central dans l'axe de la table.</li>
+            <li>Fourchette à gauche, couteau à droite, tranchant tourné vers l'assiette. Cuillère à soupe à droite du couteau. Couverts à dessert en haut de l'assiette.</li>
+            <li>Un verre se tient par le pied, jamais par le bord où l'on boit (le buvant).</li>
+          </ul>
+          <h3>L'hébergement</h3>
+          <ul>
+            <li>La gouvernante dirige le service des étages : femmes et valets de chambre, lingerie.</li>
+            <li>Recouche : le client reste, on refait la chambre. À blanc : le client est parti, on change tout le linge et on nettoie à fond.</li>
+            <li>Ordre de nettoyage d'une chambre : aérer, débarrasser, faire le lit, dépoussiérer du haut vers le bas, salle de bains, sol en dernier.</li>
+          </ul>
+        </details>
+        <details class="card">
+          <summary>Le service des fromages</summary>
+          <h3>Composer le plateau</h3>
+          <ul>
+            <li>3 à 5 fromages de familles différentes : un chèvre, une pâte molle, une pâte pressée, une pâte persillée… Si possible des laits différents (vache, chèvre, brebis).</li>
+            <li>Sortir les fromages 30 min à 1 h avant le service : à température ambiante, ils révèlent leurs arômes.</li>
+            <li>On les dispose du plus doux au plus fort, avec un couteau par famille pour ne pas mélanger les goûts.</li>
+          </ul>
+          <h3>Découper selon la forme</h3>
+          <table>
+            <tr><th>Forme</th><th>Découpe</th></tr>
+            <tr><td>Rond (camembert, reblochon)</td><td>En parts, comme un gâteau, depuis le centre</td></tr>
+            <tr><td>Pâte persillée (roquefort)</td><td>En biais, pour que chaque part ait du cœur et de la croûte</td></tr>
+            <tr><td>Bûche, crottin</td><td>En rondelles</td></tr>
+            <tr><td>Pâte pressée en morceau (comté)</td><td>En tranches ou en bâtonnets, en gardant un peu de croûte</td></tr>
+          </table>
+          <h3>Servir et conseiller</h3>
+          <ul>
+            <li>Le client choisit au plateau ou au chariot. Le serveur découpe, dresse l'assiette du plus doux au plus fort et la pose par la droite.</li>
+            <li>Accompagnements : pain de campagne ou aux noix, beurre (avec le roquefort par exemple), fruits secs, confiture de cerises noires avec l'ossau-iraty.</li>
+            <li>Accords classiques : chèvre et sancerre blanc, roquefort et sauternes, comté et vin jaune du Jura, munster et gewurztraminer.</li>
+            <li>Après le service, les fromages restants sont filmés à la coupe et rangés au froid, à part des autres produits (odeurs).</li>
+          </ul>
+        </details>
+      </section>
+
+      <!-- ===================== CAP PSR ===================== -->
+      <section id="psr" class="cours-revision" hidden>
+        <h2>Cours CAP PSR</h2>
+        <p class="muted">Production et service en restaurations (rapide, collective, cafétéria).</p>
+
+        <details class="card">
+          <summary>La production collective</summary>
+          <h3>Cuisine centrale et liaisons</h3>
+          <p>Une cuisine centrale produit les repas pour plusieurs restaurants satellites, qui les remettent en température et les servent.</p>
+          <table>
+            <tr><th>Liaison</th><th>À retenir</th></tr>
+            <tr><td>Chaude</td><td>Le plat reste à +63&nbsp;°C minimum, de la fin de cuisson jusqu'au service.</td></tr>
+            <tr><td>Froide</td><td>Refroidissement de +63&nbsp;°C à +10&nbsp;°C en moins de 2 h, stockage entre 0 et +3&nbsp;°C, remise en température à +63&nbsp;°C en moins d'1 h.</td></tr>
+          </table>
+          <h3>Assemblage et conditionnement</h3>
+          <ul>
+            <li>L'assemblage consiste à réaliser un plat avec des produits déjà préparés : légumes de 4e gamme, produits cuits sous vide de 5e gamme, sauces prêtes.</li>
+            <li>Chaque préparation conditionnée porte une étiquette : nom du produit, date de fabrication, DLC.</li>
+            <li>Le plat témoin : un échantillon de chaque plat servi, gardé 5 jours au froid (0 à +3&nbsp;°C). Il sert à retrouver la cause en cas d'intoxication.</li>
+          </ul>
+        </details>
+
+        <details class="card">
+          <summary>Distribution et self</summary>
+          <h3>La ligne de self</h3>
+          <p>Dans l'ordre du passage du convive : plateaux et couverts, entrées, plats chauds, fromages, desserts, pain et boissons.</p>
+          <ul>
+            <li>Les produits froids attendent dans une vitrine réfrigérée, entre 0 et +3&nbsp;°C. Les plats chauds restent au bain-marie, à +63&nbsp;°C minimum.</li>
+            <li>Le pare-haleine, la vitre au-dessus des produits, les protège des postillons des convives.</li>
+            <li>Le réassort se fait souvent et en petites quantités. On ne mélange jamais un bac neuf avec un reste.</li>
+            <li>Les produits présentés au convive et non consommés ne sont pas resservis.</li>
+            <li>Les portions doivent être régulières : louche, cuillère ou bac gastronorme découpé à l'avance.</li>
+          </ul>
+        </details>
+
+        <details class="card">
+          <summary>Entretien des locaux</summary>
+          <h3>Les règles du nettoyage</h3>
+          <ul>
+            <li>Du haut vers le bas, du plus propre vers le plus sale, le sol en dernier.</li>
+            <li>Pas de balai sec en zone alimentaire : il soulève la poussière. On utilise un balai humide ou une raclette.</li>
+            <li>Un code couleur de lavettes par zone évite de transporter les microbes d'un endroit à l'autre.</li>
+            <li>Le plan de nettoyage dit quoi nettoyer, qui le fait, quand, comment et avec quel produit.</li>
+          </ul>
+          <h3>Les produits</h3>
+          <ul>
+            <li>Respecter le dosage et le temps de contact indiqués sur l'étiquette du désinfectant.</li>
+            <li>Ne jamais mélanger l'eau de Javel avec un produit acide (détartrant) : le mélange dégage un gaz toxique.</li>
+            <li>Les pictogrammes de danger et la fiche de données de sécurité (FDS) indiquent les risques et les protections : gants, lunettes.</li>
+          </ul>
+          <h3>La plonge</h3>
+          <p>En lave-vaisselle, le lavage se fait vers 55-65&nbsp;°C et le rinçage vers 80-85&nbsp;°C. La vaisselle sèche à l'air libre, sans torchon.</p>
+        </details>
+
+        <details class="card">
+          <summary>Accueil et encaissement</summary>
+          <h3>Accueillir les convives</h3>
+          <ul>
+            <li>Saluer, sourire, rester disponible, même au moment du rush.</li>
+            <li>Un convive demande s'il y a un allergène dans un plat : on consulte la fiche ou l'étiquette. On ne répond jamais au hasard.</li>
+            <li>Une réclamation se traite en écoutant, en reformulant, puis en proposant une solution.</li>
+          </ul>
+          <h3>Tenir la caisse</h3>
+          <ul>
+            <li>Le fond de caisse est la monnaie placée dans le tiroir au début du service, pour pouvoir rendre la monnaie.</li>
+            <li>Rendre la monnaie : annoncer la somme reçue, puis compter la monnaie à voix haute en la rendant.</li>
+            <li>En fin de service, on compte la caisse et on compare avec le ticket Z, le total des ventes de la journée.</li>
+            <li>TVA à 10 % pour un repas sur place ou à emporter pour être mangé tout de suite. 5,5 % pour un produit alimentaire à consommer plus tard.</li>
+          </ul>
+        </details>
+      </section>
   </main>
 
   <footer class="site-footer">
     <div class="wrap">
-      <p class="signature">CAP Cuisine — Frédéric Andrès, formateur cuisine</p>
+      <p class="signature">CAP Cuisine · CSHCR · PSR — Frédéric Andrès, formateur cuisine</p>
       <p class="credit">Photo : <a href="https://unsplash.com/@sebastiancoman?utm_source=cap_cuisine&amp;utm_medium=referral">Sebastian Coman</a> sur <a href="https://unsplash.com/?utm_source=cap_cuisine&amp;utm_medium=referral">Unsplash</a></p>
     </div>
   </footer>
 
-  <script src="cours-data.js?v=202612171432"></script>
-  <script src="cours.js?v=202612171432"></script>
+  <script src="cours-data.js?v=202612171433"></script>
+  <script src="cours.js?v=202612171433"></script>
   <!-- Compteur de visites anonyme (GoatCounter, sans cookie) -->
   <script data-goatcounter="https://frederic.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>

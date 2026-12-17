@@ -6,7 +6,9 @@ lui répondre simplement, sans jargon.
 
 ## Structure
 
-- `index.html` : accueil + fiches de révision CAP Cuisine, CAP CSHCR (`#cshcr`) et CAP PSR (`#psr`).
+- `index.html` : accueil seul. Depuis le 17/12/2026, les révisions sont dans `cours.html`, à trois onglets :
+  « Cours CAP Cuisine » (13 parties de technologie + « Fiches de révision » `#revision`), « Cours CAP CSHCR » (`#cshcr`),
+  « Cours CAP PSR » (`#psr`). Les anciens liens `index.html#revision|cshcr|psr` redirigent vers `cours.html`.
 - `quiz.html` + `quiz-app.js` : quiz. **Depuis le 08/12/2026, seuls restent les quiz liés aux séances** (les anciens quiz
   de révision `quizzes-data.js` / `quizzes-rappels.js` ont été supprimés à la demande du formateur), plus :
   - `quizzes-grands.js` : 4 grands quiz de 40 questions sur tout le programme (Gestion appliquée, Sciences appliquées,
@@ -101,7 +103,7 @@ Il dépose une copie du dossier de la semaine sur son Google Drive, dans le doss
   **Toujours ne pas mentionner la MFR** sur les pages, les fiches, les PDF ou les vidéos. Les PDF des semaines restent
   nettoyés par `outils/retirer_mfr_pdf.py` (logo et bandeau MFR).
 - **Design (05/12/2026)** : titres en *Barlow Condensed*, texte en *Atkinson Hyperlegible* (polices libres OFL, hébergées
-  dans `polices/`, rien chargé de l'extérieur). Fond gris inox clair. Sur l'accueil, les trois entrées (Réviser, Quiz,
+  dans `polices/`, rien chargé de l'extérieur). Fond gris inox clair. Sur l'accueil, les trois entrées (Cours, Quiz,
   Fiches techniques) sont des « bons » accrochés à la barre du passe (`.passe`, `.bon`) : les nombres de quiz et de fiches
   y sont écrits à la main (« 76 quiz », « 206 fiches »), à mettre à jour.
 - Photos d'en-tête (`images/accueil.jpg`, `quiz.jpg`, `fiches.jpg`) : Unsplash, licence libre, auteur crédité dans le pied

@@ -16,6 +16,11 @@
     onglets.append(el("a", { class: "chip", href: "#" + p.id, role: "tab", "data-id": p.id },
       el("span", { class: "chip-n", text: String(i + 1) }), " " + p.titre));
   });
+  // Dernier onglet du CAP Cuisine : les fiches de révision (section #revision de la page).
+  onglets.append(el("a", { class: "chip", href: "#revision", role: "tab", "data-id": "revision" },
+    el("span", { class: "chip-n", text: "★" }), " Fiches de révision"));
+  const SECTIONS = { revision: $("#revision"), cshcr: $("#cshcr"), psr: $("#psr") };
+  const caps = document.querySelectorAll(".cours-cap .sous-onglet");
 
   function bloc(b) {
     const box = el("section", { class: b.a ? "card cours-retenir" : "cours-bloc" });
@@ -34,6 +39,16 @@
 
   function afficher() {
     const id = decodeURIComponent(location.hash.slice(1));
+    const cap = id === "cshcr" || id === "psr" ? id : "cuisine";
+    caps.forEach(a => a.dataset.cap === cap ? a.setAttribute("aria-current", "page") : a.removeAttribute("aria-current"));
+    for (const [k, sec] of Object.entries(SECTIONS)) if (sec) sec.hidden = k !== id;
+    onglets.hidden = cap !== "cuisine";
+    if (SECTIONS[id]) {
+      zone.replaceChildren(); suite.replaceChildren();
+      onglets.querySelectorAll(".chip").forEach(c => c.setAttribute("aria-pressed", String(c.dataset.id === id)));
+      document.title = (id === "revision" ? "Fiches de révision CAP Cuisine" : id === "cshcr" ? "Cours CAP CSHCR" : "Cours CAP PSR") + " – Cours";
+      return;
+    }
     let i = PARTIES.findIndex(p => p.id === id);
     if (i < 0) i = 0;
     const p = PARTIES[i];
@@ -41,13 +56,14 @@
     const actif = onglets.querySelector('[aria-pressed="true"]');
     if (actif) actif.scrollIntoView({ block: "nearest", inline: "center" });
     zone.replaceChildren(
-      el("p", { class: "eyebrow-cours", text: "Partie " + (i + 1) + " sur " + PARTIES.length }),
+      el("p", { class: "eyebrow-cours", text: "Technologie cuisine · partie " + (i + 1) + " sur " + PARTIES.length }),
       el("h2", { text: p.titre }),
       el("p", { class: "cours-intro", text: p.intro }),
       ...p.blocs.map(bloc));
     suite.replaceChildren(
       i > 0 ? el("a", { class: "btn btn-light", href: "#" + PARTIES[i - 1].id, text: "← " + PARTIES[i - 1].titre }) : el("span"),
-      i < PARTIES.length - 1 ? el("a", { class: "btn", href: "#" + PARTIES[i + 1].id, text: PARTIES[i + 1].titre + " →" }) : el("span"));
+      i < PARTIES.length - 1 ? el("a", { class: "btn", href: "#" + PARTIES[i + 1].id, text: PARTIES[i + 1].titre + " →" })
+        : el("a", { class: "btn", href: "#revision", text: "Fiches de révision →" }));
     document.title = p.titre + " – Cours de technologie cuisine";
   }
 
