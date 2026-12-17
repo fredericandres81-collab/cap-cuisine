@@ -7,8 +7,10 @@ lui répondre simplement, sans jargon.
 ## Structure
 
 - `index.html` : accueil seul. Depuis le 17/12/2026, les révisions sont dans `cours.html`, à trois onglets :
-  « Cours CAP Cuisine » (13 parties de technologie + « Fiches de révision » `#revision`), « Cours CAP CSHCR » (`#cshcr`),
-  « Cours CAP PSR » (`#psr`). Les anciens liens `index.html#revision|cshcr|psr` redirigent vers `cours.html`.
+  « Cours CAP Cuisine » (13 parties `cours-data.js` + « Fiches de révision » `#revision`), « Cours CAP CSHCR »
+  (18 parties de culture professionnelle `cours-cshcr.js`, plan calé sur les thèmes du référentiel C1-C6, + `#cshcr`),
+  « Cours CAP PSR » (23 parties `cours-psr.js`, une par chapitre du livre Nathan, reformulées, + `#psr`). 54 parties en
+  tout (nombre écrit sur le bon « Cours » de l'accueil). Ids des parties préfixés `cshcr-` / `psr-`. Les anciens liens `index.html#revision|cshcr|psr` redirigent vers `cours.html`.
 - `quiz.html` + `quiz-app.js` : quiz. **Depuis le 08/12/2026, seuls restent les quiz liés aux séances** (les anciens quiz
   de révision `quizzes-data.js` / `quizzes-rappels.js` ont été supprimés à la demande du formateur), plus :
   - `quizzes-grands.js` : 4 grands quiz de 40 questions sur tout le programme (Gestion appliquée, Sciences appliquées,
