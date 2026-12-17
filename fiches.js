@@ -228,7 +228,20 @@
       actions.append(b);
     }
 
-    vue.append(retour, head, infos, actions);
+    vue.append(retour, head);
+
+    // Photo d'illustration (chiffrée comme les vidéos), avec le nom du photographe
+    if (f.photo) {
+      const img = el("img", { class: "photo-fiche-img", alt: "Photo d'illustration : " + f.titre, decoding: "async" });
+      const fig = el("figure", { class: "photo-fiche" }, img,
+        el("figcaption", { class: "muted small" }, "Photo d'illustration : ",
+          el("a", { href: f.photo.lien, target: "_blank", rel: "noopener noreferrer", text: f.photo.auteur }),
+          " sur ", el("a", { href: "https://unsplash.com/?utm_source=cap_cuisine&utm_medium=referral", target: "_blank", rel: "noopener noreferrer", text: "Unsplash" })));
+      blobChiffre(f.photo.src, "image/jpeg").then(u => { img.src = u; }).catch(() => fig.remove());
+      vue.append(fig);
+    }
+
+    vue.append(infos, actions);
 
     if (f.video) {
       const video = el("video", { controls: "", preload: "metadata", playsinline: "", class: "video" });

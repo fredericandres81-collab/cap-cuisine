@@ -349,6 +349,20 @@ def main():
             elif not fid.startswith("_"):
                 print("ATTENTION : fiche inconnue dans liens_videos.json :", fid)
 
+    # Photos d'illustration (sources/photos/credits.json : nom du fichier Word -> photo, auteur, lien).
+    # Photos libres (Unsplash), auteur crédité sous la photo ; chiffrées avec les vidéos (media/).
+    photos = os.path.join(SRC, "photos", "credits.json")
+    if os.path.exists(photos):
+        par_fichier = {f["fichier"]: f for f in fiches}
+        for base, p in json.load(open(photos, encoding="utf-8")).items():
+            f = par_fichier.get(base)
+            if not f:
+                print("ATTENTION : fiche inconnue dans photos/credits.json :", base)
+                continue
+            dest = "photo-" + f["id"] + ".jpg"
+            shutil.copy(os.path.join(SRC, "photos", p["photo"]), os.path.join(media_dir, dest))
+            f["photo"] = {"src": "media/" + dest, "auteur": p["auteur"], "lien": p["lien"]}
+
     data = {"themes": list(CATS.values()), "semaines": semaines, "fiches": fiches}
     with open(os.path.join(OUT, "fiches-data.js"), "w", encoding="utf-8") as fh:
         fh.write("// Fichier généré automatiquement à partir des fiches Word. Ne pas modifier à la main.\n")

@@ -151,3 +151,8 @@ Il dépose une copie du dossier de la semaine sur son Google Drive, dans le doss
   scraper `https://www.youtube.com/oembed?url=<lien>&format=json` (champ author_name, 1 crédit Firecrawl).
 - Thème « 13 - Boulangerie » (CATS du convertisseur) : 29 fiches (levains, pâte fermentée, pains, viennoiseries,
   pains à partager) réécrites d'après un livre de boulangerie fourni par le formateur, sans mention de source.
+- Photos d'illustration des fiches (17/12/2026, demandées pour la Boulangerie) : `sources/photos/` (donc chiffré avec
+  les sources) = une photo .jpg par fiche (~1000 px, < 130 Ko) + `credits.json` (nom du fichier Word → photo, auteur, lien).
+  Photos Unsplash (licence libre), auteur crédité sous la photo. Le convertisseur les copie dans `media/photo-<id>.jpg`
+  (chiffrées) et `fiches.js` les affiche sous le titre (masquées à l'impression). Pour une autre fiche : ajouter la photo
+  et sa ligne dans `credits.json`.
