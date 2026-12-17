@@ -304,8 +304,43 @@
   }
 
   // ---------- Navigation ----------
+  // ---------- Aide-mémoire des pâtes de base ----------
+  const memoSec = $("#memo");
+  function construireMemo() {
+    const groupes = window.MEMO_PATES || [];
+    const nav = $("#memo-groupes"), box = $("#memo-contenu");
+    groupes.forEach((g, i) => {
+      const ancre = "memo-g" + i;
+      const b = el("button", { type: "button", class: "chip", text: g.g });
+      b.addEventListener("click", () => document.getElementById(ancre).scrollIntoView({ behavior: "smooth" }));
+      nav.append(b);
+      const grille = el("div", { class: "memo-grille" });
+      g.cartes.forEach(c => {
+        const table = el("table", { class: "memo-table" });
+        if (c.c && c.c.length > 1) table.append(el("thead", {}, el("tr", {}, ...c.c.map(h => el("th", { text: h })))));
+        const tb = el("tbody");
+        c.r.forEach(r => tb.append(el("tr", {}, ...r.map(v => el("td", { text: v })))));
+        table.append(tb);
+        grille.append(el("div", { class: "card memo-carte" }, el("h3", { text: c.t }),
+          el("div", { class: "memo-scroll" }, table), c.n ? el("p", { class: "muted small", text: c.n }) : null));
+      });
+      box.append(el("div", { class: "memo-groupe", id: ancre }, el("h3", { class: "theme-titre", text: g.g }), grille));
+    });
+    $("#memo-imprimer").addEventListener("click", () => window.print());
+  }
+  construireMemo();
+
   function router() {
     const id = decodeURIComponent(location.hash.slice(1));
+    const voirMemo = id === "aide-memoire";
+    memoSec.hidden = !voirMemo;
+    if (voirMemo) {
+      liste.hidden = true; vue.hidden = true;
+      document.body.classList.remove("vue-fiche");
+      document.title = "Aide-mémoire pâtes de base – CAP Cuisine";
+      window.scrollTo(0, 0);
+      return;
+    }
     const f = byId[id];
     liste.hidden = !!f;
     vue.hidden = !f;

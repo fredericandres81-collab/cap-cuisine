@@ -490,3 +490,18 @@ body.vue-fiche .site-header .lead { display: none; }
 }
 .btn-prog-effacer:hover, .btn-prog-effacer:focus-visible { background: rgba(255,255,255,.15); }
 .quiz-item.quiz-master { border-color: var(--accent, #2b6cb0); box-shadow: inset 3px 0 0 var(--accent, #2b6cb0); }
+
+/* ---------- Sous-onglets des fiches et aide-mémoire (17/12/2026) ---------- */
+.sous-onglets { display: flex; gap: 6px; margin: 24px 0 4px; border-bottom: 2px solid var(--line); }
+.sous-onglet { padding: 10px 14px; font-family: var(--f-titre); font-weight: 700; font-size: 1.05rem; color: var(--muted); text-decoration: none; border-bottom: 3px solid transparent; margin-bottom: -2px; }
+.sous-onglet[aria-current="page"] { color: var(--accent); border-bottom-color: var(--accent); }
+#memo h2 { margin-top: 18px; }
+.memo-grille { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 12px; align-items: start; }
+.memo-carte h3 { margin: 0 0 8px; font-size: 1.15rem; color: var(--accent); }
+.memo-scroll { overflow-x: auto; }
+.memo-table { font-size: .9rem; }
+.memo-table td, .memo-table th { padding: 5px 6px; }
+.memo-table td:not(:first-child), .memo-table th:not(:first-child) { text-align: right; white-space: nowrap; }
+.memo-table td:first-child { white-space: normal; }
+.memo-groupe { scroll-margin-top: 70px; }
+@media print { #memo .sous-onglets, #memo-groupes, #memo-imprimer { display: none; } .memo-grille { grid-template-columns: 1fr 1fr; } .memo-carte { break-inside: avoid; } }

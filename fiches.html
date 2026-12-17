@@ -6,7 +6,7 @@
   <meta name="robots" content="noindex, nofollow">
   <title>Fiches techniques – CAP Cuisine</title>
   <meta name="description" content="Toutes les fiches techniques du CAP Cuisine : denrées, matériel, étapes et schémas.">
-  <link rel="stylesheet" href="style.css?v=202612171409">
+  <link rel="stylesheet" href="style.css?v=202612171412">
 </head>
 <body>
   <header class="site-header photo-fiches">
@@ -39,6 +39,10 @@
 
     <!-- Liste -->
     <section id="liste" hidden>
+      <div class="sous-onglets" role="tablist" aria-label="Fiches techniques">
+        <a class="sous-onglet" href="#" aria-current="page">Recettes</a>
+        <a class="sous-onglet" href="#aide-memoire">Aide-mémoire pâtes de base</a>
+      </div>
       <div class="search-bar">
         <label class="sr-only" for="q">Rechercher une fiche</label>
         <input id="q" type="search" placeholder="Rechercher : sole, crème anglaise, beurre blanc…" autocomplete="off">
@@ -47,6 +51,19 @@
       <div id="semaines"></div>
       <p class="muted" id="compte" aria-live="polite"></p>
       <div id="resultats"></div>
+    </section>
+
+    <!-- Aide-mémoire des pâtes de base -->
+    <section id="memo" hidden>
+      <div class="sous-onglets" role="tablist" aria-label="Fiches techniques">
+        <a class="sous-onglet" href="#">Recettes</a>
+        <a class="sous-onglet" href="#aide-memoire" aria-current="page">Aide-mémoire pâtes de base</a>
+      </div>
+      <h2>Aide-mémoire : pâtes et préparations de base</h2>
+      <p class="muted">Les proportions de référence à connaître. Quantités en kg (ou en litres pour les liquides) sauf mention.</p>
+      <div class="chips" id="memo-groupes" role="group" aria-label="Aller à une famille"></div>
+      <div id="memo-contenu"></div>
+      <p><button class="btn print" type="button" id="memo-imprimer">🖨️ Imprimer l'aide-mémoire</button></p>
     </section>
 
     <!-- Détail d'une fiche -->
@@ -60,7 +77,8 @@
     </div>
   </footer>
 
-  <script src="fiches.js?v=202612171409"></script>
+  <script src="memo-pates.js?v=202612171412"></script>
+  <script src="fiches.js?v=202612171412"></script>
   <!-- Compteur de visites anonyme (GoatCounter, sans cookie) -->
   <script data-goatcounter="https://frederic.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
