@@ -529,3 +529,21 @@ body.vue-fiche .site-header .lead { display: none; }
 .cours-onglets[hidden], .cours-revision[hidden] { display: none; }
 .cours-partie:empty, .cours-suite:empty { display: none; }
 @media (max-width: 480px) { .cours-cap .sous-onglet { padding: 10px 7px; font-size: .92rem; } .cours-cap { gap: 2px; } }
+
+/* ---------- Cours par séance (17/12/2026) : matières, objectifs, encadrés ---------- */
+.cours-matieres { margin-bottom: 8px; }
+.cours-matieres .chip { text-decoration: none; white-space: nowrap; font-weight: 700; }
+.cours-matieres .chip[aria-pressed="true"] { background: var(--mfr-bleu-nuit); border-color: var(--mfr-bleu-nuit); }
+.cours-parties .chip { text-decoration: none; white-space: nowrap; }
+.cours-objectifs { border-left: 5px solid var(--mfr-vert-foret); }
+.cours-objectifs h3 { margin-top: 4px; color: var(--mfr-vert-foret); }
+.cours-objectifs ul { padding-left: 0; list-style: none; }
+.cours-objectifs li { padding-left: 26px; position: relative; margin-bottom: 6px; }
+.cours-objectifs li::before { content: "✓"; position: absolute; left: 4px; color: var(--mfr-vert-foret); font-weight: 700; }
+.cours-encadre { border-left: 5px solid var(--mfr-bleu-ardoise); background: #e9f1f5; border-radius: var(--radius); padding: 4px 14px; margin: 18px 0; }
+.cours-encadre h3 { margin: 8px 0 4px; font-size: 1.05rem; color: var(--mfr-bleu-nuit); }
+.cours-encadre p { margin: 4px 0 10px; }
+.cours-attention { border-left-color: var(--mfr-ocre-dore); background: #f8efdc; }
+.cours-attention h3 { color: var(--mfr-ocre-brun); }
+.cours-etapes { padding-left: 24px; }
+.cours-etapes li { margin-bottom: 6px; }

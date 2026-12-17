@@ -9,8 +9,15 @@ lui répondre simplement, sans jargon.
 - `index.html` : accueil seul. Depuis le 17/12/2026, les révisions sont dans `cours.html`, à trois onglets :
   « Cours CAP Cuisine » (13 parties `cours-data.js` + « Fiches de révision » `#revision`), « Cours CAP CSHCR »
   (18 parties de culture professionnelle `cours-cshcr.js`, plan calé sur les thèmes du référentiel C1-C6, + `#cshcr`),
-  « Cours CAP PSR » (23 parties `cours-psr.js`, une par chapitre du livre Nathan, reformulées, + `#psr`). 54 parties en
-  tout (nombre écrit sur le bon « Cours » de l'accueil). Ids des parties préfixés `cshcr-` / `psr-`. Les anciens liens `index.html#revision|cshcr|psr` redirigent vers `cours.html`.
+  « Cours CAP PSR » (23 parties `cours-psr.js`, une par chapitre du livre Nathan, reformulées, + `#psr`).
+  Ids des parties préfixés `cshcr-` / `psr-`.
+  **Depuis le 17/12/2026 (demande : « sois plus explicite, retrouve les cours que j'ai déjà donnés »)**, chaque onglet a
+  des matières : le CAP Cuisine suit le séquençage du formateur, un cours par séance comme les quiz :
+  `cours-techno.js` (16, ids `t-`), `cours-gestion.js` (15, `g-`), `cours-sciences.js` (18, `s-`), plus les 13 « Bases
+  culinaires » (`cours-data.js`). Gestion et sciences sont aussi dans l'onglet CSHCR (ids recopiés avec le préfixe
+  `cshcr-` par `cours.js`). Blocs en plus : `o` objectifs, `ex`/`tx` exemple, `at`/`ta` piège, `n` étapes, `p2`.
+  Les parties CSHCR et PSR ont reçu objectifs, « Pour bien comprendre », exemple et piège. 103 cours en tout (bon
+  « Cours » de l'accueil). Les cours Word du formateur n'étaient pas sur son Drive : s'il les dépose, les comparer. Les anciens liens `index.html#revision|cshcr|psr` redirigent vers `cours.html`.
 - `quiz.html` + `quiz-app.js` : quiz. **Depuis le 08/12/2026, seuls restent les quiz liés aux séances** (les anciens quiz
   de révision `quizzes-data.js` / `quizzes-rappels.js` ont été supprimés à la demande du formateur), plus :
   - `quizzes-grands.js` : 4 grands quiz de 40 questions sur tout le programme (Gestion appliquée, Sciences appliquées,
