@@ -18,7 +18,7 @@ CATS = {
     "09 - Volailles": "Volailles",
     "10 - Garnitures d'accompagnement": "Garnitures d'accompagnement",
     "11 - Desserts": "Desserts",
-    "12 - Végétarien (CAP PSR)": "Végétarien (CAP PSR)",
+    "12 - Végétarien (CAP PSR)": "Collectivité · Plat végétarien",
     "13 - Boulangerie": "Boulangerie",
 }
 DONNEES = os.path.join(SRC, "fiches techniques données")
@@ -235,6 +235,70 @@ def deviner_theme(fic):
     return "Hors-d'œuvre chauds"
 
 
+# ---------- Cuisine collective (PSR) : recettes réécrites, en texte (sources/collectivite/recettes.txt) ----------
+# Format décrit en tête du fichier. Les thèmes sont préfixés « Collectivité · » et regroupés dans l'onglet
+# « Cuisine collective (PSR) » (DATA.groupes) ; le site n'affiche que la partie après le préfixe.
+PREFIXE_COLL = "Collectivité · "
+THEMES_COLL = {"ef": "Entrées froides", "ec": "Entrées chaudes", "po": "Potages", "pl": "Plats principaux",
+               "le": "Légumes", "fe": "Féculents", "de": "Desserts", "ve": "Plat végétarien"}
+ORDRE_COLL = ["ef", "ec", "po", "pl", "le", "fe", "de", "ve"]
+
+
+def lire_collectivite(path):
+    recettes, r, entete = [], None, True
+    for ligne in open(path, encoding="utf-8"):
+        ligne = ligne.rstrip("\n")
+        if entete:  # le bloc de commentaires du début s'arrête à la première ligne vide
+            entete = bool(ligne.strip())
+            continue
+        if ligne.startswith("# "):
+            r = {"titre": ligne[2:].strip(), "lignes": []}
+            recettes.append(r)
+        elif r is not None and re.match(r"^[A-Z]: ", ligne):
+            r["lignes"].append((ligne[0], ligne[3:].strip()))
+        elif ligne.strip() and r is not None:
+            print("ATTENTION : ligne non comprise dans", r["titre"], ":", ligne)
+    fiches = []
+    for i, r in enumerate(recettes, 1):
+        d = {}
+        for k, v in r["lignes"]:
+            d.setdefault(k, []).append(v)
+        code = d["T"][0]
+        infos = [{"label": "Quantités pour", "valeur": "100 couverts"}]
+        if "C" in d:
+            infos.append({"label": "Convives", "valeur": d["C"][0]})
+        if "S" in d:
+            infos.append({"label": "Saison", "valeur": d["S"][0]})
+        sections = []
+        for v in d.get("D", []):
+            nom, unite, qte = [x.strip() for x in (v.split("|") + ["", ""])[:3]]
+            titre = ""
+            if " : " in nom:
+                titre, nom = nom.split(" : ", 1)
+                nom = nom[:1].upper() + nom[1:]
+            if not titre and sections and sections[-1]["titre"] not in ("", "Autres denrées"):
+                titre = "Autres denrées"  # sinon la denrée semblerait faire partie de la section au-dessus
+            if not sections or sections[-1]["titre"] != titre:
+                sections.append({"titre": titre, "items": []})
+            sections[-1]["items"].append({"nom": nom, "unite": unite, "qte": qte})
+        etapes = []
+        for n, v in enumerate(d.get("E", []), 1):
+            titre, _, gestes = v.partition("::")
+            etapes.append({"n": str(n), "titre": titre.strip(),
+                           "gestes": [g.strip() for g in gestes.split(" ; ") if g.strip()], "duree": ""})
+        remarques = list(d.get("R", []))
+        if "K" in d:
+            remarques.append("Pour compléter le menu : " + d["K"][0] + ".")
+        fiches.append({
+            "titre": r["titre"], "sousTitre": "", "poste": "Production – restauration collective",
+            "description": " ".join(d.get("X", [])), "infos": infos, "denrees": sections,
+            "notes": list(d.get("N", [])), "materiel": [], "etapes": etapes, "etapesFormat": "classique",
+            "remarques": remarques, "theme": PREFIXE_COLL + THEMES_COLL[code], "numero": 100 + i,
+            "fichier": "collectivite-" + slugify(r["titre"]),
+        })
+    return fiches
+
+
 def main():
     fiches, used_slugs = [], set()
     schemas_dir = os.path.join(OUT, "schemas")
@@ -363,7 +427,23 @@ def main():
             shutil.copy(os.path.join(SRC, "photos", p["photo"]), os.path.join(media_dir, dest))
             f["photo"] = {"src": "media/" + dest, "auteur": p["auteur"], "lien": p["lien"]}
 
-    data = {"themes": list(CATS.values()), "semaines": semaines, "fiches": fiches}
+    # Cuisine collective (PSR)
+    coll = os.path.join(SRC, "collectivite", "recettes.txt")
+    if os.path.exists(coll):
+        for fic in lire_collectivite(coll):
+            slug = slugify(fic["titre"])
+            while slug in used_slugs:
+                slug += "-2"
+            used_slugs.add(slug)
+            fic["id"] = slug
+            fiches.append(fic)
+    themes = [t for t in CATS.values() if not t.startswith(PREFIXE_COLL)]
+    themes_coll = [PREFIXE_COLL + THEMES_COLL[c] for c in ORDRE_COLL]
+    themes_coll = [t for t in themes_coll if any(f["theme"] == t for f in fiches)]
+    print(sum(f["theme"].startswith(PREFIXE_COLL) for f in fiches), "fiches de cuisine collective")
+
+    data = {"themes": themes + themes_coll, "semaines": semaines, "fiches": fiches,
+            "groupes": [{"nom": "Cuisine collective (PSR)", "prefixe": PREFIXE_COLL, "themes": themes_coll}]}
     with open(os.path.join(OUT, "fiches-data.js"), "w", encoding="utf-8") as fh:
         fh.write("// Fichier généré automatiquement à partir des fiches Word. Ne pas modifier à la main.\n")
         fh.write("window.FICHES_DATA = ")

@@ -104,7 +104,7 @@ Il dépose une copie du dossier de la semaine sur son Google Drive, dans le doss
    s'affiche, chaque nouvelle fiche s'ouvre sans erreur JS.
 6. Lancer `python3 -I outils/maj_version.py` (numéro de version sur les .css/.js, sinon les téléphones gardent
    l'ancienne version en cache), puis commit et push sur `main` ; GitHub Pages republie en 1 à 2 minutes. Mettre à jour le nombre de fiches dans
-   `index.html` si besoin (bon « Fiches techniques » de l'accueil, « 206 fiches »).
+   `index.html` si besoin (bon « Fiches techniques » de l'accueil, « 360 fiches »).
 
 ## Points d'attention
 
@@ -151,6 +151,22 @@ Il dépose une copie du dossier de la semaine sur son Google Drive, dans le doss
 - Le menu de toutes les pages contient maintenant « Cours ».
 - Thème « 12 - Végétarien (CAP PSR) » (CATS du convertisseur) : 12 fiches tirées du livret public de recettes
   végétariennes du CNRC (2020), pour 100 couverts, source citée dans la remarque (accord du formateur).
+
+## Cuisine collective (PSR) (18/12/2026)
+
+- Onglet « Cuisine collective (PSR) » dans les fiches (bouton de groupe, puis sous-thèmes : Entrées froides, Entrées
+  chaudes, Potages, Plats principaux, Légumes, Féculents, Desserts, Plat végétarien). Thèmes nommés « Collectivité · … »
+  dans les données, `DATA.groupes` regroupe ; `fiches.js` n'affiche que la partie après le préfixe.
+- Source : livre « 100 semaines de menus pour collectivités » (PDF scanné fourni par le formateur, non stocké).
+  Recettes RÉÉCRITES, sans mention de source, dans `sources/collectivite/recettes.txt` (format texte décrit en tête du
+  fichier ; donc chiffré avec les sources). Lu par `lire_collectivite()` dans `convertir_fiches.py`. Les tableaux de
+  menus du livre ne sont pas repris. Les 12 fiches végétariennes (dossier « 12 - Végétarien (CAP PSR) ») sont dans
+  le sous-thème « Plat végétarien ».
+- Avancement : FAIT entrées froides, entrées chaudes, potages (livre p. 66 à 86, PDF p. 26 à 36a, 82 recettes).
+  RESTE : plats principaux (à partir de « Beignets de blanc de seiche », PDF p. 36a), légumes, féculents, desserts
+  (PDF p. 36 à 74 ; les p. 67-68 du PDF semblent en double). Publier par lot ; mettre à jour le total « fiches » de l'accueil.
+- Attention : après un `cp` des schémas du convertisseur, relancer `retirer_mfr_pdf.py` (besoin de `pip install pymupdf`),
+  ou bien remettre `protege/schemas` avec `git checkout` s'il n'y a pas de nouveau schéma.
 
 ## À faire (demandé par le formateur)
 

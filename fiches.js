@@ -99,15 +99,51 @@
   }));
 
   // ---------- Liste ----------
+  // Groupes de thèmes (ex. « Cuisine collective (PSR) ») : un seul bouton, puis une rangée de sous-thèmes.
+  const groupes = DATA.groupes || [];
+  const groupeDe = t => groupes.find(g => g.themes.includes(t));
+  const court = t => { const g = groupeDe(t); return g && g.prefixe && t.startsWith(g.prefixe) ? t.slice(g.prefixe.length) : t; };
+  const libelle = t => { const g = groupeDe(t); return g ? g.nom + " · " + court(t) : t; };
+  let sousTheme = null;  // dans un groupe : null = tout le groupe
+  const themesActifs = () => {
+    if (themeActif === "Tous") return DATA.themes;
+    const g = groupes.find(x => x.nom === themeActif);
+    if (g) return sousTheme ? [sousTheme] : g.themes;
+    return [themeActif];
+  };
+  const compte = ts => DATA.fiches.filter(f => ts.includes(f.theme)).length;
+
   function construireFiltres() {
     const box = $("#themes");
-    ["Tous", ...DATA.themes].forEach(t => {
-      const n = t === "Tous" ? DATA.fiches.length : DATA.fiches.filter(f => f.theme === t).length;
-      const b = el("button", { type: "button", class: "chip", "aria-pressed": String(t === themeActif) },
+    const sous = el("div", { class: "chips chips-sous", id: "sous-themes", role: "group", "aria-label": "Choisir une partie" });
+    sous.hidden = true;
+    box.after(sous);
+    function remplirSous(g) {
+      sous.innerHTML = "";
+      sous.hidden = !g;
+      if (!g) return;
+      [null, ...g.themes].forEach(t => {
+        const b = el("button", { type: "button", class: "chip", "aria-pressed": String(t === sousTheme) },
+          t ? court(t) : "Tout", el("span", { class: "chip-n", text: String(compte(t ? [t] : g.themes)) }));
+        b.addEventListener("click", () => {
+          sousTheme = t;
+          sous.querySelectorAll(".chip").forEach(c => c.setAttribute("aria-pressed", String(c === b)));
+          afficherListe();
+        });
+        sous.append(b);
+      });
+    }
+    const entrees = ["Tous", ...DATA.themes.filter(t => !groupeDe(t)), ...groupes.map(g => g.nom)];
+    entrees.forEach(t => {
+      const g = groupes.find(x => x.nom === t);
+      const n = t === "Tous" ? DATA.fiches.length : compte(g ? g.themes : [t]);
+      const b = el("button", { type: "button", class: "chip" + (g ? " chip-groupe" : ""), "aria-pressed": String(t === themeActif) },
         t, el("span", { class: "chip-n", text: String(n) }));
       b.addEventListener("click", () => {
         themeActif = t;
+        sousTheme = null;
         box.querySelectorAll(".chip").forEach(c => c.setAttribute("aria-pressed", String(c === b)));
+        remplirSous(g);
         afficherListe();
       });
       box.append(b);
@@ -127,14 +163,15 @@
     const quand = f.infos.find(i => /^pr[ée]paration|mise en place/i.test(i.label));
     return el("a", { class: "fiche-item", href: "#" + f.id },
       el("span", { class: "fiche-item-titre", text: f.titre }),
-      el("span", { class: "fiche-item-meta", text: [f.sousTitre || f.theme, quand && quand.valeur].filter(Boolean).join(" · ") })
+      el("span", { class: "fiche-item-meta", text: [f.sousTitre || court(f.theme), quand && quand.valeur].filter(Boolean).join(" · ") })
     );
   }
 
   function afficherListe() {
     const q = sansAccents($("#q").value.trim());
     const mots = q.split(/\s+/).filter(Boolean);
-    const dansTheme = index.filter(x => themeActif === "Tous" || x.f.theme === themeActif);
+    const actifs = themesActifs();
+    const dansTheme = index.filter(x => actifs.includes(x.f.theme));
     // D'abord l'expression exacte ("beurre blanc"), sinon tous les mots séparément
     let res = mots.length > 1 ? dansTheme.filter(x => x.tout.includes(q)) : [];
     if (!res.length) res = dansTheme.filter(x => mots.every(m => x.tout.includes(m)));
@@ -152,11 +189,10 @@
       out.append(g);
       return;
     }
-    const themes = themeActif === "Tous" ? DATA.themes : [themeActif];
-    themes.forEach(t => {
+    actifs.forEach(t => {
       const items = res.filter(x => x.f.theme === t);
       if (!items.length) return;
-      out.append(el("h2", { class: "theme-titre", text: t }));
+      out.append(el("h2", { class: "theme-titre", text: themeActif === "Tous" ? libelle(t) : court(t) }));
       const g = el("div", { class: "grille" });
       items.forEach(x => g.append(carteFiche(x.f)));
       out.append(g);
@@ -207,7 +243,7 @@
 
     const retour = el("a", { href: "#", class: "retour", text: "← Toutes les fiches" });
     const head = el("header", { class: "fiche-entete" },
-      el("p", { class: "eyebrow-dark", text: f.theme + (f.sousTitre ? " · " + f.sousTitre : "") }),
+      el("p", { class: "eyebrow-dark", text: libelle(f.theme) + (f.sousTitre ? " · " + f.sousTitre : "") }),
       el("h1", { class: "fiche-titre", text: f.titre }),
       f.poste ? el("p", { class: "poste", text: "Poste : " + f.poste }) : null,
       f.description ? el("p", { class: "description", text: f.description }) : null
@@ -313,7 +349,7 @@
       vue.append(section("Matériel", g));
     }
 
-    vue.append(el("p", { class: "muted small source", text: "Fiche n° " + (f.numero < 100 ? f.numero : "—") + " · " + f.theme }));
+    vue.append(el("p", { class: "muted small source", text: "Fiche n° " + (f.numero < 100 ? f.numero : "—") + " · " + libelle(f.theme) }));
   }
 
   // ---------- Navigation ----------
