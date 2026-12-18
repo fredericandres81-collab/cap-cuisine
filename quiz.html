@@ -4,6 +4,10 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex, nofollow">
+  <link rel="manifest" href="manifest.webmanifest">
+  <meta name="theme-color" content="#1F2A44">
+  <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icons/icon.svg">
   <title>Quiz – CAP Cuisine</title>
   <meta name="description" content="Quiz d'entraînement CAP Cuisine et CAP PSR : sciences appliquées, technologie cuisine, gestion appliquée, connaissance des produits.">
   <link rel="stylesheet" href="style.css?v=202612171701">
@@ -42,6 +46,13 @@
   <script src="quizzes-seq-sciences.js?v=202612171701"></script>
   <script src="quizzes-psr.js?v=202612171701"></script>
   <script src="quiz-app.js?v=202612171701"></script>
+  <script>
+    if ('serviceWorker' in navigator) {
+      addEventListener('load', function () {
+        navigator.serviceWorker.register('sw.js').catch(function () {});
+      });
+    }
+  </script>
   <!-- Compteur de visites anonyme (GoatCounter, sans cookie) -->
   <script data-goatcounter="https://frederic.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>

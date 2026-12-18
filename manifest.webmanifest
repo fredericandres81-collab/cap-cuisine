@@ -1,0 +1,26 @@
+{
+  "name": "CAP Cuisine, CSHCR, PSR",
+  "short_name": "CAP Cuisine",
+  "description": "Fiches de révision, quiz et fiches techniques pour les apprentis CAP Cuisine. Fonctionne hors ligne.",
+  "lang": "fr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#eceeed",
+  "theme_color": "#1F2A44",
+  "icons": [
+    {
+      "src": "icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-maskable.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ]
+}

@@ -4,6 +4,10 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex, nofollow">
+  <link rel="manifest" href="manifest.webmanifest">
+  <meta name="theme-color" content="#1F2A44">
+  <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icons/icon.svg">
   <title>CAP Cuisine, CSHCR, PSR</title>
   <meta name="description" content="Fiches de révision, quiz et fiches techniques pour les apprentis CAP Cuisine.">
   <link rel="stylesheet" href="style.css?v=202612171701">
@@ -59,6 +63,13 @@
     </div>
   </footer>
 
+  <script>
+    if ('serviceWorker' in navigator) {
+      addEventListener('load', function () {
+        navigator.serviceWorker.register('sw.js').catch(function () {});
+      });
+    }
+  </script>
   <!-- Compteur de visites anonyme (GoatCounter, sans cookie) -->
   <script data-goatcounter="https://frederic.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
