@@ -36,6 +36,7 @@ window.COURS_PSR = [
     "Le savon en pain est interdit : il peut lui-même être contaminé.",
     "Le gel hydroalcoolique s'utilise sur mains sèches ; après 4 ou 5 frictions, il faut un vrai lavage.",
     "Les gants ne remplacent pas le lavage : on se lave les mains avant de les enfiler et après les avoir retirés."] },
+  { s: {"type": "frise", "vertical": true, "titre": "Le lavage des mains, étape par étape", "items": [{"t": "Mouiller", "d": "mains et poignets", "ton": "froid"}, {"t": "Savonner", "d": "savon liquide", "ton": "froid"}, {"t": "Frotter 30 secondes", "d": "paumes, dos, entre les doigts, ongles, pouces, poignets", "ton": "chaud"}, {"t": "Rincer", "ton": "froid"}, {"t": "Sécher", "d": "essuie-mains à usage unique", "ton": "propre"}, {"t": "Fermer le robinet sans les mains", "d": "genou, pied ou automatique", "ton": "propre"}]} },
   { h: "Corps et tenue", l: [
     "Douche chaque jour, cheveux propres et attachés sous la coiffe, ongles courts sans vernis ni faux ongles.",
     "Aucun bijou ni montre : ils retiennent les microbes et peuvent provoquer un accident.",
@@ -101,7 +102,9 @@ window.COURS_PSR = [
     ["Oxygène", "Aérobies (avec), anaérobies (sans), aéro-anaérobies (avec ou sans)."],
     ["Température", "La zone dangereuse va de +10 à +63 °C."],
     ["Temps", "Plus un produit reste longtemps dans de mauvaises conditions, plus les microbes sont nombreux."]] } },
+  { s: {"type": "croissance", "titre": "Une bactérie se divise toutes les 20 minutes", "etapes": 10, "note": "En 3 heures dans la zone dangereuse, 1 bactérie en donne 512. Au bout de 7 heures, plus de 2 millions. D'où la règle : ne pas laisser traîner les produits."} },
   { h: "Les spores", p: "Quand les conditions deviennent mauvaises, certaines bactéries (Bacillus, Clostridium) forment une spore. Elle ne se multiplie pas mais résiste à presque tout. Dès que les conditions redeviennent bonnes, elle germe et redevient active." },
+  { s: {"type": "thermo", "titre": "Les températures à connaître", "zones": [{"temp": "+ 63 °C et plus", "t": "Maintien au chaud", "d": "Les bactéries ne se multiplient plus.", "ton": "chaud"}, {"temp": "+ 10 à + 63 °C", "t": "Zone dangereuse", "d": "Elles se multiplient vite, surtout vers 37 °C. On la traverse le plus vite possible.", "ton": "sale"}, {"temp": "0 à + 4 °C", "t": "Froid positif", "d": "Elles se multiplient lentement.", "ton": "froid"}, {"temp": "− 18 °C", "t": "Froid négatif", "d": "Elles ne se multiplient plus, mais ne meurent pas.", "ton": "neutre"}]} },
   { ex: "Des pâtes cuites laissées 3 heures sur le plan de travail à 25 °C : les bactéries ont eu le temps de se multiplier des centaines de fois. On refroidit les féculents cuits en cellule, ou on les garde au-dessus de + 63 °C.", tx: "Exemple" },
   { at: "Le réfrigérateur ne tue pas les microbes, il les endort. Un aliment déjà contaminé reste dangereux.", ta: "Le piège du froid" },
   { a: "Chaud : au-dessus de +63 °C. Froid : 0 à +3 °C. Surgelé : −18 °C. Refroidir de +63 à +10 °C en moins de 2 h. Un produit décongelé ne se recongèle jamais." }] },
@@ -201,9 +204,11 @@ window.COURS_PSR = [
     "Ne jamais mettre en contact le propre et le sale.",
     "Ne pas repousser un nettoyage urgent."] },
   { h: "Le TACT", p: "Quatre facteurs font l'efficacité : Temps de contact, Action mécanique (frotter), Chaleur (température) et action chimique (concentration). Si l'un diminue, un autre doit augmenter pour garder le même résultat." },
+  { s: {"type": "cartes", "titre": "Le TACT : quatre facteurs qui se compensent", "items": [{"t": "Temps", "d": "Le temps de contact du produit.", "lettre": "T", "ton": "neutre"}, {"t": "Action mécanique", "d": "Frotter, brosser.", "lettre": "A", "ton": "chaud"}, {"t": "Chaleur", "d": "La température de l'eau.", "lettre": "C", "ton": "sale"}, {"t": "Chimie", "d": "Le produit, à la bonne concentration.", "lettre": "T", "ton": "froid"}], "note": "Si l'un diminue, un autre doit augmenter pour garder le même résultat."} },
   { h: "Les méthodes", t: { c: ["Méthode", "Étapes"], r: [
     ["3 temps (produit 2 en 1)", "Appliquer le détergent-désinfectant, laisser agir, rincer."],
     ["5 temps (deux produits)", "Nettoyer, rincer, désinfecter, laisser agir, rincer. Pour un support très sale ou l'entretien de fond."]] } },
+  { s: {"type": "frise", "titre": "La méthode en 5 temps", "items": [{"t": "Nettoyer", "d": "détergent", "ton": "chaud"}, {"t": "Rincer", "ton": "froid"}, {"t": "Désinfecter", "ton": "dore"}, {"t": "Laisser agir", "d": "temps de contact", "ton": "neutre"}, {"t": "Rincer", "ton": "propre"}]} },
   { h: "Organiser et contrôler", l: [
     "Protocole : comment faire. Plan : quoi nettoyer, par secteur. Planning : quand et par qui.",
     "Contrôle visuel, microbiologique (prélèvement de surface) et chimique (aucun résidu de produit).",
@@ -259,6 +264,7 @@ window.COURS_PSR = [
     "Un féculent.",
     "Un produit laitier.",
     "Un fruit, et de l'eau à volonté."] },
+  { s: {"type": "assiette", "titre": "Repère : l'assiette équilibrée", "parts": [{"t": "Légumes", "pct": 50, "ton": "vert"}, {"t": "Féculents", "pct": 25, "ton": "dore"}, {"t": "Protéines", "pct": 25, "ton": "sale"}], "aussi": [{"t": "Un produit laitier", "ton": "froid"}, {"t": "Un fruit", "ton": "chaud"}, {"t": "De l'eau", "ton": "neutre"}], "note": "La moitié de l'assiette en légumes, un quart en féculents, un quart en protéines (viande, poisson, œufs ou légumes secs). Le produit laitier, le fruit et l'eau complètent le repas."} },
   { h: "Équivalences et excès", l: [
     "Équivalence : remplacer un aliment par un autre de même valeur (viande ↔ poisson ou œufs, yaourt ↔ fromage blanc).",
     "Trop de sucre : surpoids, diabète, caries. Trop de sel : hypertension. Trop de graisses : maladies du cœur.",
@@ -300,6 +306,7 @@ window.COURS_PSR = [
     ["Congélation / surgélation", "−18 °C ; la surgélation descend très vite et garde mieux la qualité", "Plusieurs mois"],
     ["Pasteurisation", "Chauffage modéré (+63 à +88 °C)", "Quelques jours au froid"],
     ["Stérilisation, appertisation", "Plus de +100 °C, dans un emballage étanche", "Plusieurs mois à température ambiante"]] } },
+  { s: {"type": "thermo", "titre": "Conserver : jouer sur la température", "zones": [{"temp": "plus de + 100 °C", "t": "Stérilisation", "d": "En emballage étanche : plusieurs mois à température ambiante.", "ton": "brun"}, {"temp": "+ 63 à + 88 °C", "t": "Pasteurisation", "d": "Chauffage modéré : quelques jours au froid.", "ton": "chaud"}, {"temp": "+ 10 à + 63 °C", "t": "Zone dangereuse", "d": "Les microbes se multiplient : on n'y laisse rien.", "ton": "sale"}, {"temp": "0 à + 8 °C", "t": "Réfrigération", "d": "Ralentit les microbes : quelques jours.", "ton": "froid"}, {"temp": "− 18 °C", "t": "Congélation", "d": "Bloque les microbes : plusieurs mois.", "ton": "neutre"}]} },
   { h: "Par l'eau ou l'air", l: [
     "Retirer l'eau : séchage, déshydratation, lyophilisation, salage, confisage, fumage.",
     "Retirer l'air : sous vide, ou atmosphère modifiée (gaz à la place de l'oxygène). Toujours au froid."] },
@@ -340,6 +347,7 @@ window.COURS_PSR = [
     "Conduction : par contact (plancha, poêle, plaque).",
     "Convection : par un liquide ou de l'air en mouvement (eau, four ventilé).",
     "Rayonnement : par ondes (salamandre, grill, micro-ondes)."] },
+  { s: {"type": "cartes", "titre": "Comment la chaleur arrive jusqu'à l'aliment", "items": [{"t": "Conduction", "d": "Par contact direct avec une surface chaude.", "e": "Plaque, poêle, plancha", "ico": "conduction", "ton": "chaud"}, {"t": "Convection", "d": "Par de l'air ou un liquide chaud qui circule.", "e": "Four ventilé, eau, friture", "ico": "convection", "ton": "sale"}, {"t": "Rayonnement", "d": "Sans contact, par des rayons.", "e": "Salamandre, gril, braises", "ico": "rayonnement", "ton": "dore"}]} },
   { h: "Les modes de cuisson", l: [
     "Départ à froid : pommes de terre, légumes secs, fonds (échanges entre l'aliment et l'eau).",
     "Départ à chaud : légumes verts, pâtes (on garde les nutriments dans l'aliment).",
@@ -388,6 +396,7 @@ window.COURS_PSR = [
     ["Chaude", "Plus de +63 °C à cœur jusqu'au service."],
     ["Froide réfrigérée", "Refroidir de +63 à +10 °C en moins de 2 h ; garder 0 à +3 °C, 3 jours au plus ; réchauffer de +10 à +63 °C en moins d'1 h."],
     ["Froide surgelée", "Surgeler, stocker au négatif, remettre en température."]] } },
+  { s: {"type": "frise", "titre": "La liaison froide, de la cuisson au service", "items": [{"t": "Cuire", "d": "+ 63 °C et plus à cœur", "ton": "chaud"}, {"t": "Refroidir vite", "d": "de + 63 à + 10 °C en moins de 2 h", "ton": "froid"}, {"t": "Stocker", "d": "0 à + 3 °C, 3 jours au plus", "ton": "froid"}, {"t": "Remettre en température", "d": "+ 63 °C à cœur en moins d'1 h", "ton": "chaud"}, {"t": "Servir", "d": "toujours au-dessus de + 63 °C", "ton": "chaud"}]} },
   { h: "Le service", l: [
     "Réassort régulier ; un ustensile de service par plat au buffet.",
     "Vitrine réfrigérée : +10 °C maximum, 2 heures au plus.",

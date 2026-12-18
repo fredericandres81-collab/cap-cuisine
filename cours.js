@@ -66,6 +66,7 @@
   function liste(items) { return el("ul", {}, ...items.map(x => el("li", { text: x }))); }
 
   function bloc(b) {
+    if (b.s) return window.coursSchema ? window.coursSchema(b.s) : null;
     if (b.a) return el("section", { class: "card cours-retenir" }, el("h3", { text: "À retenir" }), el("p", { text: b.a }));
     if (b.o) return el("section", { class: "card cours-objectifs" }, el("h3", { text: "Ce que tu dois savoir faire" }), liste(b.o));
     if (b.ex) return el("section", { class: "cours-encadre cours-exemple" },

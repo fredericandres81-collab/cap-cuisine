@@ -17,7 +17,10 @@ lui répondre simplement, sans jargon.
   culinaires » (`cours-data.js`). Gestion et sciences sont aussi dans l'onglet CSHCR (ids recopiés avec le préfixe
   `cshcr-` par `cours.js`). Blocs en plus : `o` objectifs, `ex`/`tx` exemple, `at`/`ta` piège, `n` étapes, `p2`.
   Les parties CSHCR et PSR ont reçu objectifs, « Pour bien comprendre », exemple et piège. 103 cours en tout (bon
-  « Cours » de l'accueil). Les cours Word du formateur n'étaient pas sur son Drive : s'il les dépose, les comparer. Les anciens liens `index.html#revision|cshcr|psr` redirigent vers `cours.html`.
+  « Cours » de l'accueil).
+  **Schémas (18/12/2026)** : bloc `s` dessiné par `cours-schemas.js` (aux couleurs MFR, rien d'extérieur), types `frise`,
+  `thermo`, `croissance`, `assiette`, `cycle`, `arbre`, `cartes` (pictos ou `lettre`), `couvert`. 33 schémas dans les parties
+  où ils aident (marche en avant, températures, HACCP, facture, brigade, cycle du froid, assiette équilibrée…). Les cours Word du formateur n'étaient pas sur son Drive : s'il les dépose, les comparer. Les anciens liens `index.html#revision|cshcr|psr` redirigent vers `cours.html`.
 - `quiz.html` + `quiz-app.js` : quiz. **Depuis le 08/12/2026, seuls restent les quiz liés aux séances** (les anciens quiz
   de révision `quizzes-data.js` / `quizzes-rappels.js` ont été supprimés à la demande du formateur), plus :
   - `quizzes-grands.js` : 4 grands quiz de 40 questions sur tout le programme (Gestion appliquée, Sciences appliquées,

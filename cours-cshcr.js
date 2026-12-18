@@ -39,6 +39,7 @@ window.COURS_CSHCR = [
     ["Commis de salle", "Aide le chef de rang, fait la liaison avec l'office et la cuisine, débarrasse."],
     ["Sommelier", "Conseille et sert les vins."],
     ["Barman", "Prépare et sert les boissons au bar."]] } },
+  { s: {"type": "arbre", "titre": "La brigade de salle", "niveaux": [["Directeur de restaurant"], [{"t": "Maître d'hôtel"}], [{"t": "Chef de rang", "ton": "dore"}, {"t": "Sommelier", "d": "conseille les vins", "f": true, "ton": "dore"}, {"t": "Barman", "ton": "dore"}], [{"t": "Commis de salle", "ton": "vert"}]], "note": "Cadre en pointillés : le sommelier conseille sans donner d'ordres (lien fonctionnel)."} },
   { h: "Liens dans l'équipe", l: [
     "Hiérarchiques : qui donne les consignes à qui (organigramme vertical).",
     "Fonctionnels : collaboration entre services (salle, cuisine, étages, réception).",
@@ -253,12 +254,14 @@ window.COURS_CSHCR = [
     "Dresser le couvert de base : assiette de présentation, couverts, verres, serviette.",
     "Préparer les consoles : couverts de rechange, serviettes, pain, carafes, sel et poivre.",
     "Vérifier l'ambiance."] },
+  { s: {"type": "frise", "titre": "La mise en place, dans l'ordre", "items": [{"t": "Aérer, nettoyer", "d": "aligner tables et chaises", "ton": "sale"}, {"t": "Napper", "d": "molleton puis nappe", "ton": "dore"}, {"t": "Dresser le couvert", "d": "assiette, couverts, verres, serviette", "ton": "chaud"}, {"t": "Préparer les consoles", "d": "rechanges, pain, carafes", "ton": "froid"}, {"t": "Vérifier l'ambiance", "d": "lumière, musique, température", "ton": "propre"}]} },
   { h: "Le couvert de base", t: { c: ["Élément", "Place"], r: [
     ["Fourchette", "À gauche de l'assiette, dents vers le haut."],
     ["Couteau", "À droite, tranchant vers l'assiette."],
     ["Cuillère à soupe", "À droite du couteau, si potage."],
     ["Verres", "Au-dessus du couteau : verre à eau puis verre(s) à vin."],
     ["Serviette", "Pliée, sur l'assiette ou à gauche."]] } },
+  { s: {"type": "couvert", "titre": "Le couvert de base, vu du dessus", "note": "Le tranchant du couteau est tourné vers l'assiette. Les verres sont au-dessus du couteau : l'eau d'abord, puis le vin."} },
   { h: "Les facteurs d'ambiance", p: "Lumière, musique douce, température agréable, décoration et fleurs, propreté. Ils changent selon le moment (petit-déjeuner, déjeuner d'affaires, dîner)." },
   { h: "Autres mises en place", l: [
     "Buffet : nappage jusqu'au sol, plats en hauteur, ordre logique (entrées, plats, desserts), ustensile de service pour chaque plat.",
@@ -334,6 +337,7 @@ window.COURS_CSHCR = [
     "Faire le lit, dépoussiérer du haut vers le bas.",
     "Salle de bain : sanitaires nettoyés et désinfectés, linge et produits d'accueil remplacés.",
     "Aspirer le sol, vérifier l'ensemble, signaler les pannes et les objets oubliés."] },
+  { s: {"type": "frise", "titre": "Nettoyer une chambre", "items": [{"t": "Aérer, débarrasser", "d": "poubelles, plateaux, linge sale", "ton": "sale"}, {"t": "Faire le lit", "ton": "dore"}, {"t": "Dépoussiérer", "d": "du haut vers le bas", "ton": "chaud"}, {"t": "Salle de bain", "d": "nettoyer, désinfecter, réassortir", "ton": "froid"}, {"t": "Aspirer, vérifier", "d": "signaler pannes et objets oubliés", "ton": "propre"}]} },
   { h: "Le linge", p: "Il est lavé sur place (lingerie, buanderie) ou par un prestataire extérieur. On compte le linge sale qui part et le propre qui revient." },
   { ex: "Ordre de nettoyage : aérer, retirer le linge sale et les déchets, faire le lit, dépoussiérer de haut en bas, nettoyer la salle de bains (du plus propre au plus sale, les toilettes en dernier), réapprovisionner, aspirer le sol en reculant vers la porte, vérifier.", tx: "Exemple" },
   { at: "Les lavettes et gants des toilettes ne servent jamais pour le lavabo ou la baignoire. On respecte le code couleur.", ta: "Hygiène" },
