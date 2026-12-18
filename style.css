@@ -93,6 +93,7 @@ h1 .h1-suite { font-size: .52em; font-weight: 600; letter-spacing: .02em; margin
   white-space: nowrap;
 }
 .tabs a:hover, .tabs a:focus-visible { background: rgba(255,255,255,.18); }
+@media (max-width: 520px) { .tabs-inner { gap: 0; } .tabs a { font-size: 1.02rem; padding: 6px 8px; letter-spacing: 0; } }
 
 /* ---------- Sections ---------- */
 section { padding: 40px 0 8px; }
