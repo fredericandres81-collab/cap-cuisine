@@ -104,7 +104,7 @@ Il dépose une copie du dossier de la semaine sur son Google Drive, dans le doss
    s'affiche, chaque nouvelle fiche s'ouvre sans erreur JS.
 6. Lancer `python3 -I outils/maj_version.py` (numéro de version sur les .css/.js, sinon les téléphones gardent
    l'ancienne version en cache), puis commit et push sur `main` ; GitHub Pages republie en 1 à 2 minutes. Mettre à jour le nombre de fiches dans
-   `index.html` si besoin (bon « Fiches techniques » de l'accueil, « 360 fiches »).
+   `index.html` si besoin (bon « Fiches techniques » de l'accueil, « 492 fiches »).
 
 ## Points d'attention
 
@@ -162,9 +162,12 @@ Il dépose une copie du dossier de la semaine sur son Google Drive, dans le doss
   fichier ; donc chiffré avec les sources). Lu par `lire_collectivite()` dans `convertir_fiches.py`. Les tableaux de
   menus du livre ne sont pas repris. Les 12 fiches végétariennes (dossier « 12 - Végétarien (CAP PSR) ») sont dans
   le sous-thème « Plat végétarien ».
-- Avancement : FAIT entrées froides, entrées chaudes, potages (livre p. 66 à 86, PDF p. 26 à 36a, 82 recettes).
-  RESTE : plats principaux (à partir de « Beignets de blanc de seiche », PDF p. 36a), légumes, féculents, desserts
-  (PDF p. 36 à 74 ; les p. 67-68 du PDF semblent en double). Publier par lot ; mettre à jour le total « fiches » de l'accueil.
+- Avancement : FAIT entrées froides, entrées chaudes, potages, plats principaux (livre p. 66 à 118, PDF p. 26 à 52a,
+  209 recettes) + 5 premiers féculents (PDF p. 52 : haricots blancs, polenta, pommes de terre ×3).
+  RESTE : suite des légumes et féculents à partir de PDF p. 53a (« Légumes » commence p. 52a, sous-thèmes `le` légume
+  cuit / `fe` légume féculent), puis desserts (PDF p. ~60 à 74 ; les p. 67-68 du PDF semblent en double).
+  Certaines pages du scan sont en miroir (ex. h52a) : les retourner (PIL `FLIP_LEFT_RIGHT`) avant lecture.
+  Publier par lot ; mettre à jour le total « fiches » de l'accueil (492 au 18/12/2026).
 - Attention : après un `cp` des schémas du convertisseur, relancer `retirer_mfr_pdf.py` (besoin de `pip install pymupdf`),
   ou bien remettre `protege/schemas` avec `git checkout` s'il n'y a pas de nouveau schéma.
 
