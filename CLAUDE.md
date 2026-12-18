@@ -104,7 +104,7 @@ Il dépose une copie du dossier de la semaine sur son Google Drive, dans le doss
    s'affiche, chaque nouvelle fiche s'ouvre sans erreur JS.
 6. Lancer `python3 -I outils/maj_version.py` (numéro de version sur les .css/.js, sinon les téléphones gardent
    l'ancienne version en cache), puis commit et push sur `main` ; GitHub Pages republie en 1 à 2 minutes. Mettre à jour le nombre de fiches dans
-   `index.html` si besoin (bon « Fiches techniques » de l'accueil, « 555 fiches »).
+   `index.html` si besoin (bon « Fiches techniques » de l'accueil, « 660 fiches »).
 
 ## Points d'attention
 
@@ -162,11 +162,9 @@ Il dépose une copie du dossier de la semaine sur son Google Drive, dans le doss
   fichier ; donc chiffré avec les sources). Lu par `lire_collectivite()` dans `convertir_fiches.py`. Les tableaux de
   menus du livre ne sont pas repris. Les 12 fiches végétariennes (dossier « 12 - Végétarien (CAP PSR) ») sont dans
   le sous-thème « Plat végétarien ».
-- Avancement : FAIT entrées froides, entrées chaudes, potages, plats principaux, légumes (`le`) et féculents (`fe`)
-  (livre p. 66 à 135, PDF p. 26 à 60b, 272 recettes) + 1er dessert (Coupe de fruits rafraîchis, PDF p. 60b).
-  RESTE : desserts, à partir de PDF p. 61a (fruit cru, fruit cuit, produit laitier, pâtisserie) jusqu'à p. 74
-  (les p. 67-68 du PDF semblent en double). Certaines pages du scan sont en miroir (ex. h52a) : les retourner
-  (PIL `FLIP_LEFT_RIGHT`) avant lecture. Publier par lot ; mettre à jour le total « fiches » de l'accueil (555 au 18/12/2026).
+- **Livre ENTIÈREMENT FAIT (18/12/2026)** : 382 recettes (livre p. 66 à 161, PDF p. 26 à 74 ; la p. 68 du PDF est un
+  doublon de la p. 67), dont 106 desserts (fruit cru, fruit cuit, produit laitier, féculent). Total de l'accueil :
+  « 660 fiches ». Certaines pages du scan sont en miroir (ex. h52a) : les retourner (PIL `FLIP_LEFT_RIGHT`).
 - Attention : après un `cp` des schémas du convertisseur, relancer `retirer_mfr_pdf.py` (besoin de `pip install pymupdf`),
   ou bien remettre `protege/schemas` avec `git checkout` s'il n'y a pas de nouveau schéma.
 
