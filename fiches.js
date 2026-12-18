@@ -100,7 +100,10 @@
 
   // ---------- Liste ----------
   // Groupes de thèmes (ex. « Cuisine collective (PSR) ») : un seul bouton, puis une rangée de sous-thèmes.
-  const groupes = DATA.groupes || [];
+  // Deux grands onglets : « Cuisine traditionnelle » (tous les thèmes hors groupe) puis les groupes des données.
+  const groupesDonnees = DATA.groupes || [];
+  const themesTrad = DATA.themes.filter(t => !groupesDonnees.some(g => g.themes.includes(t)));
+  const groupes = [{ nom: "Cuisine traditionnelle", prefixe: "", themes: themesTrad }, ...groupesDonnees];
   const groupeDe = t => groupes.find(g => g.themes.includes(t));
   const court = t => { const g = groupeDe(t); return g && g.prefixe && t.startsWith(g.prefixe) ? t.slice(g.prefixe.length) : t; };
   const libelle = t => { const g = groupeDe(t); return g ? g.nom + " · " + court(t) : t; };
@@ -133,7 +136,7 @@
         sous.append(b);
       });
     }
-    const entrees = ["Tous", ...DATA.themes.filter(t => !groupeDe(t)), ...groupes.map(g => g.nom)];
+    const entrees = ["Tous", ...groupes.map(g => g.nom)];
     entrees.forEach(t => {
       const g = groupes.find(x => x.nom === t);
       const n = t === "Tous" ? DATA.fiches.length : compte(g ? g.themes : [t]);

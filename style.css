@@ -613,3 +613,4 @@ body.vue-fiche .site-header .lead { display: none; }
 .chips-sous .chip[aria-pressed="true"] { background: var(--mfr-vert-clair, #737B2C); border-color: var(--mfr-vert-clair, #737B2C); }
 .nav-court { display: none; }
 @media (max-width: 720px) { .nav-long { display: none; } .nav-court { display: inline; } }
+#themes, #sous-themes { flex-wrap: wrap; overflow-x: visible; }
