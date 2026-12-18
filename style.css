@@ -611,3 +611,5 @@ body.vue-fiche .site-header .lead { display: none; }
 .chip-groupe[aria-pressed="true"] { background: var(--mfr-vert-foret, #4A5A1C); border-color: var(--mfr-vert-foret, #4A5A1C); }
 .chips-sous { margin-top: -8px; padding-left: 12px; border-left: 3px solid var(--mfr-vert-foret, #4A5A1C); }
 .chips-sous .chip[aria-pressed="true"] { background: var(--mfr-vert-clair, #737B2C); border-color: var(--mfr-vert-clair, #737B2C); }
+.nav-court { display: none; }
+@media (max-width: 720px) { .nav-long { display: none; } .nav-court { display: inline; } }

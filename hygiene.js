@@ -44,14 +44,14 @@
         el("span", { class: "chip-n", text: String(k + 1) }), " " + q.titre))));
     onglets.querySelectorAll('[aria-pressed="true"]').forEach(a => a.scrollIntoView({ block: "nearest", inline: "center" }));
     zone.replaceChildren(
-      el("p", { class: "eyebrow-cours", text: "Guide d'hygiène · partie " + (i + 1) + " sur " + PARTIES.length }),
+      el("p", { class: "eyebrow-cours", text: "Guide de bonnes pratiques · partie " + (i + 1) + " sur " + PARTIES.length }),
       el("h2", { text: p.titre }),
       el("p", { class: "cours-intro", text: p.intro }),
       ...p.blocs.map(bloc));
     suite.replaceChildren(
       i > 0 ? el("a", { class: "btn btn-light", href: "#" + PARTIES[i - 1].id, text: "← " + PARTIES[i - 1].titre }) : el("span"),
       i < PARTIES.length - 1 ? el("a", { class: "btn", href: "#" + PARTIES[i + 1].id, text: PARTIES[i + 1].titre + " →" }) : el("span"));
-    document.title = p.titre + " – Hygiène";
+    document.title = p.titre + " – Guide HACCP";
   }
 
   window.addEventListener("hashchange", () => { afficher(); window.scrollTo(0, 0); });

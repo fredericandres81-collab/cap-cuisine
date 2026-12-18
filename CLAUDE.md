@@ -168,9 +168,11 @@ Il dépose une copie du dossier de la semaine sur son Google Drive, dans le doss
 - Attention : après un `cp` des schémas du convertisseur, relancer `retirer_mfr_pdf.py` (besoin de `pip install pymupdf`),
   ou bien remettre `protege/schemas` avec `git checkout` s'il n'y a pas de nouveau schéma.
 
-## Onglet Hygiène (18/12/2026)
+## Onglet « Guide de bonnes pratiques et méthode HACCP » (18/12/2026)
 
-- `hygiene.html` + `hygiene.js` + `hygiene-data.js` : page à part (pas dans les cours), lien « Hygiène » dans le menu
+- Nom choisi par le formateur, sur la page, le menu et un bon de l'accueil (« 10 parties »). Dans le menu, le nom long
+  s'affiche sur ordinateur et « Guide HACCP » sur téléphone (classes `.nav-long` / `.nav-court`).
+- `hygiene.html` + `hygiene.js` + `hygiene-data.js` : page à part (pas dans les cours), lien dans le menu
   de toutes les pages, juste après « Cours ». Résumé reformulé, en 10 parties (même format de blocs que les cours, schémas
   par `cours-schemas.js`), du guide de bonnes pratiques d'hygiène / HACCP de l'académie de Poitiers (2003, PDF fourni par
   le formateur, non stocké). Le guide est ancien : les règles qui ont changé sont signalées « Aujourd'hui » (paquet
