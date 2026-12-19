@@ -105,7 +105,7 @@ Il dépose une copie du dossier de la semaine sur son Google Drive, dans le doss
    s'affiche, chaque nouvelle fiche s'ouvre sans erreur JS.
 6. Lancer `python3 -I outils/maj_version.py` (numéro de version sur les .css/.js, sinon les téléphones gardent
    l'ancienne version en cache), puis commit et push sur `main` ; GitHub Pages republie en 1 à 2 minutes. Mettre à jour le nombre de fiches dans
-   `index.html` si besoin (bon « Fiches techniques » de l'accueil, « 661 fiches »).
+   `index.html` si besoin (bon « Fiches techniques » de l'accueil, « 662 fiches »).
 
 ## Points d'attention
 
@@ -169,7 +169,7 @@ Il dépose une copie du dossier de la semaine sur son Google Drive, dans le doss
   le sous-thème « Plat végétarien ».
 - **Livre ENTIÈREMENT FAIT (18/12/2026)** : 382 recettes (livre p. 66 à 161, PDF p. 26 à 74 ; la p. 68 du PDF est un
   doublon de la p. 67), dont 106 desserts (fruit cru, fruit cuit, produit laitier, féculent). Total de l'accueil :
-  « 661 fiches ». Certaines pages du scan sont en miroir (ex. h52a) : les retourner (PIL `FLIP_LEFT_RIGHT`).
+  « 662 fiches ». Certaines pages du scan sont en miroir (ex. h52a) : les retourner (PIL `FLIP_LEFT_RIGHT`).
 - Attention : après un `cp` des schémas du convertisseur, relancer `retirer_mfr_pdf.py` (besoin de `pip install pymupdf`),
   ou bien remettre `protege/schemas` avec `git checkout` s'il n'y a pas de nouveau schéma.
 
@@ -202,6 +202,11 @@ Il dépose une copie du dossier de la semaine sur son Google Drive, dans le doss
 - 19/12/2026 : 23 vidéos de « L'Académie du Goût » (YouTube @AcademiedugoutFrance, playlist « Bases et techniques »)
   ajoutées sur 19 fiches après accord (taillages, Saint-Jacques, huîtres, saumon, agrumes, artichaut, blancs en neige,
   pâte à pain, mousse au chocolat). Source acceptée par le formateur.
+
+- « Tarte Tatin façon William Lamagnère, chantilly Dulcey vanille » (Desserts, n° 53), ajoutée le 19/12/2026 à la demande
+  du formateur, d'après la recette publiée du chef (moule 18 cm, 6 couverts, pommes Pink Lady en lanières roulées en
+  spirale, caramel beurre demi-sel + huile d'olive, 2 × 45 min à 160 °C), texte rédigé à neuf, chef nommé dans le titre.
+  Même méthode que le carré de porc (modèle Word, réécriture, schéma). Pas de photo ni de vidéo pour l'instant.
 
 ## Application installée (mode hors ligne) — corrigé le 19/12/2026
 
