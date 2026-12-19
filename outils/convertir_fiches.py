@@ -425,7 +425,8 @@ def main():
                 continue
             dest = "photo-" + f["id"] + ".jpg"
             shutil.copy(os.path.join(SRC, "photos", p["photo"]), os.path.join(media_dir, dest))
-            f["photo"] = {"src": "media/" + dest, "auteur": p["auteur"], "lien": p["lien"]}
+            # Photo fournie par le formateur : pas d'auteur ni de lien (aucune légende affichée)
+            f["photo"] = {"src": "media/" + dest, "auteur": p.get("auteur", ""), "lien": p.get("lien", "")}
 
     # Cuisine collective (PSR)
     coll = os.path.join(SRC, "collectivite", "recettes.txt")

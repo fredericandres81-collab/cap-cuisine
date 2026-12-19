@@ -274,7 +274,9 @@
     // Photo d'illustration (chiffrée comme les vidéos), avec le nom du photographe
     if (f.photo) {
       const img = el("img", { class: "photo-fiche-img", alt: "Photo d'illustration : " + f.titre, decoding: "async" });
-      const fig = el("figure", { class: "photo-fiche" }, img,
+      const fig = el("figure", { class: "photo-fiche" }, img);
+      // Photo Unsplash : nom du photographe. Photo du formateur (sans lien) : pas de légende.
+      if (f.photo.lien) fig.append(
         el("figcaption", { class: "muted small" }, "Photo d'illustration : ",
           el("a", { href: f.photo.lien, target: "_blank", rel: "noopener noreferrer", text: f.photo.auteur }),
           " sur ", el("a", { href: "https://unsplash.com/?utm_source=cap_cuisine&utm_medium=referral", target: "_blank", rel: "noopener noreferrer", text: "Unsplash" })));
