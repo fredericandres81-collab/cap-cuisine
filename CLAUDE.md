@@ -190,7 +190,8 @@ Il dépose une copie du dossier de la semaine sur son Google Drive, dans le doss
   Schéma dessiné avec `generer_schemas.js` (réécriture `sources/reecritures/<id>.json`, puis PDF copié en
   « … - schéma.pdf » à côté du .docx), photo dans `sources/photos/porc-bt.jpg` : depuis le 19/12/2026, photo envoyée par le formateur (carré rôti tranché),
   sans auteur ni lien dans `credits.json` (pas de légende sous la photo ; `fiches.js` n'en met que s'il y a un lien).
-  2 vidéos de la chaîne YouSchool (hors chaînes habituelles) ajoutées le 19/12/2026 après accord du formateur.
+  2 vidéos de la chaîne YouSchool (hors chaînes habituelles) ajoutées le 19/12/2026 après accord du formateur ;
+  « Habiller un carré » retirée le 19/12/2026 à sa demande (reste « Préparation du carré de porc »).
 
 ## Application installée (mode hors ligne) — corrigé le 19/12/2026
 
