@@ -193,7 +193,9 @@
       return;
     }
     actifs.forEach(t => {
-      const items = res.filter(x => x.f.theme === t);
+      // Dans chaque dossier : ordre alphabétique (sans tenir compte des accents ni des majuscules)
+      const items = res.filter(x => x.f.theme === t)
+        .sort((a, b) => a.f.titre.localeCompare(b.f.titre, "fr", { sensitivity: "base", ignorePunctuation: true }));
       if (!items.length) return;
       out.append(el("h2", { class: "theme-titre", text: themeActif === "Tous" ? libelle(t) : court(t) }));
       const g = el("div", { class: "grille" });

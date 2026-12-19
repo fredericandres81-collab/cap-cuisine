@@ -154,6 +154,8 @@ Il dépose une copie du dossier de la semaine sur son Google Drive, dans le doss
 
 ## Cuisine collective (PSR) (18/12/2026)
 
+- Dans chaque dossier (thème), les fiches sont affichées par ordre alphabétique (`fiches.js`, depuis le 19/12/2026) ;
+  la recherche garde son propre ordre (titres qui correspondent en premier).
 - Depuis le 18/12/2026, la page des fiches a deux grands onglets : « Cuisine traditionnelle » (tous les thèmes qui ne
   sont pas dans un groupe, regroupés par `fiches.js`) et « Cuisine collective (PSR) », chacun avec ses parties.
 - Onglet « Cuisine collective (PSR) » dans les fiches (bouton de groupe, puis sous-thèmes : Entrées froides, Entrées
