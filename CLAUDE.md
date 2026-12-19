@@ -104,7 +104,7 @@ Il dépose une copie du dossier de la semaine sur son Google Drive, dans le doss
    s'affiche, chaque nouvelle fiche s'ouvre sans erreur JS.
 6. Lancer `python3 -I outils/maj_version.py` (numéro de version sur les .css/.js, sinon les téléphones gardent
    l'ancienne version en cache), puis commit et push sur `main` ; GitHub Pages republie en 1 à 2 minutes. Mettre à jour le nombre de fiches dans
-   `index.html` si besoin (bon « Fiches techniques » de l'accueil, « 660 fiches »).
+   `index.html` si besoin (bon « Fiches techniques » de l'accueil, « 661 fiches »).
 
 ## Points d'attention
 
@@ -166,7 +166,7 @@ Il dépose une copie du dossier de la semaine sur son Google Drive, dans le doss
   le sous-thème « Plat végétarien ».
 - **Livre ENTIÈREMENT FAIT (18/12/2026)** : 382 recettes (livre p. 66 à 161, PDF p. 26 à 74 ; la p. 68 du PDF est un
   doublon de la p. 67), dont 106 desserts (fruit cru, fruit cuit, produit laitier, féculent). Total de l'accueil :
-  « 660 fiches ». Certaines pages du scan sont en miroir (ex. h52a) : les retourner (PIL `FLIP_LEFT_RIGHT`).
+  « 661 fiches ». Certaines pages du scan sont en miroir (ex. h52a) : les retourner (PIL `FLIP_LEFT_RIGHT`).
 - Attention : après un `cp` des schémas du convertisseur, relancer `retirer_mfr_pdf.py` (besoin de `pip install pymupdf`),
   ou bien remettre `protege/schemas` avec `git checkout` s'il n'y a pas de nouveau schéma.
 
@@ -180,6 +180,11 @@ Il dépose une copie du dossier de la semaine sur son Google Drive, dans le doss
   le formateur, non stocké). Le guide est ancien : les règles qui ont changé sont signalées « Aujourd'hui » (paquet
   hygiène, arrêté du 21/12/2009, DDM, formation hygiène 14 h, ARS/DDPP…).
 - Menu sur téléphone : police et marges réduites sous 520 px (`style.css`) pour que les 5 entrées tiennent.
+
+## Fiche ajoutée le 19/12/2026
+
+- « Carré de porc basse température, jus au thym, pommes grenaille » (Viandes, n° 38), recette originale (pas de livre),
+  créée à partir du modèle Word de la fiche 31 (même mise en page), pour 8 couverts : four à 80 °C, 63 °C à cœur.
 
 ## À faire (demandé par le formateur)
 
