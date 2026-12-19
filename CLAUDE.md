@@ -191,6 +191,14 @@ Il dépose une copie du dossier de la semaine sur son Google Drive, dans le doss
   « … - schéma.pdf » à côté du .docx), photo Unsplash (Sebastian Coman) dans `sources/photos/porc-bt.jpg`.
   2 vidéos de la chaîne YouSchool (hors chaînes habituelles) ajoutées le 19/12/2026 après accord du formateur.
 
+## Application installée (mode hors ligne) — corrigé le 19/12/2026
+
+- `sw.js` (enregistré par `index.html`) : les fichiers `protege/` gardent le même nom à chaque mise à jour ; ils étaient
+  servis depuis le cache pour toujours (l'appli installée montrait d'anciennes fiches, le formateur pensait devoir
+  la réinstaller). Désormais : réseau d'abord pour `protege/`, cache seulement hors ligne, et `fiches.js` lit les
+  fichiers chiffrés avec `cache: "no-cache"`. Version du cache passée à `cap-cuisine-v2` (vide les anciens caches).
+  Changer `VERSION` dans `sw.js` si un jour il faut forcer à nouveau le nettoyage.
+
 ## À faire (demandé par le formateur)
 
 - **Vidéos pour les fiches : FAIT (28/11/2026)**. 86 fiches ont des liens (playlists consultées : MOOC Afpa

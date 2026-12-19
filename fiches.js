@@ -12,7 +12,7 @@
   }
   const dechiffrer = (cle, buf) => crypto.subtle.decrypt({ name: "AES-GCM", iv: buf.slice(0, 12) }, cle, buf.slice(12));
   async function lireChiffre(url) {
-    const r = await fetch(url);
+    const r = await fetch(url, { cache: "no-cache" }); // toujours vérifier la dernière version publiée
     if (!r.ok) throw new Error("Fichier introuvable : " + url);
     return dechiffrer(CLE, new Uint8Array(await r.arrayBuffer()));
   }
