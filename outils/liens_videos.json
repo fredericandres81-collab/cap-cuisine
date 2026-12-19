@@ -402,6 +402,11 @@
       "titre": "Découper à cru une volaille",
       "source": "Afpa (YouTube)",
       "url": "https://www.youtube.com/watch?v=J0QxvtyM8Ho"
+    },
+    {
+      "titre": "Cuisson « sauter » et « sauter / déglacer »",
+      "source": "TP CUISINE (YouTube)",
+      "url": "https://www.youtube.com/watch?v=Az2-DrcfzZM"
     }
   ],
   "poulets-sautes-facon-vallee-d-auge": [
@@ -421,6 +426,11 @@
       "titre": "Le meilleur poulet rôti",
       "source": "Eloy Spinnler (YouTube)",
       "url": "https://www.youtube.com/watch?v=urIwhx3uHug"
+    },
+    {
+      "titre": "Manchonner et trousser une volaille",
+      "source": "TP CUISINE (YouTube)",
+      "url": "https://www.youtube.com/watch?v=b0BRAVyLBd0"
     }
   ],
   "fricassee-de-volaille-a-l-ancienne": [
@@ -902,6 +912,11 @@
       "titre": "Réussir un glaçage miroir",
       "source": "La Pâte de Dom (YouTube)",
       "url": "https://www.youtube.com/watch?v=yoV18RmGPp8"
+    },
+    {
+      "titre": "Glacer un entremets",
+      "source": "TP CUISINE (YouTube)",
+      "url": "https://www.youtube.com/watch?v=X9izFpq-2uE"
     }
   ],
   "carre-de-porc-basse-temperature-jus-au-thym-pommes-grenaille": [
@@ -914,6 +929,39 @@
       "titre": "Préparation du carré de porc",
       "source": "YouSchool (YouTube)",
       "url": "https://www.youtube.com/watch?v=gKnASDeyltQ"
+    },
+    {
+      "titre": "Habiller et désosser un carré de porc",
+      "source": "TP CUISINE (YouTube)",
+      "url": "https://www.youtube.com/watch?v=iKuCdzn8QXo"
+    }
+  ],
+  "carre-de-porc-roti-boulangere": [
+    {
+      "titre": "Habiller et désosser un carré de porc",
+      "source": "TP CUISINE (YouTube)",
+      "url": "https://www.youtube.com/watch?v=iKuCdzn8QXo"
+    }
+  ],
+  "escalopes-de-veau-viennoise": [
+    {
+      "titre": "Paner à l'anglaise",
+      "source": "TP CUISINE (YouTube)",
+      "url": "https://www.youtube.com/watch?v=owkd8UTfeC4"
+    }
+  ],
+  "escalopes-panees-a-la-milanaise-pates-a-la-tomate-beurre-d-anchois": [
+    {
+      "titre": "Paner à l'anglaise",
+      "source": "TP CUISINE (YouTube)",
+      "url": "https://www.youtube.com/watch?v=owkd8UTfeC4"
+    }
+  ],
+  "bavarois-au-cafe": [
+    {
+      "titre": "Bavarois (mousse) aux fruits",
+      "source": "TP CUISINE (YouTube)",
+      "url": "https://www.youtube.com/watch?v=8mPMdeHz9N4"
     }
   ]
 }
