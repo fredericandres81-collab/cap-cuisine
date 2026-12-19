@@ -192,6 +192,7 @@ Il dépose une copie du dossier de la semaine sur son Google Drive, dans le doss
   sans auteur ni lien dans `credits.json` (pas de légende sous la photo ; `fiches.js` n'en met que s'il y a un lien).
   2 vidéos de la chaîne YouSchool (hors chaînes habituelles) ajoutées le 19/12/2026 après accord du formateur ;
   « Habiller un carré » retirée le 19/12/2026 à sa demande (reste « Préparation du carré de porc »).
+  Vidéo Afpa « Manchonner un carré de porc » ajoutée le 19/12/2026 à sa demande.
 
 ## Application installée (mode hors ligne) — corrigé le 19/12/2026
 
