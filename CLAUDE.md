@@ -194,7 +194,7 @@ Il dépose une copie du dossier de la semaine sur son Google Drive, dans le doss
   2 vidéos de la chaîne YouSchool (hors chaînes habituelles) ajoutées le 19/12/2026 après accord du formateur ;
   « Habiller un carré » retirée le 19/12/2026 à sa demande (reste « Préparation du carré de porc »).
   Vidéo Afpa « Manchonner un carré de porc » ajoutée le 19/12/2026 à sa demande.
-- 19/12/2026 : 8 vidéos TP CUISINE ajoutées après accord (carrés de porc, escalopes panées, bavarois au café,
+- 19/12/2026 : 8 vidéos TP CUISINE ajoutées après accord (carrés de porc, escalopes panées, bavarois au café [retirée le 19/12/2026 à sa demande],
   miroir passion framboise, poulets sautés chasseur, poulets rôtis).
 
 ## Application installée (mode hors ligne) — corrigé le 19/12/2026
