@@ -199,6 +199,9 @@ Il dépose une copie du dossier de la semaine sur son Google Drive, dans le doss
 - 19/12/2026 : 26 vidéos de la WebTV hôtellerie-restauration (académie de Versailles, série Lactalis Food Service,
   61 vidéos listées sur spip.php?article4576) ajoutées sur 22 fiches après accord (quiches, crème prise, sauces,
   brioches, feuilletages, ganache, chantilly, tiramisu, pizza…). Source acceptée par le formateur.
+- 19/12/2026 : 24 vidéos de « L'Académie du Goût » (YouTube @AcademiedugoutFrance, playlist « Bases et techniques »)
+  ajoutées sur 19 fiches après accord (taillages, Saint-Jacques, huîtres, saumon, agrumes, artichaut, blancs en neige,
+  pâte à pain, mousse au chocolat). Source acceptée par le formateur.
 
 ## Application installée (mode hors ligne) — corrigé le 19/12/2026
 

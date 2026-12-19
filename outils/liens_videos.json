@@ -1,5 +1,5 @@
 {
-  "_aide": "Vidéos sur Internet par fiche (id de la fiche → liste). Sources acceptées : Afpa, Chefs en ligne, Eloy Spinnler, La Pâte de Dom, TP CUISINE (@tpcuisine5071), WebTV hôtellerie-restauration (académie de Versailles). Toujours demander au formateur avant d'en ajouter.",
+  "_aide": "Vidéos sur Internet par fiche (id de la fiche → liste). Sources acceptées : Afpa, Chefs en ligne, Eloy Spinnler, La Pâte de Dom, TP CUISINE (@tpcuisine5071), WebTV hôtellerie-restauration (académie de Versailles), L'Académie du Goût (@AcademiedugoutFrance). Toujours demander au formateur avant d'en ajouter.",
   "potage-saint-germain-aux-croutons": [
     {
       "titre": "Réaliser un potage passé de légumes secs",
@@ -81,6 +81,11 @@
       "titre": "Tailler en julienne",
       "source": "Afpa (YouTube)",
       "url": "https://www.youtube.com/watch?v=O2It3L8b8Tk"
+    },
+    {
+      "titre": "Tailler une carotte en julienne",
+      "source": "L'Académie du Goût (YouTube)",
+      "url": "https://www.youtube.com/watch?v=msVcAP92tSc"
     }
   ],
   "gaspacho-andalou": [
@@ -481,6 +486,11 @@
       "titre": "Cuire à blanc les champignons",
       "source": "Afpa (YouTube)",
       "url": "https://www.youtube.com/watch?v=ar5jbwB5iaw"
+    },
+    {
+      "titre": "Tourner un artichaut camus",
+      "source": "L'Académie du Goût (YouTube)",
+      "url": "https://www.youtube.com/watch?v=c00_ScMzhas"
     }
   ],
   "carottes-navets-petits-oignons-courgettes-concombres-celeri-rave-etc": [
@@ -526,6 +536,11 @@
       "titre": "Frire des pommes Pont-Neuf",
       "source": "Afpa (YouTube)",
       "url": "https://www.youtube.com/watch?v=f6DiUpx63kM"
+    },
+    {
+      "titre": "Tailler une pomme de terre en chips",
+      "source": "L'Académie du Goût (YouTube)",
+      "url": "https://www.youtube.com/watch?v=4j8q36IEN2o"
     }
   ],
   "pommes-croquettes": [
@@ -579,6 +594,11 @@
       "titre": "Mousse au chocolat traditionnelle",
       "source": "Chefs en ligne (YouTube)",
       "url": "https://www.youtube.com/watch?v=1-LWuuHmLpU"
+    },
+    {
+      "titre": "Mousse au chocolat par Alain Ducasse",
+      "source": "L'Académie du Goût (YouTube)",
+      "url": "https://www.youtube.com/watch?v=ltg7neNk8Xc"
     }
   ],
   "charlotte-aux-poires": [
@@ -612,6 +632,11 @@
       "titre": "Soufflé à la liqueur",
       "source": "Chefs en ligne (YouTube)",
       "url": "https://www.youtube.com/watch?v=sxFTdOhIorg"
+    },
+    {
+      "titre": "Monter des blancs en neige sucrés",
+      "source": "L'Académie du Goût (YouTube)",
+      "url": "https://www.youtube.com/watch?v=fHuMLor_Dic"
     }
   ],
   "crepes-au-sucre": [
@@ -1063,6 +1088,16 @@
       "titre": "Glacer des légumes",
       "source": "WebTV hôtellerie-restauration (académie de Versailles)",
       "url": "https://webtv.hotellerie-restauration.ac-versailles.fr/Glacer-des-legumes"
+    },
+    {
+      "titre": "Peler à vif une orange",
+      "source": "L'Académie du Goût (YouTube)",
+      "url": "https://www.youtube.com/watch?v=f5YlPU5Vrc8"
+    },
+    {
+      "titre": "Prélever les zestes d'un citron",
+      "source": "L'Académie du Goût (YouTube)",
+      "url": "https://www.youtube.com/watch?v=hdQJOvcymk8"
     }
   ],
   "mousse-au-chocolat-pour-garniture-d-entremets": [
@@ -1119,6 +1154,112 @@
       "titre": "Pizza classique",
       "source": "WebTV hôtellerie-restauration (académie de Versailles)",
       "url": "https://webtv.hotellerie-restauration.ac-versailles.fr/La-pizza-classique"
+    }
+  ],
+  "consomme-de-boeuf-brunoise": [
+    {
+      "titre": "Tailler une brunoise de carotte",
+      "source": "L'Académie du Goût (YouTube)",
+      "url": "https://www.youtube.com/watch?v=Z-bNwKOXaE8"
+    }
+  ],
+  "filets-de-truite-en-papillote-julienne-de-legumes": [
+    {
+      "titre": "Tailler une carotte en julienne",
+      "source": "L'Académie du Goût (YouTube)",
+      "url": "https://www.youtube.com/watch?v=msVcAP92tSc"
+    }
+  ],
+  "coquilles-saint-jacques-au-gratin": [
+    {
+      "titre": "Décoquiller et nettoyer des Saint-Jacques",
+      "source": "L'Académie du Goût (YouTube)",
+      "url": "https://www.youtube.com/watch?v=AciSDd6ew0g"
+    }
+  ],
+  "huitres-chaudes-a-la-duxelles-de-champignons": [
+    {
+      "titre": "Ouvrir des huîtres",
+      "source": "L'Académie du Goût (YouTube)",
+      "url": "https://www.youtube.com/watch?v=bjIDhyN8sXI"
+    }
+  ],
+  "tartare-de-saumon": [
+    {
+      "titre": "Lever et parer les filets de saumon",
+      "source": "L'Académie du Goût (YouTube)",
+      "url": "https://www.youtube.com/watch?v=_dudXEOEFjo"
+    }
+  ],
+  "saumon-froid-en-gelee-sauce-andalouse-ou-en-bellevue": [
+    {
+      "titre": "Lever et parer les filets de saumon",
+      "source": "L'Académie du Goût (YouTube)",
+      "url": "https://www.youtube.com/watch?v=_dudXEOEFjo"
+    }
+  ],
+  "soupe-de-poissons-accompagnee-d-une-sauce-rouille-ou-d-aioli": [
+    {
+      "titre": "Aïoli",
+      "source": "L'Académie du Goût (YouTube)",
+      "url": "https://www.youtube.com/watch?v=F7VuHElqnnM"
+    }
+  ],
+  "canetons-a-l-orange": [
+    {
+      "titre": "Peler à vif une orange",
+      "source": "L'Académie du Goût (YouTube)",
+      "url": "https://www.youtube.com/watch?v=f5YlPU5Vrc8"
+    },
+    {
+      "titre": "Prélever les zestes d'un citron",
+      "source": "L'Académie du Goût (YouTube)",
+      "url": "https://www.youtube.com/watch?v=hdQJOvcymk8"
+    }
+  ],
+  "jambonnettes-de-canetons-a-l-orange": [
+    {
+      "titre": "Peler à vif une orange",
+      "source": "L'Académie du Goût (YouTube)",
+      "url": "https://www.youtube.com/watch?v=f5YlPU5Vrc8"
+    },
+    {
+      "titre": "Prélever les zestes d'un citron",
+      "source": "L'Académie du Goût (YouTube)",
+      "url": "https://www.youtube.com/watch?v=hdQJOvcymk8"
+    }
+  ],
+  "salade-de-fruits": [
+    {
+      "titre": "Peler à vif une orange",
+      "source": "L'Académie du Goût (YouTube)",
+      "url": "https://www.youtube.com/watch?v=f5YlPU5Vrc8"
+    },
+    {
+      "titre": "Éplucher et détailler un ananas",
+      "source": "L'Académie du Goût (YouTube)",
+      "url": "https://www.youtube.com/watch?v=gOLfgsEwLO0"
+    }
+  ],
+  "blanquette-d-agneau-aux-epices-coeurs-d-artichauts": [
+    {
+      "titre": "Tourner un artichaut camus",
+      "source": "L'Académie du Goût (YouTube)",
+      "url": "https://www.youtube.com/watch?v=c00_ScMzhas"
+    }
+  ],
+  "souffle-a-la-vanille": [
+    {
+      "titre": "Monter des blancs en neige sucrés",
+      "source": "L'Académie du Goût (YouTube)",
+      "url": "https://www.youtube.com/watch?v=fHuMLor_Dic"
+    }
+  ],
+  "boule-de-pain": [
+    {
+      "titre": "Pâte à pain par Alain Ducasse",
+      "source": "L'Académie du Goût (YouTube)",
+      "url": "https://www.youtube.com/watch?v=UH4Ueip1ETY"
     }
   ]
 }
