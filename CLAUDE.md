@@ -196,6 +196,9 @@ Il dépose une copie du dossier de la semaine sur son Google Drive, dans le doss
   Vidéo Afpa « Manchonner un carré de porc » ajoutée le 19/12/2026 à sa demande.
 - 19/12/2026 : 8 vidéos TP CUISINE ajoutées après accord (carrés de porc, escalopes panées, bavarois au café [retirée le 19/12/2026 à sa demande],
   miroir passion framboise, poulets sautés chasseur, poulets rôtis).
+- 19/12/2026 : 26 vidéos de la WebTV hôtellerie-restauration (académie de Versailles, série Lactalis Food Service,
+  61 vidéos listées sur spip.php?article4576) ajoutées sur 22 fiches après accord (quiches, crème prise, sauces,
+  brioches, feuilletages, ganache, chantilly, tiramisu, pizza…). Source acceptée par le formateur.
 
 ## Application installée (mode hors ligne) — corrigé le 19/12/2026
 
