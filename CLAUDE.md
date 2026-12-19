@@ -185,6 +185,9 @@ Il dépose une copie du dossier de la semaine sur son Google Drive, dans le doss
 
 - « Carré de porc basse température, jus au thym, pommes grenaille » (Viandes, n° 38), recette originale (pas de livre),
   créée à partir du modèle Word de la fiche 31 (même mise en page), pour 8 couverts : four à 80 °C, 63 °C à cœur.
+  Schéma dessiné avec `generer_schemas.js` (réécriture `sources/reecritures/<id>.json`, puis PDF copié en
+  « … - schéma.pdf » à côté du .docx), photo Unsplash (Sebastian Coman) dans `sources/photos/porc-bt.jpg`.
+  Vidéos proposées au formateur (chaîne YouSchool, hors chaînes habituelles) : NON ajoutées tant qu'il n'a pas validé.
 
 ## À faire (demandé par le formateur)
 
