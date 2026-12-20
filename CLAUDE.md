@@ -206,7 +206,8 @@ Il dépose une copie du dossier de la semaine sur son Google Drive, dans le doss
 - « Tarte Tatin façon William Lamagnère, chantilly Dulcey vanille » (Desserts, n° 53), ajoutée le 19/12/2026 à la demande
   du formateur, d'après la recette publiée du chef (moule 18 cm, 6 couverts, pommes Pink Lady en lanières roulées en
   spirale, caramel beurre demi-sel + huile d'olive, 2 × 45 min à 160 °C), texte rédigé à neuf, chef nommé dans le titre.
-  Même méthode que le carré de porc (modèle Word, réécriture, schéma). Pas de photo ni de vidéo pour l'instant.
+  Même méthode que le carré de porc (modèle Word, réécriture, schéma). Pas de photo. Vidéo La Pâte de Dom
+  « Tatin en spirale » (L6HGb6B1N_0) ajoutée le 20/12/2026 à sa demande.
 
 ## Application installée (mode hors ligne) — corrigé le 19/12/2026
 
