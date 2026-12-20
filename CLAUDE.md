@@ -105,7 +105,7 @@ Il dépose une copie du dossier de la semaine sur son Google Drive, dans le doss
    s'affiche, chaque nouvelle fiche s'ouvre sans erreur JS.
 6. Lancer `python3 -I outils/maj_version.py` (numéro de version sur les .css/.js, sinon les téléphones gardent
    l'ancienne version en cache), puis commit et push sur `main` ; GitHub Pages republie en 1 à 2 minutes. Mettre à jour le nombre de fiches dans
-   `index.html` si besoin (bon « Fiches techniques » de l'accueil, « 662 fiches »).
+   `index.html` si besoin (bon « Fiches techniques » de l'accueil, « 647 fiches »).
 
 ## Points d'attention
 
@@ -167,9 +167,13 @@ Il dépose une copie du dossier de la semaine sur son Google Drive, dans le doss
   fichier ; donc chiffré avec les sources). Lu par `lire_collectivite()` dans `convertir_fiches.py`. Les tableaux de
   menus du livre ne sont pas repris. Les 12 fiches végétariennes (dossier « 12 - Végétarien (CAP PSR) ») sont dans
   le sous-thème « Plat végétarien ».
-- **Livre ENTIÈREMENT FAIT (18/12/2026)** : 382 recettes (livre p. 66 à 161, PDF p. 26 à 74 ; la p. 68 du PDF est un
-  doublon de la p. 67), dont 106 desserts (fruit cru, fruit cuit, produit laitier, féculent). Total de l'accueil :
-  « 662 fiches ». Certaines pages du scan sont en miroir (ex. h52a) : les retourner (PIL `FLIP_LEFT_RIGHT`).
+- **Livre ENTIÈREMENT FAIT (18/12/2026)** : 382 recettes, 367 depuis le 20/12/2026 (livre p. 66 à 161, PDF p. 26 à 74 ; la p. 68 du PDF est un
+  doublon de la p. 67), dont 106 desserts (fruit cru, fruit cuit, produit laitier, féculent).
+  20/12/2026 : 15 recettes jugées trop simples SUPPRIMÉES à la demande du formateur (Assortiment salé, Cocktail jus de
+  fruits et canapés, Salade de haricots verts au gruyère, Cervelas au gruyère, Salade de fromages, Gruyère en salade,
+  Cinq légumes, Milk-shake au caramel, Coupe écarlate, Fromage blanc au miel, Crème de pruneaux, Crème rose, Coupe
+  bicolore, Mousse d'ananas, Brioche fourrée DESSERT — la Brioche fourrée salée, entrée chaude, est gardée). Ne pas les remettre. Total de l'accueil :
+  « 647 fiches ». Certaines pages du scan sont en miroir (ex. h52a) : les retourner (PIL `FLIP_LEFT_RIGHT`).
 - Attention : après un `cp` des schémas du convertisseur, relancer `retirer_mfr_pdf.py` (besoin de `pip install pymupdf`),
   ou bien remettre `protege/schemas` avec `git checkout` s'il n'y a pas de nouveau schéma.
 
